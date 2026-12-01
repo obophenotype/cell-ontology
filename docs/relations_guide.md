@@ -198,6 +198,8 @@ and (expresses some 'lysosome-associated membrane glycoprotein 5')
 
 In FBbt, FlyBase Gene IDs are permitted here (using standard resolvable URL pattern).  In CL currenly only PRO IDs are permitted.  In PCL, a broader range of IDs have been used (depending on data sources used).
 
+Species-specific (non-defining) marker genes, e.g. those curated from CAP, are recorded as GCIs of the form `('cell type' and ('in taxon' some 'species')) SubClassOf (expresses some 'marker')`, generated from a template. See [CAP marker genes](cap_markers.md).
+
 ### Recording cell parts
 
 To record parts above the granularity of proteins and complexes, use a 'has part' relationship with an object from the Gene Ontology cellular_component branch.
