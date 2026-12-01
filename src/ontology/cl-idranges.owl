@@ -498,15 +498,30 @@ Datatype: idrange:79
 
 Datatype: idrange:80
     Annotations:
-        allocatedto: "BICAN, automatic generation"
+        allocatedto: "BICAN, automatic generation",
+        comment: "Unallocated remainder of the BICAN block. Each BICAN producer gets its own sub-range (idrange:82, idrange:83, ...) so its terms can be told apart, and checked, by ID."
     EquivalentTo:
-        xsd:integer[>= 4300001, < 4800000]
+        xsd:integer[>= 4320000, < 4800000]
 
 Datatype: idrange:81
     Annotations:
         allocatedto: "Temporary IDs"
     EquivalentTo:
         xsd:integer[>= 9900000, < 10000000]
+
+Datatype: idrange:82
+    Annotations:
+        allocatedto: "BICAN, automatic generation: Whole Mouse Brain ontology (WMBO, CCN20230722)",
+        comment: "Minted by WMBO cl_id_factory.py; imported from components/wmbo-cl-comp.owl; tagged with subset cl#BICAN_WMB."
+    EquivalentTo:
+        xsd:integer[>= 4300001, < 4310000]
+
+Datatype: idrange:83
+    Annotations:
+        allocatedto: "BICAN, automatic generation: HMBA Basal Ganglia ontology (BGO, CCN20250428)",
+        comment: "Minted by BGO cl_id_factory.py; imported from components/bgo-cl-comp.owl; tagged with subset cl#BICAN_HMBA_BG."
+    EquivalentTo:
+        xsd:integer[>= 4310000, < 4320000]
 
 Datatype: idrange:82
     Annotations:
