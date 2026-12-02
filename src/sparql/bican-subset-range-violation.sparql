@@ -1,0 +1,31 @@
+# BICAN producer terms: subset membership and ID sub-range must agree.
+# Each producer (WMBO, BGO, ...) mints CL IDs in its own sub-range (cl-idranges.owl) and
+# tags its terms with its subset in its *-cl-comp.owl. Consumers of cl-base filter on the
+# subset, so a term in the range without the tag, or a tagged term outside the range, would
+# reach them by two routes. Add a row to both VALUES blocks for each new producer.
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX oboInOwl: <http://www.geneontology.org/formats/oboInOwl#>
+
+SELECT ?cls ?subset ?problem WHERE {
+  {
+    VALUES (?subset ?range) {
+      (<http://purl.obolibrary.org/obo/cl#BICAN_WMB>     "http://purl.obolibrary.org/obo/CL_430")
+      (<http://purl.obolibrary.org/obo/cl#BICAN_HMBA_BG> "http://purl.obolibrary.org/obo/CL_431")
+    }
+    ?cls oboInOwl:inSubset ?subset .
+    FILTER (!strstarts(str(?cls), ?range))
+    BIND ("tagged with the producer subset but outside its ID range" AS ?problem)
+  }
+  UNION
+  {
+    VALUES (?subset ?range) {
+      (<http://purl.obolibrary.org/obo/cl#BICAN_WMB>     "http://purl.obolibrary.org/obo/CL_430")
+      (<http://purl.obolibrary.org/obo/cl#BICAN_HMBA_BG> "http://purl.obolibrary.org/obo/CL_431")
+    }
+    ?cls a owl:Class .
+    FILTER (strstarts(str(?cls), ?range))
+    FILTER NOT EXISTS { ?cls oboInOwl:inSubset ?subset }
+    BIND ("in the producer ID range but not tagged with its subset" AS ?problem)
+  }
+}
+ORDER BY ?subset ?cls
