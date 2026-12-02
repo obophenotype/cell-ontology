@@ -1,0 +1,52 @@
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+# Flags CAP seeAlso links that are either on an obsolete class, use a
+# non-production URL shape (labelset or rc1 staging), lack an rdfs:label
+# on their axiom annotation, have a label that does not match the
+# `Transcriptomic reference data: <cap label name> | HCA dataset on CAP`
+# pattern, or lack an rdfs:comment (dataset title) axiom annotation.
+# CAP label URLs follow:
+#   https://celltype.info/project/<project>/dataset/<dataset>/label/<label>
+
+SELECT DISTINCT ?entity ?url ?issue
+WHERE {
+  ?entity rdfs:seeAlso ?url .
+  FILTER(isIRI(?entity))
+  FILTER(STRSTARTS(STR(?url), "https://celltype.info/") ||
+         STRSTARTS(STR(?url), "https://rc1.celltype.info/"))
+
+  OPTIONAL { ?entity owl:deprecated ?dep . }
+  OPTIONAL {
+    ?ax a owl:Axiom ;
+        owl:annotatedSource ?entity ;
+        owl:annotatedProperty rdfs:seeAlso ;
+        owl:annotatedTarget ?url ;
+        rdfs:label ?lbl .
+  }
+  OPTIONAL {
+    ?axc a owl:Axiom ;
+         owl:annotatedSource ?entity ;
+         owl:annotatedProperty rdfs:seeAlso ;
+         owl:annotatedTarget ?url ;
+         rdfs:comment ?cmt .
+  }
+
+  BIND(BOUND(?dep) && ?dep = true AS ?isObsolete)
+  BIND(!REGEX(STR(?url), "^https://celltype\\.info/project/[0-9]+/dataset/[0-9]+/label/[0-9]+$") AS ?badUrl)
+  BIND(!BOUND(?lbl) AS ?noLabel)
+  BIND(BOUND(?lbl) && !REGEX(STR(?lbl), "^Transcriptomic reference data: [^|]+ \\| HCA dataset on CAP$") AS ?badLabel)
+  BIND(!BOUND(?cmt) AS ?noComment)
+
+  FILTER(?isObsolete || ?badUrl || ?noLabel || ?badLabel || ?noComment)
+
+  BIND(
+    IF(?isObsolete, "CAP seeAlso link on an obsolete class",
+    IF(?badUrl,     "CAP seeAlso URL does not match the production label pattern",
+    IF(?noLabel,    "CAP seeAlso link lacks an rdfs:label annotation",
+    IF(?badLabel,   "CAP seeAlso rdfs:label does not match 'Transcriptomic reference data: <cap label name> | HCA dataset on CAP'",
+                    "CAP seeAlso link lacks an rdfs:comment (dataset title) annotation"))))
+    AS ?issue)
+}
+ORDER BY ?entity ?url
