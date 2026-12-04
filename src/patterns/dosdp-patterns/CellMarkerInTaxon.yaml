@@ -1,0 +1,52 @@
+pattern_name: CellMarkerInTaxon
+pattern_iri: http://purl.obolibrary.org/obo/cl/CellMarkerInTaxon
+
+description: >-
+  Records a curated, species-specific marker gene for an existing cell type
+  as a general class inclusion (GCI) axiom: in the given taxon, every
+  instance of the cell type expresses the marker gene product.
+  i.e. ('cell type' and ('in taxon' some 'taxon')) SubClassOf (expresses some 'marker').
+  The GCI carries the supporting references (atlas paper, literature) and the
+  tracker issue as axiom annotations. One row = one marker in one cell type in
+  one taxon. Only positive markers are recorded this way; low or absent
+  expression is recorded in the textual definition only. The marker MUST also
+  be mentioned, with its species, in the textual definition of the cell type.
+  This pattern adds no new classes and no labels, definitions or synonyms.
+  It is used for markers curated from the Cell Annotation Platform (CAP); see
+  docs/cap_markers.md and https://github.com/obophenotype/cell-ontology/issues/3890.
+  The pattern name starts with an upper-case letter so it is excluded from
+  `make matches` (it has no equivalence axiom to query against).
+
+classes:
+  cell: CL:0000000
+  gene product: PR:000000001
+  taxon: NCBITaxon:1
+
+relations:
+  in taxon: RO:0002162
+  expresses: RO:0002292
+
+annotationProperties:
+  xref: oio:hasDbXref
+
+vars:
+  cell: "'cell'"
+  marker: "'gene product'"
+  taxon: "'taxon'"
+
+data_list_vars:
+  pubs: xsd:string
+  issue: xsd:string
+
+logical_axioms:
+  - axiom_type: GCI
+    text: "(%s and ('in taxon' some %s)) SubClassOf ('expresses' some %s)"
+    vars:
+      - cell
+      - taxon
+      - marker
+    annotations:
+      - annotationProperty: xref
+        value: pubs
+      - annotationProperty: xref
+        value: issue
