@@ -38,6 +38,7 @@ jobs:
       pull-requests: write
     outputs:
       head_sha: ${{ steps.pr.outputs.head_sha }}
+      merged: ${{ steps.merged.outputs.merged }}
     env:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       REPO: ${{ github.repository }}
@@ -47,9 +48,20 @@ jobs:
         id: pr
         run: echo "head_sha=${{ github.event.pull_request.head.sha }}" >> "$GITHUB_OUTPUT"
       - name: Check branch is up to date with ${{ env.DEFAULT_BRANCH }}
+        id: merged
         env:
           HEAD_SHA: ${{ steps.pr.outputs.head_sha }}
         run: |
+          # If the PR merged while this run was queued, a squash/rebase merge creates a new
+          # commit on the base branch that the branch SHA can never be "ahead of", so the
+          # compare below would always report it as behind. Nothing to check, diff or comment
+          # on then, so downstream jobs key off this output and skip too.
+          merged=$(gh api "repos/$REPO/pulls/$PR" -q .merged)
+          echo "merged=$merged" >> "$GITHUB_OUTPUT"
+          if [ "$merged" = "true" ]; then
+            echo "PR is already merged, skipping stale-branch check"
+            exit 0
+          fi
           behind=$(gh api "repos/$REPO/compare/$DEFAULT_BRANCH...$HEAD_SHA" -q .behind_by)
           echo "Branch is $behind commit(s) behind $DEFAULT_BRANCH"
           if [ "$behind" -ge 1 ]; then
@@ -64,6 +76,7 @@ jobs:
 
   classify_branch:
     needs: check
+    if: needs.check.outputs.merged != 'true'
     runs-on: ubuntu-latest
     container: obolibrary/odkfull:v1.6
     steps:
@@ -93,6 +106,7 @@ jobs:
 
   classify_main:
     needs: check
+    if: needs.check.outputs.merged != 'true'
     runs-on: ubuntu-latest
     container: obolibrary/odkfull:v1.6
     steps:
