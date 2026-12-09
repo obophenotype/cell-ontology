@@ -10,7 +10,7 @@
 # Required secrets:
 # - AI4C_AGENT_APP_ID
 # - AI4C_AGENT_PRIVATE_KEY
-# - CLAUDE_CODE_OAUTH_TOKEN
+# - ANTHROPIC_API_KEY (preferred when set) or CLAUDE_CODE_OAUTH_TOKEN
 #
 # Configuration:
 # - .github/ai-controllers.json (list of authorized usernames)
@@ -349,7 +349,11 @@ jobs:
       - name: Run Claude Code
         uses: anthropics/claude-code-action@v1
         with:
-          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          # Auth: the ANTHROPIC_API_KEY secret, when present, is used exclusively
+          # (pay-per-use); delete it to return to CLAUDE_CODE_OAUTH_TOKEN (Claude
+          # subscription). Same convention as geneontology/go-ontology.
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          claude_code_oauth_token: ${{ secrets.ANTHROPIC_API_KEY == '' && secrets.CLAUDE_CODE_OAUTH_TOKEN || '' }}
           github_token: ${{ steps.app-token.outputs.token }}
           allowed_bots: "claude,github-actions"
           show_full_output: true

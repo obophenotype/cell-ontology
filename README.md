@@ -55,7 +55,7 @@ DOI:[10.1038/s41597-026-07173-8](https://doi.org/10.1038/s41597-026-07173-8)
 
 ## GitHub Actions Triggers
 
-To trigger an automated human readable diff, add the following tag to a comment in your pull request: #gogoeditdiff
+A human readable ROBOT diff (edit file and classified -base file) is posted to your pull request automatically on every push, if the PR changes the ontology sources (e.g. `src/ontology/cl-edit.owl`, components or imports).
 
 ## Applications
 
