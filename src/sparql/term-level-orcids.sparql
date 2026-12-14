@@ -1,0 +1,37 @@
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX terms: <http://purl.org/dc/terms/>
+PREFIX dc: <http://purl.org/dc/elements/1.1/>
+
+# Collect all distinct ORCID IRIs used as term-level contributor / creator
+# values (terms:contributor, terms:creator, dc:creator) and emit them as
+# ontology-level terms:contributor annotations on a dummy ontology IRI.
+#
+# The resulting TTL is consumed by robot `annotate --annotation-file`
+# (see cl.Makefile): that command transfers these ontology-level
+# annotations onto the target ontology regardless of the dummy IRI used
+# here.
+#
+# Values that are plain strings (e.g. "Claude", "GitHub Copilot") or
+# that use other vocabularies (Wikidata, GitHub teams, ROR) are
+# filtered out: only https://orcid.org/XXXX-XXXX-XXXX-XXXX IRIs are
+# kept. ORCID values that were asserted as plain strings (rather than
+# IRIs) are still picked up, normalised to https://, and emitted as
+# IRI contributors.
+
+CONSTRUCT {
+  <http://purl.obolibrary.org/obo/cl/contributor-rollup> a owl:Ontology ;
+      terms:contributor ?orcid .
+} WHERE {
+  {
+    SELECT DISTINCT ?orcid WHERE {
+      ?term ?prop ?value .
+      VALUES ?prop { terms:contributor terms:creator dc:creator }
+      FILTER(isIRI(?term))
+      BIND(STR(?value) AS ?v)
+      FILTER(REGEX(?v,
+        "^https?://orcid\\.org/[0-9]{4}-[0-9]{4}-[0-9]{4}-[0-9]{3}(?:[0-9]|X)$"))
+      BIND(IRI(REPLACE(?v, "^http://", "https://")) AS ?orcid)
+    }
+  }
+}
