@@ -426,3 +426,18 @@ $(REPORTDIR)/general_cell_types_upper_slim_report.csv: $(TEMPLATEDIR)/general_ce
 $(REPORTDIR)/kidney_upper_slim_report.csv: $(TEMPLATEDIR)/kidney_upper_slim.csv
 	$(eval TERM_ID := $(TERM_kidney))
 	$(COVERAGECMD)
+
+# ----------------------------------------
+# CAP marker GCIs (issue #3890, docs/cap_markers.md)
+# ----------------------------------------
+# Validate the curator template before DOSDP compiles it into
+# definitions.owl. Order-only, so it runs whenever the pattern output is
+# considered but does not by itself force a rebuild.
+CAP_MARKERS_TSV=$(PATTERNDIR)/data/default/CellMarkerInTaxon.tsv
+
+.PHONY: validate_cap_markers
+validate_cap_markers: $(CAP_MARKERS_TSV) $(SRC)
+	python3 $(SCRIPTSDIR)/validate_cap_markers.py $(CAP_MARKERS_TSV) $(SRC) $(IMPORTDIR)/pr_terms.txt
+
+$(PATTERNDIR)/data/default/CellMarkerInTaxon.ofn: | validate_cap_markers
+test: validate_cap_markers
