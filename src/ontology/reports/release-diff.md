@@ -7,7 +7,7 @@
 
 ## Right
 - Ontology IRI: `http://purl.obolibrary.org/obo/cl.owl`
-- Version IRI: `http://purl.obolibrary.org/obo/cl/releases/2026-12-21/cl.owl`
+- Version IRI: `http://purl.obolibrary.org/obo/cl/releases/2026-12-22/cl.owl`
 - Loaded from: `file:/work/src/ontology/cl.owl`
 
 ### Ontology imports 
@@ -19,7 +19,7 @@
 - [versionInfo](http://www.w3.org/2002/07/owl#versionInfo) "2026-11-13" 
 
 #### Added
-- [versionInfo](http://www.w3.org/2002/07/owl#versionInfo) "2026-12-21" 
+- [versionInfo](http://www.w3.org/2002/07/owl#versionInfo) "2026-12-22" 
 
 
 ### LHA Pmch Glut_1 glutamatergic neuron (Mmus) `http://purl.obolibrary.org/obo/CL_4301002`
@@ -74,23 +74,23 @@
 - [Mullerian duct mesenchymal cell](http://purl.obolibrary.org/obo/CL_0020155) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [mouse_subset](http://purl.obolibrary.org/obo/cl#mouse_subset) 
 
 - [Mullerian duct mesenchymal cell](http://purl.obolibrary.org/obo/CL_0020155) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A mesenchymal cell that is part of the Mullerian duct, where it surrounds the Mullerian duct epithelium during development. This cell type is the target of anti-Mullerian hormone: in males, anti-Mullerian hormone signalling through its receptor on this cell drives regression of the adjacent duct epithelium (Kobayashi et al., 2011; Saatcioglu et al., 2019). In females, the cell persists and, in mouse, gives rise to most of the mesenchyme of the oviduct and to stromal and smooth muscle cells on the anti-mesometrial side of the uterus (Zhao et al., 2022). In human, this cell type is characterised by expression of AMHR2 and CNTN1 (Lorenzi et al., 2025)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:36204418" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:31232694" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:41407855" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:36204418" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:22970108" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:21490063" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:31232694" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:41407855" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:21490063" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:22970108" 
 
 - [Mullerian duct mesenchymal cell](http://purl.obolibrary.org/obo/CL_0020155) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "Mullerian duct mesenchyme cell" 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:41407855" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:21490063" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:21490063" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:41407855" 
 
 - [Mullerian duct mesenchymal cell](http://purl.obolibrary.org/obo/CL_0020155) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Annotated as 'Mullerian duct stroma' (L3), 'Fetal M&uuml;llerian fibroblast' (L4) and 'Mesen_MullerianFib' (cell type label) in Supplementary Table 2 of the Human Female Reproductive System Cell Atlas v1 (Cohen et al., 2026). In the developing human reproductive tract, an AMHR2+ CNTN1+ Mullerian duct mesenchyme is identified up to about 9-10 weeks post-conception (PMID:41407855). In mouse, the Wolffian duct mesenchyme also contributes to the uterus, on the mesometrial side (PMID:36204418), so this cell is not the only source of mesenchyme in the female reproductive tract." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "doi:10.64898/2026.06.10.731198" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "doi:10.64898/2026.06.10.731198" 
 
 - [Mullerian duct mesenchymal cell](http://purl.obolibrary.org/obo/CL_0020155) [label](http://www.w3.org/2000/01/rdf-schema#label) "Mullerian duct mesenchymal cell" 
 
@@ -138,20 +138,25 @@
 ### OFFx cell `http://purl.obolibrary.org/obo/CL_4033036`
 #### Removed
 - [OFFx cell](http://purl.obolibrary.org/obo/CL_4033036) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set ARHGAP6, ENSG00000278254 can identify the Human cell type http://purl.obolibrary.org/obo/CL_4033036 in the retina with a confidence of 0.785018957 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
 
 - [OFFx cell](http://purl.obolibrary.org/obo/CL_4033036) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set ENSG00000278254, ERBB4 can identify the Human cell type http://purl.obolibrary.org/obo/CL_4033036 in the retina with a confidence of 0.722779636 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
 
 - [OFFx cell](http://purl.obolibrary.org/obo/CL_4033036) [see also](http://www.w3.org/2000/01/rdf-schema#seeAlso) [1157](https://celltype.info/project/544/dataset/1157) 
   - [label](http://www.w3.org/2000/01/rdf-schema#label) "reference transcriptomic data on Cell Annotation Platform" 
 
 #### Added
 - [OFFx cell](http://purl.obolibrary.org/obo/CL_4033036) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set ARHGAP6, ENSG00000278254 can identify the Human cell type OFFx cell in the retina with a confidence of 0.785018957 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
 
 - [OFFx cell](http://purl.obolibrary.org/obo/CL_4033036) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set ENSG00000278254, ERBB4 can identify the Human cell type OFFx cell in the retina with a confidence of 0.722779636 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+
+- [OFFx cell](http://purl.obolibrary.org/obo/CL_4033036) [see also](http://www.w3.org/2000/01/rdf-schema#seeAlso) "https://celltype.info/project/544/dataset/1157/label/214554" 
+  - [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Single cell atlas of the human retina - Bipolar cell subclass - scRNA-seq" 
+
+  - [label](http://www.w3.org/2000/01/rdf-schema#label) "Transcriptomic reference data: OFFx cell | HCA dataset on CAP" 
 
 
 ### ON midget ganglion cell `http://purl.obolibrary.org/obo/CL_4033046`
@@ -175,20 +180,25 @@
 ### ON-blue cone bipolar cell `http://purl.obolibrary.org/obo/CL_4033019`
 #### Removed
 - [ON-blue cone bipolar cell](http://purl.obolibrary.org/obo/CL_4033019) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set SORCS3, TAFA1 can identify the Human cell type http://purl.obolibrary.org/obo/CL_4033019 in the retina with a confidence of 0.709302326 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
 
 - [ON-blue cone bipolar cell](http://purl.obolibrary.org/obo/CL_4033019) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set TAFA1, ENSG00000250971 can identify the Human cell type http://purl.obolibrary.org/obo/CL_4033019 in the retina with a confidence of 0.797269292 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
 
 - [ON-blue cone bipolar cell](http://purl.obolibrary.org/obo/CL_4033019) [see also](http://www.w3.org/2000/01/rdf-schema#seeAlso) [1157](https://celltype.info/project/544/dataset/1157) 
   - [label](http://www.w3.org/2000/01/rdf-schema#label) "reference transcriptomic data on Cell Annotation Platform" 
 
 #### Added
 - [ON-blue cone bipolar cell](http://purl.obolibrary.org/obo/CL_4033019) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set SORCS3, TAFA1 can identify the Human cell type ON-blue cone bipolar cell in the retina with a confidence of 0.709302326 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
 
 - [ON-blue cone bipolar cell](http://purl.obolibrary.org/obo/CL_4033019) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set TAFA1, ENSG00000250971 can identify the Human cell type ON-blue cone bipolar cell in the retina with a confidence of 0.797269292 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+
+- [ON-blue cone bipolar cell](http://purl.obolibrary.org/obo/CL_4033019) [see also](http://www.w3.org/2000/01/rdf-schema#seeAlso) "https://celltype.info/project/544/dataset/1157/label/214557" 
+  - [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Single cell atlas of the human retina - Bipolar cell subclass - scRNA-seq" 
+
+  - [label](http://www.w3.org/2000/01/rdf-schema#label) "Transcriptomic reference data: ON-blue cone bipolar cell | HCA dataset on CAP" 
 
 
 ### PMv-TMv Pitx2 Glut glutamatergic neuron (Mmus) `http://purl.obolibrary.org/obo/CL_4300176`
@@ -285,24 +295,24 @@
 - [amelanotic hair follicle melanocyte](http://purl.obolibrary.org/obo/CL_0019050) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [mouse_subset](http://purl.obolibrary.org/obo/cl#mouse_subset) 
 
 - [amelanotic hair follicle melanocyte](http://purl.obolibrary.org/obo/CL_0019050) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A hair follicle melanocyte that lacks visible melanin pigment. These cells are found in the outer root sheath of the middle and lower hair follicle and in the peripheral-proximal hair bulb, and are less differentiated than pigmented hair follicle melanocytes." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:9125754" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:1431226" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:27690000" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:9125754" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:35682684" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:27690000" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:1431226" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:35682684" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:15541025" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:15541025" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:13833821" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:13833821" 
 
 - [amelanotic hair follicle melanocyte](http://purl.obolibrary.org/obo/CL_0019050) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Marker expression differs between species: melanocyte stem cells and progenitors in the mouse outer root sheath have been reported to express DCT and TRP1 but not TYR (Chen et al., 2016, citing Lin and Fisher, 2007), whereas amelanotic outer root sheath melanocytes in human white hair express TYR mRNA and protein but contain no melanin (Takada et al., 1992). The literature often includes melanocyte stem cells among amelanotic melanocytes. In CL they are a separate class: unpigmented melanocytic cells in the stem cell niche of the bulge, lower permanent portion and secondary hair germ should be annotated as melanocyte stem cell (Joshi et al., 2019)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:27690000" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:1431226" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:1431226" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:27690000" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:31017901" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:31017901" 
 
 - [amelanotic hair follicle melanocyte](http://purl.obolibrary.org/obo/CL_0019050) [label](http://www.w3.org/2000/01/rdf-schema#label) "amelanotic hair follicle melanocyte"@en 
 
@@ -359,7 +369,7 @@
 - [cardiac melanocyte](http://purl.obolibrary.org/obo/CL_0019062) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [mouse_subset](http://purl.obolibrary.org/obo/cl#mouse_subset) 
 
 - [cardiac melanocyte](http://purl.obolibrary.org/obo/CL_0019062) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A melanocyte that is part of the heart. Cardiac melanocytes are found in the cardiac valves, the septum and the major arteries and veins of the heart." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:34274976" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:34274976" 
 
 - [cardiac melanocyte](http://purl.obolibrary.org/obo/CL_0019062) [label](http://www.w3.org/2000/01/rdf-schema#label) "cardiac melanocyte"@en 
 
@@ -386,7 +396,7 @@
 - [cardiac valve melanocyte](http://purl.obolibrary.org/obo/CL_0019063) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [mouse_subset](http://purl.obolibrary.org/obo/cl#mouse_subset) 
 
 - [cardiac valve melanocyte](http://purl.obolibrary.org/obo/CL_0019063) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A melanocyte that is part of a cardiac valve." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:34274976" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:34274976" 
 
 - [cardiac valve melanocyte](http://purl.obolibrary.org/obo/CL_0019063) [label](http://www.w3.org/2000/01/rdf-schema#label) "cardiac valve melanocyte"@en 
 
@@ -411,10 +421,10 @@
 - [choroidal melanocyte](http://purl.obolibrary.org/obo/CL_0019054) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [mouse_subset](http://purl.obolibrary.org/obo/cl#mouse_subset) 
 
 - [choroidal melanocyte](http://purl.obolibrary.org/obo/CL_0019054) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A uveal melanocyte that is part of the choroid." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:32797202" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:32797202" 
 
 - [choroidal melanocyte](http://purl.obolibrary.org/obo/CL_0019054) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "In humans, choroidal melanocytes lie in the vascular layers below the choriocapillaris, some in a perivascular position, and in the suprachoroid lamina, where they are fusiform (McMenamin et al., 2020)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:32797202" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:32797202" 
 
 - [choroidal melanocyte](http://purl.obolibrary.org/obo/CL_0019054) [label](http://www.w3.org/2000/01/rdf-schema#label) "choroidal melanocyte"@en 
 
@@ -441,7 +451,7 @@
 - [ciliary body stromal melanocyte](http://purl.obolibrary.org/obo/CL_0019056) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [mouse_subset](http://purl.obolibrary.org/obo/cl#mouse_subset) 
 
 - [ciliary body stromal melanocyte](http://purl.obolibrary.org/obo/CL_0019056) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A uveal melanocyte that is part of the stroma of the ciliary body." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:18346089" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:18346089" 
 
 - [ciliary body stromal melanocyte](http://purl.obolibrary.org/obo/CL_0019056) [label](http://www.w3.org/2000/01/rdf-schema#label) "ciliary body stromal melanocyte"@en 
 
@@ -459,13 +469,13 @@
 #### Added
 - Class: [ciliary stroma](http://purl.obolibrary.org/obo/UBERON_0009016) 
 
-- [ciliary stroma](http://purl.obolibrary.org/obo/UBERON_0009016) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "EMAPA:35241" 
+- [ciliary stroma](http://purl.obolibrary.org/obo/UBERON_0009016) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "EMAPA:35241" 
 
-- [ciliary stroma](http://purl.obolibrary.org/obo/UBERON_0009016) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "FMA:312260" 
+- [ciliary stroma](http://purl.obolibrary.org/obo/UBERON_0009016) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "FMA:312260" 
 
-- [ciliary stroma](http://purl.obolibrary.org/obo/UBERON_0009016) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "MA:0001239" 
+- [ciliary stroma](http://purl.obolibrary.org/obo/UBERON_0009016) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "MA:0001239" 
 
-- [ciliary stroma](http://purl.obolibrary.org/obo/UBERON_0009016) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "SCTID:280868008" 
+- [ciliary stroma](http://purl.obolibrary.org/obo/UBERON_0009016) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "SCTID:280868008" 
 
 - [ciliary stroma](http://purl.obolibrary.org/obo/UBERON_0009016) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "ocular ciliary stroma" 
 
@@ -489,7 +499,7 @@
 - [colonocyte progenitor cell](http://purl.obolibrary.org/obo/CL_0019039) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) [3843](https://github.com/obophenotype/cell-ontology/issues/3843) 
 
 - [colonocyte progenitor cell](http://purl.obolibrary.org/obo/CL_0019039) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "An enterocyte progenitor cell that is part of the epithelium of the colon. In human, these cells are proliferating cells of the colonocyte lineage, in contrast to the post-mitotic lower crypt colonocytes." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:35158099" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:35158099" 
 
 - [colonocyte progenitor cell](http://purl.obolibrary.org/obo/CL_0019039) [see also](http://www.w3.org/2000/01/rdf-schema#seeAlso) "https://celltype.info/project/1070/dataset/3546/label/951557" 
   - [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Human Gut Cell Atlas (HGCA) v1 - Epithelial" 
@@ -500,17 +510,17 @@
 ### cone retinal bipolar cell `http://purl.obolibrary.org/obo/CL_0000752`
 #### Removed
 - [cone retinal bipolar cell](http://purl.obolibrary.org/obo/CL_0000752) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set COL19A1, DOK5 can identify the Human cell type http://purl.obolibrary.org/obo/CL_0000752 in the retina with a confidence of 0.843060252 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
 
 - [cone retinal bipolar cell](http://purl.obolibrary.org/obo/CL_0000752) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set DOK5, ST6GALNAC3 can identify the Human cell type http://purl.obolibrary.org/obo/CL_0000752 in the retina with a confidence of 0.782434709 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
 
 #### Added
 - [cone retinal bipolar cell](http://purl.obolibrary.org/obo/CL_0000752) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set COL19A1, DOK5 can identify the Human cell type cone retinal bipolar cell in the retina with a confidence of 0.843060252 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
 
 - [cone retinal bipolar cell](http://purl.obolibrary.org/obo/CL_0000752) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set DOK5, ST6GALNAC3 can identify the Human cell type cone retinal bipolar cell in the retina with a confidence of 0.782434709 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
 
 
 ### conjunctival melanocyte `http://purl.obolibrary.org/obo/CL_0019057`
@@ -527,7 +537,7 @@
 - [conjunctival melanocyte](http://purl.obolibrary.org/obo/CL_0019057) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [mouse_subset](http://purl.obolibrary.org/obo/cl#mouse_subset) 
 
 - [conjunctival melanocyte](http://purl.obolibrary.org/obo/CL_0019057) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A melanocyte located in the basal layer of the conjunctival epithelium." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:26556007" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:26556007" 
 
 - [conjunctival melanocyte](http://purl.obolibrary.org/obo/CL_0019057) [label](http://www.w3.org/2000/01/rdf-schema#label) "conjunctival melanocyte"@en 
 
@@ -556,15 +566,15 @@
 - [connective tissue melanocyte](http://purl.obolibrary.org/obo/CL_0019065) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [mouse_subset](http://purl.obolibrary.org/obo/cl#mouse_subset) 
 
 - [connective tissue melanocyte](http://purl.obolibrary.org/obo/CL_0019065) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A melanocyte located in connective tissue rather than in an epithelium. Connective tissue melanocytes are found in the dermis, the stroma of the uvea, the subepithelial connective tissue of the inner ear, the leptomeninges and the heart." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:29873410" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:18346089" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:33075185" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:26635543" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:18346089" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:34274976" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:26635543" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:29873410" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:34274976" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:33075185" 
 
 - [connective tissue melanocyte](http://purl.obolibrary.org/obo/CL_0019065) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Grouping class that contrasts with epithelial melanocyte. Subclasses are asserted rather than inferred, because Uberon does not consistently classify these locations (e.g. dermis, optic choroid, cardiac valve, leptomeninx) as connective tissue." 
 
@@ -593,17 +603,17 @@
 - [corneal basal epithelial cell](http://purl.obolibrary.org/obo/CL_0020152) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [mouse_subset](http://purl.obolibrary.org/obo/cl#mouse_subset) 
 
 - [corneal basal epithelial cell](http://purl.obolibrary.org/obo/CL_0020152) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "corneal basal cell" 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:29380756" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:29380756" 
 
 - [corneal basal epithelial cell](http://purl.obolibrary.org/obo/CL_0020152) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Besides stem and transit amplifying cells, corneal basal cells are the only corneal epithelial cells capable of mitosis (Sridhar, 2018). In humans, they also express the hemidesmosome integrin gene ITGB4 (Catal&agrave; et al., 2021)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:34741068" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:34741068" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:29380756" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:29380756" 
 
 - [corneal basal epithelial cell](http://purl.obolibrary.org/obo/CL_0020152) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A corneal epithelial cell that forms the single innermost layer of the corneal epithelium, resting on the epithelial basement membrane to which it is attached by hemidesmosomes. In humans, it is distinguished from wing and superficial corneal epithelial cells by expression of LAMA3 and NTRK2 (van Zyl et al., 2022)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:29380756" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:35858321" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:35858321" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:29380756" 
 
 - [corneal basal epithelial cell](http://purl.obolibrary.org/obo/CL_0020152) [label](http://www.w3.org/2000/01/rdf-schema#label) "corneal basal epithelial cell" 
 
@@ -636,18 +646,18 @@
 - [corneal limbal wing epithelial cell](http://purl.obolibrary.org/obo/CL_0020150) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [mouse_subset](http://purl.obolibrary.org/obo/cl#mouse_subset) 
 
 - [corneal limbal wing epithelial cell](http://purl.obolibrary.org/obo/CL_0020150) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "suprabasal limbal epithelial cell" 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:2424919" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:2424919" 
 
 - [corneal limbal wing epithelial cell](http://purl.obolibrary.org/obo/CL_0020150) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A corneal limbus epithelial cell that is located in the suprabasal (wing) layers of the epithelium of the corneal limbus, above the limbal basal layer that holds the limbal epithelial stem cells and below the limbal superficial cells. In humans, this cell type is characterised by co-expression of KRT15 with the corneal keratin KRT12 and with GJB6, which distinguishes it from limbal basal cells (KRT12-negative, GJB6-negative) and from conjunctival wing cells (KRT13-positive) (van Zyl et al., 2022). Expression of corneal-type keratin in suprabasal but not basal limbal cells marks this layer as more differentiated than the limbal basal layer (Schermer et al., 1986)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:35858321" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:35858321" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:2424919" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:2424919" 
 
 - [corneal limbal wing epithelial cell](http://purl.obolibrary.org/obo/CL_0020150) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "limbal wing cell" 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:35858321" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:35858321" 
 
 - [corneal limbal wing epithelial cell](http://purl.obolibrary.org/obo/CL_0020150) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "limbal wing epithelial cell" 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:35858321" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:35858321" 
 
 - [corneal limbal wing epithelial cell](http://purl.obolibrary.org/obo/CL_0020150) [label](http://www.w3.org/2000/01/rdf-schema#label) "corneal limbal wing epithelial cell" 
 
@@ -672,19 +682,19 @@
 - [corneal limbus epithelial cell](http://purl.obolibrary.org/obo/CL_0020149) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [mouse_subset](http://purl.obolibrary.org/obo/cl#mouse_subset) 
 
 - [corneal limbus epithelial cell](http://purl.obolibrary.org/obo/CL_0020149) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A stratified squamous epithelial cell that is part of the epithelium of the corneal limbus, the border zone between the cornea and the sclera where the corneal and conjunctival epithelia meet (van Zyl et al., 2022). The limbal epithelium is nonkeratinized and 7-10 cell layers thick, with basal, wing and superficial layers; its basal layer holds the limbal epithelial stem cells (Dziasko and Daniels, 2016; Schermer et al., 1986)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:27151422" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "doi:10.5772/26870" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "doi:10.5772/26870" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:35858321" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:35858321" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:2424919" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:2424919" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:27151422" 
 
 - [corneal limbus epithelial cell](http://purl.obolibrary.org/obo/CL_0020149) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "limbal epithelial cell" 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:35858321" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:35858321" 
 
 - [corneal limbus epithelial cell](http://purl.obolibrary.org/obo/CL_0020149) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Limbal epithelial cells have expression profiles that reflect this transitional location: limbal wing cells are transcriptionally closer to corneal epithelial cells, whereas limbal basal and superficial cells are closer to their conjunctival counterparts (van Zyl et al., 2022)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:35858321" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:35858321" 
 
 - [corneal limbus epithelial cell](http://purl.obolibrary.org/obo/CL_0020149) [label](http://www.w3.org/2000/01/rdf-schema#label) "corneal limbus epithelial cell" 
 
@@ -713,12 +723,12 @@
 - [corneal superficial epithelial cell](http://purl.obolibrary.org/obo/CL_0020147) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [mouse_subset](http://purl.obolibrary.org/obo/cl#mouse_subset) 
 
 - [corneal superficial epithelial cell](http://purl.obolibrary.org/obo/CL_0020147) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A corneal epithelial cell located in the outermost (superficial) layers of the corneal epithelium, above the corneal wing cells. In humans, it expresses the keratin KRT24, BCAS1 and the membrane-associated mucin MUC16 (PMID:35858321; PMID:34381080)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:35858321" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:35858321" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:34381080" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:34381080" 
 
 - [corneal superficial epithelial cell](http://purl.obolibrary.org/obo/CL_0020147) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "corneal superficial cell" 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:41060151" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:41060151" 
 
 - [corneal superficial epithelial cell](http://purl.obolibrary.org/obo/CL_0020147) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Corneal superficial cells mainly express MUC16, whereas limbal and conjunctival superficial cells mainly express MUC4 (PMID:35858321). KRT24 is detected in the superficial corneal epithelium but not in the limbal epithelium (PMID:34381080)." 
 
@@ -745,24 +755,24 @@
 - [crypt epithelial cell of palatine tonsil](http://purl.obolibrary.org/obo/CL_0020145) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [mouse_subset](http://purl.obolibrary.org/obo/cl#mouse_subset) 
 
 - [crypt epithelial cell of palatine tonsil](http://purl.obolibrary.org/obo/CL_0020145) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "tonsil crypt reticulated epithelial cell" 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:34430822" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:34430822" 
 
 - [crypt epithelial cell of palatine tonsil](http://purl.obolibrary.org/obo/CL_0020145) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "tonsil lymphoepithelial cell" 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:34430822" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:34430822" 
 
 - [crypt epithelial cell of palatine tonsil](http://purl.obolibrary.org/obo/CL_0020145) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A specialized reticulated epithelial cell forming the lymphoepithelium that lines the crypts of the palatine tonsil. It is interspersed with infiltrating lymphocytes, has a discontinuous or absent basement membrane, and expresses the simple-epithelial keratins KRT8, KRT18 and KRT19 (in contrast to the KRT5/KRT14 surface epithelium). It forms the structural epithelial barrier of the crypt reticulated epithelium and, together with co-resident microfold (M) cells, supports luminal antigen sampling and delivery to the underlying mucosa-associated lymphoid tissue. Microfold cells are a distinct antigen-transporting cell type co-resident in the same reticulated epithelium (defined by SPIB/SOX8/GP2); they are NOT a subtype of this crypt epithelial cell." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:34430822" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "doi:10.4067/S0717-95022012000400034" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "doi:10.33899/mmed.2020.164164" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:41518352" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "doi:10.4067/S0717-95022012000400034" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:34430822" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:38301653" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "doi:10.33899/mmed.2020.164164" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:41518352" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:38301653" 
 
 - [crypt epithelial cell of palatine tonsil](http://purl.obolibrary.org/obo/CL_0020145) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "reticulated crypt epithelial cell of palatine tonsil" 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:38301653" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:38301653" 
 
 - [crypt epithelial cell of palatine tonsil](http://purl.obolibrary.org/obo/CL_0020145) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Published studies do not fully agree on how crypt-specific the simple-epithelial keratins K8/K18/K19 are. Okda et al. (doi:10.1101/2021.05.03.442542) explicitly supports a clean surface-vs-crypt dichotomy, using K5/K14 as markers of the surface stratified epithelium and K8/K18 and K19 as markers of the tonsillar crypts. In contrast, Mischke et al. 1991 (PMID:1708954) reports that the tonsil surface epithelium's own keratin profile already includes K8 and K19 (alongside K4/K5/K6/K13/K14/K16), and that crypt epithelium differs from surface mainly by reduced K4/K13 rather than by a clean switch to a distinct K8/K18/K19 program. Users of this term should be aware of this inter-study tension when interpreting the surface-vs-crypt keratin distinction in the definition." 
 
@@ -778,31 +788,31 @@
 ### crypt top colonocyte `http://purl.obolibrary.org/obo/CL_1000347`
 #### Removed
 - [crypt top colonocyte](http://purl.obolibrary.org/obo/CL_1000347) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A mature, surface colonocyte at the top of the crypt of Lieberkuhn. This cell is responsible for the absorption, transport, and metabolization of short-chain fatty acids (SCFAs) produced by gut bacteria, as well as the transport and absorption of water and electrolytes." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:34497389" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:tfm" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:23821742" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:16870803" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:16870803" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:34497389" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:tfm" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:23821742" 
 
 #### Added
 - [crypt top colonocyte](http://purl.obolibrary.org/obo/CL_1000347) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) [3847](https://github.com/obophenotype/cell-ontology/issues/3847) 
 
 - [crypt top colonocyte](http://purl.obolibrary.org/obo/CL_1000347) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A mature, surface colonocyte at the top of the crypt of Lieberkuhn. This cell is responsible for the absorption, transport, and metabolization of short-chain fatty acids (SCFAs) produced by gut bacteria, as well as the transport and absorption of water and electrolytes. In human, this cell type is marked by high expression of AQP8, CEACAM7, and SLC26A3." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:34497389" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:22081019" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:22081019" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:tfm" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:23821742" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:10666389" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:10666389" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:16870803" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:16870803" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:11231887" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:tfm" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:34497389" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:11231887" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:23821742" 
 
 - [crypt top colonocyte](http://purl.obolibrary.org/obo/CL_1000347) [see also](http://www.w3.org/2000/01/rdf-schema#seeAlso) "https://celltype.info/project/1070/dataset/3546/label/951559" 
   - [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Human Gut Cell Atlas (HGCA) v1 - Epithelial" 
@@ -813,13 +823,13 @@
 ### dark melanocyte `http://purl.obolibrary.org/obo/CL_0002566`
 #### Removed
 - [dark melanocyte](http://purl.obolibrary.org/obo/CL_0002566) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A melanocyte that appears darker due to content or amount of melanin granules." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:tfm" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:tfm" 
 
 - [dark melanocyte](http://purl.obolibrary.org/obo/CL_0002566) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "melanotic melanocyte" 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:10985850" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:10985850" 
 
 - [dark melanocyte](http://purl.obolibrary.org/obo/CL_0002566) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "melanotic melanophore" 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:10985850" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:10985850" 
 
 - [dark melanocyte](http://purl.obolibrary.org/obo/CL_0002566) [label](http://www.w3.org/2000/01/rdf-schema#label) "dark melanocyte" 
 
@@ -829,13 +839,13 @@
 - [dark melanocyte](http://purl.obolibrary.org/obo/CL_0002566) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "dark melanocyte" 
 
 - [dark melanocyte](http://purl.obolibrary.org/obo/CL_0002566) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "melanotic melanophore" 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:10985850" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:10985850" 
 
 - [dark melanocyte](http://purl.obolibrary.org/obo/CL_0002566) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A melanocyte that produces melanin and contains pigmented melanosomes." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:9125754" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:9125754" 
 
 - [dark melanocyte](http://purl.obolibrary.org/obo/CL_0002566) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Most differentiated melanocytes are melanotic. The distinction from amelanotic melanocyte is most useful where pigmented and unpigmented melanocytes occur together, as in the hair follicle (Tobin and Bystryn, 1996)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:9125754" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:9125754" 
 
 - [dark melanocyte](http://purl.obolibrary.org/obo/CL_0002566) [label](http://www.w3.org/2000/01/rdf-schema#label) "melanotic melanocyte" 
 
@@ -849,77 +859,97 @@
 ### diffuse bipolar 1 cell `http://purl.obolibrary.org/obo/CL_4033027`
 #### Removed
 - [diffuse bipolar 1 cell](http://purl.obolibrary.org/obo/CL_4033027) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set LAMA3, EBF1 can identify the Human cell type http://purl.obolibrary.org/obo/CL_4033027 in the retina with a confidence of 0.917474411 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
 
 - [diffuse bipolar 1 cell](http://purl.obolibrary.org/obo/CL_4033027) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set NXPH2, EBF1 can identify the Human cell type http://purl.obolibrary.org/obo/CL_4033027 in the retina with a confidence of 0.752547687 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
 
 - [diffuse bipolar 1 cell](http://purl.obolibrary.org/obo/CL_4033027) [see also](http://www.w3.org/2000/01/rdf-schema#seeAlso) [1157](https://celltype.info/project/544/dataset/1157) 
   - [label](http://www.w3.org/2000/01/rdf-schema#label) "reference transcriptomic data on Cell Annotation Platform" 
 
 #### Added
 - [diffuse bipolar 1 cell](http://purl.obolibrary.org/obo/CL_4033027) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set LAMA3, EBF1 can identify the Human cell type diffuse bipolar 1 cell in the retina with a confidence of 0.917474411 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
 
 - [diffuse bipolar 1 cell](http://purl.obolibrary.org/obo/CL_4033027) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set NXPH2, EBF1 can identify the Human cell type diffuse bipolar 1 cell in the retina with a confidence of 0.752547687 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+
+- [diffuse bipolar 1 cell](http://purl.obolibrary.org/obo/CL_4033027) [see also](http://www.w3.org/2000/01/rdf-schema#seeAlso) "https://celltype.info/project/544/dataset/1157/label/214556" 
+  - [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Single cell atlas of the human retina - Bipolar cell subclass - scRNA-seq" 
+
+  - [label](http://www.w3.org/2000/01/rdf-schema#label) "Transcriptomic reference data: diffuse bipolar 1 cell | HCA dataset on CAP" 
 
 
 ### diffuse bipolar 2 cell `http://purl.obolibrary.org/obo/CL_4033028`
 #### Removed
 - [diffuse bipolar 2 cell](http://purl.obolibrary.org/obo/CL_4033028) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set ENSG00000243004, ENSG00000249803 can identify the Human cell type http://purl.obolibrary.org/obo/CL_4033028 in the retina with a confidence of 0.770513807 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
 
 - [diffuse bipolar 2 cell](http://purl.obolibrary.org/obo/CL_4033028) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set TAFA4, DSCAM can identify the Human cell type http://purl.obolibrary.org/obo/CL_4033028 in the retina with a confidence of 0.886091243 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
 
 - [diffuse bipolar 2 cell](http://purl.obolibrary.org/obo/CL_4033028) [see also](http://www.w3.org/2000/01/rdf-schema#seeAlso) [1157](https://celltype.info/project/544/dataset/1157) 
   - [label](http://www.w3.org/2000/01/rdf-schema#label) "reference transcriptomic data on Cell Annotation Platform" 
 
 #### Added
 - [diffuse bipolar 2 cell](http://purl.obolibrary.org/obo/CL_4033028) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set ENSG00000243004, ENSG00000249803 can identify the Human cell type diffuse bipolar 2 cell in the retina with a confidence of 0.770513807 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
 
 - [diffuse bipolar 2 cell](http://purl.obolibrary.org/obo/CL_4033028) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set TAFA4, DSCAM can identify the Human cell type diffuse bipolar 2 cell in the retina with a confidence of 0.886091243 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+
+- [diffuse bipolar 2 cell](http://purl.obolibrary.org/obo/CL_4033028) [see also](http://www.w3.org/2000/01/rdf-schema#seeAlso) "https://celltype.info/project/544/dataset/1157/label/214555" 
+  - [label](http://www.w3.org/2000/01/rdf-schema#label) "Transcriptomic reference data: diffuse bipolar 2 cell | HCA dataset on CAP" 
+
+  - [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Single cell atlas of the human retina - Bipolar cell subclass - scRNA-seq" 
 
 
 ### diffuse bipolar 3a cell `http://purl.obolibrary.org/obo/CL_4033029`
 #### Removed
 - [diffuse bipolar 3a cell](http://purl.obolibrary.org/obo/CL_4033029) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set ENSG00000267109 can identify the Human cell type http://purl.obolibrary.org/obo/CL_4033029 in the retina with a confidence of 0.848827502 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
 
 - [diffuse bipolar 3a cell](http://purl.obolibrary.org/obo/CL_4033029) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set ERBB4 can identify the Human cell type http://purl.obolibrary.org/obo/CL_4033029 in the retina with a confidence of 0.949243066 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
 
 - [diffuse bipolar 3a cell](http://purl.obolibrary.org/obo/CL_4033029) [see also](http://www.w3.org/2000/01/rdf-schema#seeAlso) [1157](https://celltype.info/project/544/dataset/1157) 
   - [label](http://www.w3.org/2000/01/rdf-schema#label) "reference transcriptomic data on Cell Annotation Platform" 
 
 #### Added
 - [diffuse bipolar 3a cell](http://purl.obolibrary.org/obo/CL_4033029) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set ENSG00000267109 can identify the Human cell type diffuse bipolar 3a cell in the retina with a confidence of 0.848827502 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
 
 - [diffuse bipolar 3a cell](http://purl.obolibrary.org/obo/CL_4033029) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set ERBB4 can identify the Human cell type diffuse bipolar 3a cell in the retina with a confidence of 0.949243066 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+
+- [diffuse bipolar 3a cell](http://purl.obolibrary.org/obo/CL_4033029) [see also](http://www.w3.org/2000/01/rdf-schema#seeAlso) "https://celltype.info/project/544/dataset/1157/label/214559" 
+  - [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Single cell atlas of the human retina - Bipolar cell subclass - scRNA-seq" 
+
+  - [label](http://www.w3.org/2000/01/rdf-schema#label) "Transcriptomic reference data: diffuse bipolar 3a cell | HCA dataset on CAP" 
 
 
 ### diffuse bipolar 3b cell `http://purl.obolibrary.org/obo/CL_4033030`
 #### Removed
 - [diffuse bipolar 3b cell](http://purl.obolibrary.org/obo/CL_4033030) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set ABCA4, DPP10 can identify the Human cell type http://purl.obolibrary.org/obo/CL_4033030 in the retina with a confidence of 0.765019652 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
 
 - [diffuse bipolar 3b cell](http://purl.obolibrary.org/obo/CL_4033030) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set MEIS2, ENSG00000242021 can identify the Human cell type http://purl.obolibrary.org/obo/CL_4033030 in the retina with a confidence of 0.821782012 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
 
 - [diffuse bipolar 3b cell](http://purl.obolibrary.org/obo/CL_4033030) [see also](http://www.w3.org/2000/01/rdf-schema#seeAlso) [1157](https://celltype.info/project/544/dataset/1157) 
   - [label](http://www.w3.org/2000/01/rdf-schema#label) "reference transcriptomic data on Cell Annotation Platform" 
 
 #### Added
 - [diffuse bipolar 3b cell](http://purl.obolibrary.org/obo/CL_4033030) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set ABCA4, DPP10 can identify the Human cell type diffuse bipolar 3b cell in the retina with a confidence of 0.765019652 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
 
 - [diffuse bipolar 3b cell](http://purl.obolibrary.org/obo/CL_4033030) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set MEIS2, ENSG00000242021 can identify the Human cell type diffuse bipolar 3b cell in the retina with a confidence of 0.821782012 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+
+- [diffuse bipolar 3b cell](http://purl.obolibrary.org/obo/CL_4033030) [see also](http://www.w3.org/2000/01/rdf-schema#seeAlso) "https://celltype.info/project/544/dataset/1157/label/214561" 
+  - [label](http://www.w3.org/2000/01/rdf-schema#label) "Transcriptomic reference data: diffuse bipolar 3b cell | HCA dataset on CAP" 
+
+  - [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Single cell atlas of the human retina - Bipolar cell subclass - scRNA-seq" 
 
 
 ### diffuse bipolar 4 cell `http://purl.obolibrary.org/obo/CL_4033031`
@@ -927,28 +957,33 @@
 - [diffuse bipolar 4 cell](http://purl.obolibrary.org/obo/CL_4033031) [see also](http://www.w3.org/2000/01/rdf-schema#seeAlso) [1157](https://celltype.info/project/544/dataset/1157) 
   - [label](http://www.w3.org/2000/01/rdf-schema#label) "reference transcriptomic data on Cell Annotation Platform" 
 
+#### Added
+- [diffuse bipolar 4 cell](http://purl.obolibrary.org/obo/CL_4033031) [see also](http://www.w3.org/2000/01/rdf-schema#seeAlso) "https://celltype.info/project/544/dataset/1157/label/214560" 
+  - [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Single cell atlas of the human retina - Bipolar cell subclass - scRNA-seq" 
+
+  - [label](http://www.w3.org/2000/01/rdf-schema#label) "Transcriptomic reference data: diffuse bipolar 4 cell | HCA dataset on CAP" 
 
 
 ### diffuse bipolar 4a cell `http://purl.obolibrary.org/obo/CL_4033095`
 #### Removed
 - [diffuse bipolar 4a cell](http://purl.obolibrary.org/obo/CL_4033095) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set LINC01915 can identify the Human cell type http://purl.obolibrary.org/obo/CL_4033095 in the retina with a confidence of 0.814956496 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
 
 - [diffuse bipolar 4a cell](http://purl.obolibrary.org/obo/CL_4033095) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set LINC01915 can identify the Human cell type http://purl.obolibrary.org/obo/CL_4033095 in the retina with a confidence of 0.871187664 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
 
 - [diffuse bipolar 4a cell](http://purl.obolibrary.org/obo/CL_4033095) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set PAM, LAMA2 can identify the Human cell type http://purl.obolibrary.org/obo/CL_4033095 in the retina with a confidence of 0.608139214 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
 
 #### Added
 - [diffuse bipolar 4a cell](http://purl.obolibrary.org/obo/CL_4033095) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set LINC01915 can identify the Human cell type diffuse bipolar 4a cell in the retina with a confidence of 0.814956496 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
 
 - [diffuse bipolar 4a cell](http://purl.obolibrary.org/obo/CL_4033095) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set LINC01915 can identify the Human cell type diffuse bipolar 4a cell in the retina with a confidence of 0.871187664 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
 
 - [diffuse bipolar 4a cell](http://purl.obolibrary.org/obo/CL_4033095) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set PAM, LAMA2 can identify the Human cell type diffuse bipolar 4a cell in the retina with a confidence of 0.608139214 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
 
 - [diffuse bipolar 4a cell](http://purl.obolibrary.org/obo/CL_4033095) [see also](http://www.w3.org/2000/01/rdf-schema#seeAlso) "https://celltype.info/project/1080/dataset/3591/label/990209" 
   - [label](http://www.w3.org/2000/01/rdf-schema#label) "Transcriptomic reference data: DB4a | HCA dataset on CAP" 
@@ -964,11 +999,11 @@
 ### diffuse bipolar 4b cell `http://purl.obolibrary.org/obo/CL_4033096`
 #### Removed
 - [diffuse bipolar 4b cell](http://purl.obolibrary.org/obo/CL_4033096) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set PAM, LAMA2 can identify the Human cell type http://purl.obolibrary.org/obo/CL_4033096 in the retina with a confidence of 0.489741893 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
 
 #### Added
 - [diffuse bipolar 4b cell](http://purl.obolibrary.org/obo/CL_4033096) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set PAM, LAMA2 can identify the Human cell type diffuse bipolar 4b cell in the retina with a confidence of 0.489741893 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
 
 - [diffuse bipolar 4b cell](http://purl.obolibrary.org/obo/CL_4033096) [see also](http://www.w3.org/2000/01/rdf-schema#seeAlso) "https://celltype.info/project/1080/dataset/3591/label/990211" 
   - [label](http://www.w3.org/2000/01/rdf-schema#label) "Transcriptomic reference data: DB4b | HCA dataset on CAP" 
@@ -984,6 +1019,11 @@
 ### diffuse bipolar 5 cell `http://purl.obolibrary.org/obo/CL_4033085`
 
 #### Added
+- [diffuse bipolar 5 cell](http://purl.obolibrary.org/obo/CL_4033085) [see also](http://www.w3.org/2000/01/rdf-schema#seeAlso) "https://celltype.info/project/544/dataset/1157/label/214558" 
+  - [label](http://www.w3.org/2000/01/rdf-schema#label) "Transcriptomic reference data: diffuse bipolar 5 | HCA dataset on CAP" 
+
+  - [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Single cell atlas of the human retina - Bipolar cell subclass - scRNA-seq" 
+
 - [diffuse bipolar 5 cell](http://purl.obolibrary.org/obo/CL_4033085) [see also](http://www.w3.org/2000/01/rdf-schema#seeAlso) "https://celltype.info/project/1080/dataset/3591/label/990206" 
   - [label](http://www.w3.org/2000/01/rdf-schema#label) "Transcriptomic reference data: DB5 | HCA dataset on CAP" 
 
@@ -998,20 +1038,25 @@
 ### diffuse bipolar 6 cell `http://purl.obolibrary.org/obo/CL_4033032`
 #### Removed
 - [diffuse bipolar 6 cell](http://purl.obolibrary.org/obo/CL_4033032) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set ENSG00000275443 can identify the Human cell type http://purl.obolibrary.org/obo/CL_4033032 in the retina with a confidence of 0.817444508 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
 
 - [diffuse bipolar 6 cell](http://purl.obolibrary.org/obo/CL_4033032) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set ENSG00000275443 can identify the Human cell type http://purl.obolibrary.org/obo/CL_4033032 in the retina with a confidence of 0.877512571 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
 
 - [diffuse bipolar 6 cell](http://purl.obolibrary.org/obo/CL_4033032) [see also](http://www.w3.org/2000/01/rdf-schema#seeAlso) [1157](https://celltype.info/project/544/dataset/1157) 
   - [label](http://www.w3.org/2000/01/rdf-schema#label) "reference transcriptomic data on Cell Annotation Platform" 
 
 #### Added
 - [diffuse bipolar 6 cell](http://purl.obolibrary.org/obo/CL_4033032) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set ENSG00000275443 can identify the Human cell type diffuse bipolar 6 cell in the retina with a confidence of 0.817444508 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
 
 - [diffuse bipolar 6 cell](http://purl.obolibrary.org/obo/CL_4033032) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set ENSG00000275443 can identify the Human cell type diffuse bipolar 6 cell in the retina with a confidence of 0.877512571 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+
+- [diffuse bipolar 6 cell](http://purl.obolibrary.org/obo/CL_4033032) [see also](http://www.w3.org/2000/01/rdf-schema#seeAlso) "https://celltype.info/project/544/dataset/1157/label/214563" 
+  - [label](http://www.w3.org/2000/01/rdf-schema#label) "Transcriptomic reference data: diffuse bipolar 6 cell | HCA dataset on CAP" 
+
+  - [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Single cell atlas of the human retina - Bipolar cell subclass - scRNA-seq" 
 
 
 ### endolymphatic appendage `http://purl.obolibrary.org/obo/UBERON_0006226`
@@ -1019,13 +1064,13 @@
 #### Added
 - Class: [endolymphatic appendage](http://purl.obolibrary.org/obo/UBERON_0006226) 
 
-- [endolymphatic appendage](http://purl.obolibrary.org/obo/UBERON_0006226) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "EHDAA2:0000437" 
+- [endolymphatic appendage](http://purl.obolibrary.org/obo/UBERON_0006226) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "EHDAA2:0000437" 
 
-- [endolymphatic appendage](http://purl.obolibrary.org/obo/UBERON_0006226) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "EMAPA:16994" 
+- [endolymphatic appendage](http://purl.obolibrary.org/obo/UBERON_0006226) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "EMAPA:16994" 
 
-- [endolymphatic appendage](http://purl.obolibrary.org/obo/UBERON_0006226) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "MA:0000241" 
+- [endolymphatic appendage](http://purl.obolibrary.org/obo/UBERON_0006226) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "MA:0000241" 
 
-- [endolymphatic appendage](http://purl.obolibrary.org/obo/UBERON_0006226) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "VHOG:0000373" 
+- [endolymphatic appendage](http://purl.obolibrary.org/obo/UBERON_0006226) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "VHOG:0000373" 
 
 - [endolymphatic appendage](http://purl.obolibrary.org/obo/UBERON_0006226) [id](http://www.geneontology.org/formats/oboInOwl#id) "UBERON:0006226" 
 
@@ -1043,25 +1088,25 @@
 #### Added
 - Class: [endolymphatic duct](http://purl.obolibrary.org/obo/UBERON_0001860) 
 
-- [endolymphatic duct](http://purl.obolibrary.org/obo/UBERON_0001860) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "AAO:0000135" 
+- [endolymphatic duct](http://purl.obolibrary.org/obo/UBERON_0001860) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "AAO:0000135" 
 
-- [endolymphatic duct](http://purl.obolibrary.org/obo/UBERON_0001860) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "EMAPA:18580" 
+- [endolymphatic duct](http://purl.obolibrary.org/obo/UBERON_0001860) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "EMAPA:18580" 
 
-- [endolymphatic duct](http://purl.obolibrary.org/obo/UBERON_0001860) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "FMA:61246" 
+- [endolymphatic duct](http://purl.obolibrary.org/obo/UBERON_0001860) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "FMA:61246" 
 
-- [endolymphatic duct](http://purl.obolibrary.org/obo/UBERON_0001860) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GAID:886" 
+- [endolymphatic duct](http://purl.obolibrary.org/obo/UBERON_0001860) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GAID:886" 
 
-- [endolymphatic duct](http://purl.obolibrary.org/obo/UBERON_0001860) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "MA:0001187" 
+- [endolymphatic duct](http://purl.obolibrary.org/obo/UBERON_0001860) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "MA:0001187" 
 
-- [endolymphatic duct](http://purl.obolibrary.org/obo/UBERON_0001860) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "MESH:D004711" 
+- [endolymphatic duct](http://purl.obolibrary.org/obo/UBERON_0001860) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "MESH:D004711" 
 
-- [endolymphatic duct](http://purl.obolibrary.org/obo/UBERON_0001860) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "SCTID:362567008" 
+- [endolymphatic duct](http://purl.obolibrary.org/obo/UBERON_0001860) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "SCTID:362567008" 
 
-- [endolymphatic duct](http://purl.obolibrary.org/obo/UBERON_0001860) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "TAO:0002194" 
+- [endolymphatic duct](http://purl.obolibrary.org/obo/UBERON_0001860) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "TAO:0002194" 
 
-- [endolymphatic duct](http://purl.obolibrary.org/obo/UBERON_0001860) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Wikipedia:Endolymphatic_duct" 
+- [endolymphatic duct](http://purl.obolibrary.org/obo/UBERON_0001860) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Wikipedia:Endolymphatic_duct" 
 
-- [endolymphatic duct](http://purl.obolibrary.org/obo/UBERON_0001860) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "ZFA:0001705" 
+- [endolymphatic duct](http://purl.obolibrary.org/obo/UBERON_0001860) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "ZFA:0001705" 
 
 - [endolymphatic duct](http://purl.obolibrary.org/obo/UBERON_0001860) [id](http://www.geneontology.org/formats/oboInOwl#id) "UBERON:0001860" 
 
@@ -1074,21 +1119,21 @@
 - [endolymphatic duct](http://purl.obolibrary.org/obo/UBERON_0001860) [depiction](http://xmlns.com/foaf/0.1/depiction) "http://upload.wikimedia.org/wikipedia/commons/8/8c/Gray924.png"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
 
 - [endolymphatic duct](http://purl.obolibrary.org/obo/UBERON_0001860) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "ductus endolymphaticus" 
-  - [has_synonym_type](http://www.geneontology.org/formats/oboInOwl#hasSynonymType) [OMO_0003011](http://purl.obolibrary.org/obo/OMO_0003011) 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "AAO:0000135" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "AAO:0000135" 
+  - [has_synonym_type](http://www.geneontology.org/formats/oboInOwl#hasSynonymType) [OMO_0003011](http://purl.obolibrary.org/obo/OMO_0003011) 
 
 - [endolymphatic duct](http://purl.obolibrary.org/obo/UBERON_0001860) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The small membranous canal, connecting with both saccule and utricle of the membranous labyrinth, passing through the aqueduct of vestibule, and terminating in the endolymphatic sac." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "MGI:anna" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "MP:0006011" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "MP:0006011" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "MGI:anna" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "MGI:smb" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "MGI:smb" 
 
 - [endolymphatic duct](http://purl.obolibrary.org/obo/UBERON_0001860) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "ductus endolymphaticus" 
-  - [has_synonym_type](http://www.geneontology.org/formats/oboInOwl#hasSynonymType) [OMO_0003011](http://purl.obolibrary.org/obo/OMO_0003011) 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Wikipedia:Endolymphatic_duct" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Wikipedia:Endolymphatic_duct" 
+  - [has_synonym_type](http://www.geneontology.org/formats/oboInOwl#hasSynonymType) [OMO_0003011](http://purl.obolibrary.org/obo/OMO_0003011) 
 
 - [endolymphatic duct](http://purl.obolibrary.org/obo/UBERON_0001860) [label](http://www.w3.org/2000/01/rdf-schema#label) "endolymphatic duct" 
 
@@ -1104,27 +1149,27 @@
 
 - [endolymphatic sac](http://purl.obolibrary.org/obo/UBERON_0002223) [editor note](http://purl.obolibrary.org/obo/IAO_0000116) "EHDAA2 structure is embryonic" 
 
-- [endolymphatic sac](http://purl.obolibrary.org/obo/UBERON_0002223) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "AAO:0000551" 
+- [endolymphatic sac](http://purl.obolibrary.org/obo/UBERON_0002223) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "AAO:0000551" 
 
-- [endolymphatic sac](http://purl.obolibrary.org/obo/UBERON_0002223) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "EHDAA2:0000441" 
+- [endolymphatic sac](http://purl.obolibrary.org/obo/UBERON_0002223) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "EHDAA2:0000441" 
 
-- [endolymphatic sac](http://purl.obolibrary.org/obo/UBERON_0002223) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "EHDAA:7761" 
+- [endolymphatic sac](http://purl.obolibrary.org/obo/UBERON_0002223) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "EHDAA:7761" 
 
-- [endolymphatic sac](http://purl.obolibrary.org/obo/UBERON_0002223) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "EMAPA:17593" 
+- [endolymphatic sac](http://purl.obolibrary.org/obo/UBERON_0002223) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "EMAPA:17593" 
 
-- [endolymphatic sac](http://purl.obolibrary.org/obo/UBERON_0002223) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "FMA:75639" 
+- [endolymphatic sac](http://purl.obolibrary.org/obo/UBERON_0002223) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "FMA:75639" 
 
-- [endolymphatic sac](http://purl.obolibrary.org/obo/UBERON_0002223) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GAID:887" 
+- [endolymphatic sac](http://purl.obolibrary.org/obo/UBERON_0002223) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GAID:887" 
 
-- [endolymphatic sac](http://purl.obolibrary.org/obo/UBERON_0002223) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "MA:0001188" 
+- [endolymphatic sac](http://purl.obolibrary.org/obo/UBERON_0002223) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "MA:0001188" 
 
-- [endolymphatic sac](http://purl.obolibrary.org/obo/UBERON_0002223) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "MESH:D004712" 
+- [endolymphatic sac](http://purl.obolibrary.org/obo/UBERON_0002223) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "MESH:D004712" 
 
-- [endolymphatic sac](http://purl.obolibrary.org/obo/UBERON_0002223) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "SCTID:279810008" 
+- [endolymphatic sac](http://purl.obolibrary.org/obo/UBERON_0002223) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "SCTID:279810008" 
 
-- [endolymphatic sac](http://purl.obolibrary.org/obo/UBERON_0002223) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "VHOG:0000791" 
+- [endolymphatic sac](http://purl.obolibrary.org/obo/UBERON_0002223) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "VHOG:0000791" 
 
-- [endolymphatic sac](http://purl.obolibrary.org/obo/UBERON_0002223) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Wikipedia:Endolymphatic_sac" 
+- [endolymphatic sac](http://purl.obolibrary.org/obo/UBERON_0002223) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Wikipedia:Endolymphatic_sac" 
 
 - [endolymphatic sac](http://purl.obolibrary.org/obo/UBERON_0002223) [id](http://www.geneontology.org/formats/oboInOwl#id) "UBERON:0002223" 
 
@@ -1133,15 +1178,15 @@
 - [endolymphatic sac](http://purl.obolibrary.org/obo/UBERON_0002223) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [uberon_slim](http://purl.obolibrary.org/obo/uberon/core#uberon_slim) 
 
 - [endolymphatic sac](http://purl.obolibrary.org/obo/UBERON_0002223) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "saccus endolymphaticus" 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "AAO:0000551" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "AAO:0000551" 
 
 - [endolymphatic sac](http://purl.obolibrary.org/obo/UBERON_0002223) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "From the posterior wall of the saccule a canal, the ductus endolymphaticus, is given off; this duct is joined by the ductus utriculosaccularis, and then passes along the aquaeductus vestibuli and ends in a blind pouch, the endolymphatic sac, on the posterior surface of the petrous portion of the temporal bone, where it is in contact with the dura mater. Studies suggest that the endolymphatic duct and endolymphatic sac perform both absorptive and secretory, as well as phagocytic and immunodefensive,functions . [WP,unvetted]." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Wikipedia:Endolymphatic_sac" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Wikipedia:Endolymphatic_sac" 
 
 - [endolymphatic sac](http://purl.obolibrary.org/obo/UBERON_0002223) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "saccus endolymphaticus" 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Wikipedia:Endolymphatic_sac" 
-
   - [has_synonym_type](http://www.geneontology.org/formats/oboInOwl#hasSynonymType) [OMO_0003011](http://purl.obolibrary.org/obo/OMO_0003011) 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Wikipedia:Endolymphatic_sac" 
 
 - [endolymphatic sac](http://purl.obolibrary.org/obo/UBERON_0002223) [label](http://www.w3.org/2000/01/rdf-schema#label) "endolymphatic sac" 
 
@@ -1168,7 +1213,7 @@
 - [endolymphatic sac melanocyte](http://purl.obolibrary.org/obo/CL_0019060) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [mouse_subset](http://purl.obolibrary.org/obo/cl#mouse_subset) 
 
 - [endolymphatic sac melanocyte](http://purl.obolibrary.org/obo/CL_0019060) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "An inner ear melanocyte located in the perisaccular connective tissue surrounding the intraosseous part (pars rugosa) of the endolymphatic sac. These cells lie outside the epithelium of the sac." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:33075185" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:33075185" 
 
 - [endolymphatic sac melanocyte](http://purl.obolibrary.org/obo/CL_0019060) [label](http://www.w3.org/2000/01/rdf-schema#label) "endolymphatic sac melanocyte"@en 
 
@@ -1203,15 +1248,15 @@
 
 #### Added
 - [epidermal melanocyte](http://purl.obolibrary.org/obo/CL_2000000) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "This class includes melanocytes of the interfollicular epidermis and, via the hair follicle, hair follicle melanocytes. Interfollicular epidermal melanocytes are found in many mammals, including humans and guinea pigs; in dogs, epidermal melanocytes have been described in glabrous skin (rhinarium and footpads); in mouse hairy skin they are largely lost after the first postnatal weeks (see interfollicular epidermal melanocyte)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:29873410" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:6731864" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:27690000" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:29873410" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:35682684" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:2290786" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:6731864" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:27690000" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:2290786" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:35682684" 
 
 
 ### epithelium of endolymphatic duct `http://purl.obolibrary.org/obo/UBERON_0003362`
@@ -1219,21 +1264,21 @@
 #### Added
 - Class: [epithelium of endolymphatic duct](http://purl.obolibrary.org/obo/UBERON_0003362) 
 
-- [epithelium of endolymphatic duct](http://purl.obolibrary.org/obo/UBERON_0003362) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "EMAPA:18582" 
+- [epithelium of endolymphatic duct](http://purl.obolibrary.org/obo/UBERON_0003362) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "EMAPA:18582" 
 
 - [epithelium of endolymphatic duct](http://purl.obolibrary.org/obo/UBERON_0003362) [id](http://www.geneontology.org/formats/oboInOwl#id) "UBERON:0003362" 
 
 - [epithelium of endolymphatic duct](http://purl.obolibrary.org/obo/UBERON_0003362) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "An epithelium that is part of a endolymphatic duct [Automatically generated definition]." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "OBOL:automatic" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "OBOL:automatic" 
 
 - [epithelium of endolymphatic duct](http://purl.obolibrary.org/obo/UBERON_0003362) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "endolymphatic duct epithelial tissue" 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "OBOL:automatic" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "OBOL:automatic" 
 
 - [epithelium of endolymphatic duct](http://purl.obolibrary.org/obo/UBERON_0003362) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "endolymphatic duct epithelium" 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "OBOL:automatic" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "OBOL:automatic" 
 
 - [epithelium of endolymphatic duct](http://purl.obolibrary.org/obo/UBERON_0003362) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "epithelial tissue of endolymphatic duct" 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "OBOL:automatic" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "OBOL:automatic" 
 
 - [epithelium of endolymphatic duct](http://purl.obolibrary.org/obo/UBERON_0003362) [label](http://www.w3.org/2000/01/rdf-schema#label) "epithelium of endolymphatic duct" 
 
@@ -1251,25 +1296,25 @@
 
 - [epithelium of endolymphatic sac](http://purl.obolibrary.org/obo/UBERON_0003246) [editor note](http://purl.obolibrary.org/obo/IAO_0000116) "See https://github.com/obophenotype/uberon/issues/1305" 
 
-- [epithelium of endolymphatic sac](http://purl.obolibrary.org/obo/UBERON_0003246) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "EHDAA:7765" 
+- [epithelium of endolymphatic sac](http://purl.obolibrary.org/obo/UBERON_0003246) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "EHDAA:7765" 
 
-- [epithelium of endolymphatic sac](http://purl.obolibrary.org/obo/UBERON_0003246) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "EMAPA:17595" 
+- [epithelium of endolymphatic sac](http://purl.obolibrary.org/obo/UBERON_0003246) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "EMAPA:17595" 
 
-- [epithelium of endolymphatic sac](http://purl.obolibrary.org/obo/UBERON_0003246) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RETIRED_EHDAA2:0000443" 
+- [epithelium of endolymphatic sac](http://purl.obolibrary.org/obo/UBERON_0003246) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RETIRED_EHDAA2:0000443" 
 
 - [epithelium of endolymphatic sac](http://purl.obolibrary.org/obo/UBERON_0003246) [id](http://www.geneontology.org/formats/oboInOwl#id) "UBERON:0003246" 
 
 - [epithelium of endolymphatic sac](http://purl.obolibrary.org/obo/UBERON_0003246) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "An epithelium that is part of a endolymphatic sac [Automatically generated definition]." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "OBOL:automatic" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "OBOL:automatic" 
 
 - [epithelium of endolymphatic sac](http://purl.obolibrary.org/obo/UBERON_0003246) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "endolymphatic sac epithelial tissue" 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "OBOL:automatic" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "OBOL:automatic" 
 
 - [epithelium of endolymphatic sac](http://purl.obolibrary.org/obo/UBERON_0003246) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "endolymphatic sac epithelium" 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "OBOL:automatic" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "OBOL:automatic" 
 
 - [epithelium of endolymphatic sac](http://purl.obolibrary.org/obo/UBERON_0003246) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "epithelial tissue of endolymphatic sac" 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "OBOL:automatic" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "OBOL:automatic" 
 
 - [epithelium of endolymphatic sac](http://purl.obolibrary.org/obo/UBERON_0003246) [label](http://www.w3.org/2000/01/rdf-schema#label) "epithelium of endolymphatic sac" 
 
@@ -1285,39 +1330,49 @@
 ### flat midget bipolar cell `http://purl.obolibrary.org/obo/CL_4033033`
 #### Removed
 - [flat midget bipolar cell](http://purl.obolibrary.org/obo/CL_4033033) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set NKAIN3, TAFA4 can identify the Human cell type http://purl.obolibrary.org/obo/CL_4033033 in the retina with a confidence of 0.915774104 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
 
 - [flat midget bipolar cell](http://purl.obolibrary.org/obo/CL_4033033) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set SCG2, TAFA4 can identify the Human cell type http://purl.obolibrary.org/obo/CL_4033033 in the retina with a confidence of 0.891115106 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
 
 - [flat midget bipolar cell](http://purl.obolibrary.org/obo/CL_4033033) [see also](http://www.w3.org/2000/01/rdf-schema#seeAlso) [1157](https://celltype.info/project/544/dataset/1157) 
   - [label](http://www.w3.org/2000/01/rdf-schema#label) "reference transcriptomic data on Cell Annotation Platform" 
 
 #### Added
 - [flat midget bipolar cell](http://purl.obolibrary.org/obo/CL_4033033) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set NKAIN3, TAFA4 can identify the Human cell type flat midget bipolar cell in the retina with a confidence of 0.915774104 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
 
 - [flat midget bipolar cell](http://purl.obolibrary.org/obo/CL_4033033) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set SCG2, TAFA4 can identify the Human cell type flat midget bipolar cell in the retina with a confidence of 0.891115106 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+
+- [flat midget bipolar cell](http://purl.obolibrary.org/obo/CL_4033033) [see also](http://www.w3.org/2000/01/rdf-schema#seeAlso) "https://celltype.info/project/544/dataset/1157/label/214552" 
+  - [label](http://www.w3.org/2000/01/rdf-schema#label) "Transcriptomic reference data: flat midget bipolar cell | HCA dataset on CAP" 
+
+  - [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Single cell atlas of the human retina - Bipolar cell subclass - scRNA-seq" 
 
 
 ### giant bipolar cell `http://purl.obolibrary.org/obo/CL_4033035`
 #### Removed
 - [giant bipolar cell](http://purl.obolibrary.org/obo/CL_4033035) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set UTRN can identify the Human cell type http://purl.obolibrary.org/obo/CL_4033035 in the retina with a confidence of 0.808459341 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
 
 - [giant bipolar cell](http://purl.obolibrary.org/obo/CL_4033035) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set UTRN, NTRK3 can identify the Human cell type http://purl.obolibrary.org/obo/CL_4033035 in the retina with a confidence of 0.725035162 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
 
 - [giant bipolar cell](http://purl.obolibrary.org/obo/CL_4033035) [see also](http://www.w3.org/2000/01/rdf-schema#seeAlso) [1157](https://celltype.info/project/544/dataset/1157) 
   - [label](http://www.w3.org/2000/01/rdf-schema#label) "reference transcriptomic data on Cell Annotation Platform" 
 
 #### Added
 - [giant bipolar cell](http://purl.obolibrary.org/obo/CL_4033035) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set UTRN can identify the Human cell type giant bipolar cell in the retina with a confidence of 0.808459341 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
 
 - [giant bipolar cell](http://purl.obolibrary.org/obo/CL_4033035) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set UTRN, NTRK3 can identify the Human cell type giant bipolar cell in the retina with a confidence of 0.725035162 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+
+- [giant bipolar cell](http://purl.obolibrary.org/obo/CL_4033035) [see also](http://www.w3.org/2000/01/rdf-schema#seeAlso) "https://celltype.info/project/544/dataset/1157/label/214562" 
+  - [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Single cell atlas of the human retina - Bipolar cell subclass - scRNA-seq" 
+
+  - [label](http://www.w3.org/2000/01/rdf-schema#label) "Transcriptomic reference data: giant bipolar cell | HCA dataset on CAP" 
 
 
 ### glandular endometrial unciliated epithelial cell `http://purl.obolibrary.org/obo/CL_0002656`
@@ -1348,18 +1403,18 @@
 - [glandular epithelial cell of endometrial basalis](http://purl.obolibrary.org/obo/CL_0020153) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [mouse_subset](http://purl.obolibrary.org/obo/cl#mouse_subset) 
 
 - [glandular epithelial cell of endometrial basalis](http://purl.obolibrary.org/obo/CL_0020153) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A glandular epithelial cell of endometrium that is part of a gland in the basal layer of the endometrium. These glands form a horizontally branching network next to the myometrium, are retained at menstruation, and contain the progenitor cells from which the functional-layer glands regrow (Tempest et al., 2020; Cousins et al., 2022; Marečkov&aacute; et al., 2024). In humans, the non-ciliated cells express nuclear SOX9 and SSEA-1 (CD15), and those at the gland bases also express CDH2 (Valentijn et al., 2013; Nguyen et al., 2017; Marečkov&aacute; et al., 2024)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:39198675" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:32476144" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:36304009" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:29040564" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:32476144" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:23847113" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:29040564" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:36304009" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:23847113" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:39198675" 
 
 - [glandular epithelial cell of endometrial basalis](http://purl.obolibrary.org/obo/CL_0020153) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Annotated as 'Endometrial basalis glandular epithelial' in the Human Female Reproductive System Cell Atlas v1 (Cohen et al., 2026)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "doi:10.64898/2026.06.10.731198" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "doi:10.64898/2026.06.10.731198" 
 
 - [glandular epithelial cell of endometrial basalis](http://purl.obolibrary.org/obo/CL_0020153) [label](http://www.w3.org/2000/01/rdf-schema#label) "glandular epithelial cell of endometrial basalis" 
 
@@ -1392,14 +1447,14 @@
 - [glandular epithelial cell of endometrial functionalis](http://purl.obolibrary.org/obo/CL_0020148) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [mouse_subset](http://purl.obolibrary.org/obo/cl#mouse_subset) 
 
 - [glandular epithelial cell of endometrial functionalis](http://purl.obolibrary.org/obo/CL_0020148) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A glandular epithelial cell of endometrium that is part of a gland in the functional layer of the endometrium. These glands extend from the glands of the basal layer towards the uterine cavity, are shed at menstruation, and regrow from the basal-layer glands in the next cycle (Tempest et al., 2020; Marečkov&aacute; et al., 2024). In humans, the non-ciliated cells express SOX9 in the proliferative phase and SCGB2A2 in the secretory phase (Garcia-Alonso et al., 2021; Marečkov&aacute; et al., 2024)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:39198675" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:32476144" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:34857954" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:34857954" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:32476144" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:39198675" 
 
 - [glandular epithelial cell of endometrial functionalis](http://purl.obolibrary.org/obo/CL_0020148) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Annotated as 'Endometrial functionalis glandular epithelia' in the Human Female Reproductive System Cell Atlas v1 (Cohen et al., 2026)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "doi:10.64898/2026.06.10.731198" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "doi:10.64898/2026.06.10.731198" 
 
 - [glandular epithelial cell of endometrial functionalis](http://purl.obolibrary.org/obo/CL_0020148) [label](http://www.w3.org/2000/01/rdf-schema#label) "glandular epithelial cell of endometrial functionalis" 
 
@@ -1433,12 +1488,12 @@
 - [hair bulb melanocyte](http://purl.obolibrary.org/obo/CL_0019049) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [mouse_subset](http://purl.obolibrary.org/obo/cl#mouse_subset) 
 
 - [hair bulb melanocyte](http://purl.obolibrary.org/obo/CL_0019049) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A hair follicle melanocyte that is part of the hair bulb, close to the dermal papilla. Most of these cells are melanogenically active during anagen and transfer melanin to the surrounding follicular epithelial cells." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:35682684" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:35682684" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:31017901" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:31017901" 
 
 - [hair bulb melanocyte](http://purl.obolibrary.org/obo/CL_0019049) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Melanogenically active melanocytes are found close to the dermal papilla, whereas melanogenically inactive melanocytes occur in the peripheral-proximal hair bulb (Gelmi et al., 2022, citing Tobin, 2011, on human hair follicles)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:35682684" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:35682684" 
 
 - [hair bulb melanocyte](http://purl.obolibrary.org/obo/CL_0019049) [label](http://www.w3.org/2000/01/rdf-schema#label) "hair bulb melanocyte"@en 
 
@@ -1472,12 +1527,12 @@
 - [inner ear melanocyte](http://purl.obolibrary.org/obo/CL_0019058) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [mouse_subset](http://purl.obolibrary.org/obo/cl#mouse_subset) 
 
 - [inner ear melanocyte](http://purl.obolibrary.org/obo/CL_0019058) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A melanocyte that is part of the inner ear. Inner ear melanocytes are found in the stria vascularis of the cochlea, beneath the dark cell epithelia of the vestibular organs, and in the connective tissue around the endolymphatic sac, and contribute to endolymph homeostasis." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:33075185" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:34274976" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:34274976" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:33075185" 
 
 - [inner ear melanocyte](http://purl.obolibrary.org/obo/CL_0019058) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Inner ear melanocytes differ in developmental origin by region. In mouse, lineage tracing with Dhh-Cre shows that Schwann cell precursors contribute extensively to cochlear melanocytes but not to vestibular melanocytes." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:33089656" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:33089656" 
 
 - [inner ear melanocyte](http://purl.obolibrary.org/obo/CL_0019058) [label](http://www.w3.org/2000/01/rdf-schema#label) "inner ear melanocyte"@en 
 
@@ -1502,14 +1557,14 @@
 - [interfollicular epidermal melanocyte](http://purl.obolibrary.org/obo/CL_0019048) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [mouse_subset](http://purl.obolibrary.org/obo/cl#mouse_subset) 
 
 - [interfollicular epidermal melanocyte](http://purl.obolibrary.org/obo/CL_0019048) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "In mouse hairy skin, epidermal melanocytes are largely lost after the first postnatal weeks and persist mainly in the ear, tail, nose and footpad (Hirobe, 1984; Chen et al., 2016; Gelmi et al., 2022)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:27690000" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:6731864" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:35682684" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:27690000" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:6731864" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:35682684" 
 
 - [interfollicular epidermal melanocyte](http://purl.obolibrary.org/obo/CL_0019048) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A melanocyte that is part of the interfollicular epidermis, where it transfers melanosomes to neighbouring keratinocytes." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:35682684" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:35682684" 
 
 - [interfollicular epidermal melanocyte](http://purl.obolibrary.org/obo/CL_0019048) [label](http://www.w3.org/2000/01/rdf-schema#label) "interfollicular epidermal melanocyte"@en 
 
@@ -1546,20 +1601,25 @@
 ### invaginating midget bipolar cell `http://purl.obolibrary.org/obo/CL_4033034`
 #### Removed
 - [invaginating midget bipolar cell](http://purl.obolibrary.org/obo/CL_4033034) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set PTPRT, CARMIL1 can identify the Human cell type http://purl.obolibrary.org/obo/CL_4033034 in the retina with a confidence of 0.80078521 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
 
 - [invaginating midget bipolar cell](http://purl.obolibrary.org/obo/CL_4033034) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set RELN, ENSG00000271860 can identify the Human cell type http://purl.obolibrary.org/obo/CL_4033034 in the retina with a confidence of 0.884807812 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
 
 - [invaginating midget bipolar cell](http://purl.obolibrary.org/obo/CL_4033034) [see also](http://www.w3.org/2000/01/rdf-schema#seeAlso) [1157](https://celltype.info/project/544/dataset/1157) 
   - [label](http://www.w3.org/2000/01/rdf-schema#label) "reference transcriptomic data on Cell Annotation Platform" 
 
 #### Added
 - [invaginating midget bipolar cell](http://purl.obolibrary.org/obo/CL_4033034) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set PTPRT, CARMIL1 can identify the Human cell type invaginating midget bipolar cell in the retina with a confidence of 0.80078521 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
 
 - [invaginating midget bipolar cell](http://purl.obolibrary.org/obo/CL_4033034) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set RELN, ENSG00000271860 can identify the Human cell type invaginating midget bipolar cell in the retina with a confidence of 0.884807812 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+
+- [invaginating midget bipolar cell](http://purl.obolibrary.org/obo/CL_4033034) [see also](http://www.w3.org/2000/01/rdf-schema#seeAlso) "https://celltype.info/project/544/dataset/1157/label/214551" 
+  - [label](http://www.w3.org/2000/01/rdf-schema#label) "Transcriptomic reference data: invaginating midget bipolar cell | HCA dataset on CAP" 
+
+  - [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Single cell atlas of the human retina - Bipolar cell subclass - scRNA-seq" 
 
 
 ### iris stromal melanocyte `http://purl.obolibrary.org/obo/CL_0019055`
@@ -1576,9 +1636,9 @@
 - [iris stromal melanocyte](http://purl.obolibrary.org/obo/CL_0019055) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [mouse_subset](http://purl.obolibrary.org/obo/cl#mouse_subset) 
 
 - [iris stromal melanocyte](http://purl.obolibrary.org/obo/CL_0019055) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A uveal melanocyte that is part of the iris stroma. The amount and type of melanin in these cells determines eye colour." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:37241175" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:18346089" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:18346089" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:37241175" 
 
 - [iris stromal melanocyte](http://purl.obolibrary.org/obo/CL_0019055) [label](http://www.w3.org/2000/01/rdf-schema#label) "iris stromal melanocyte"@en 
 
@@ -1637,24 +1697,24 @@
 - [keratoblast](http://purl.obolibrary.org/obo/CL_0020156) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [mouse_subset](http://purl.obolibrary.org/obo/cl#mouse_subset) 
 
 - [keratoblast](http://purl.obolibrary.org/obo/CL_0020156) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A neural crest derived fibroblast that is located in the developing corneal stroma. It arises from neural crest cells of the periocular mesenchyme that migrate into the cornea between the corneal epithelium and the corneal endothelium. It proliferates, synthesizes the extracellular matrix of the embryonic stroma and differentiates into a keratocyte (PMID:25819456). Unlike the mature keratocyte, it is not terminally differentiated and retains neural crest progenitor potential (PMID:16263107; PMID:36768414; PMID:23461574). In mouse, keratocan (Kera) is expressed in periocular mesenchyme migrating toward the cornea from E13.5 (PMID:9712886), whereas the corneal crystallin ALDH3A1, a marker of mature keratocytes, is undetectable in the embryonic cornea and appears only after birth (PMID:23159885)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:23461574" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:9712886" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:16263107" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:36834965" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:36768414" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:16263107" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:23159885" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:23461574" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:25819456" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:23159885" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:9712886" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:36768414" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:36834965" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:25819456" 
 
 - [keratoblast](http://purl.obolibrary.org/obo/CL_0020156) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "embryonic keratocyte" 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:16263107" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:16263107" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:36768414" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:36768414" 
 
 - [keratoblast](http://purl.obolibrary.org/obo/CL_0020156) [label](http://www.w3.org/2000/01/rdf-schema#label) "keratoblast" 
 
@@ -1679,12 +1739,12 @@
 - [leptomeningeal melanocyte](http://purl.obolibrary.org/obo/CL_0019061) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [mouse_subset](http://purl.obolibrary.org/obo/cl#mouse_subset) 
 
 - [leptomeningeal melanocyte](http://purl.obolibrary.org/obo/CL_0019061) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A melanocyte that is part of the leptomeninges." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:26635543" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:26635543" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:34274976" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:34274976" 
 
 - [leptomeningeal melanocyte](http://purl.obolibrary.org/obo/CL_0019061) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "In mouse, these cells contain melanosomes at all four stages of maturation and depend on Mitf, supporting their identity as bona fide melanocytes (Gudjohnsen et al., 2015)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:26635543" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:26635543" 
 
 - [leptomeningeal melanocyte](http://purl.obolibrary.org/obo/CL_0019061) [label](http://www.w3.org/2000/01/rdf-schema#label) "leptomeningeal melanocyte"@en 
 
@@ -1700,13 +1760,13 @@
 ### light melanocyte `http://purl.obolibrary.org/obo/CL_0002567`
 #### Removed
 - [light melanocyte](http://purl.obolibrary.org/obo/CL_0002567) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A melanocyte that appears lighter in color." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:tfm" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:tfm" 
 
 - [light melanocyte](http://purl.obolibrary.org/obo/CL_0002567) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "amelanotic melanocyte" 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:10985850" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:10985850" 
 
 - [light melanocyte](http://purl.obolibrary.org/obo/CL_0002567) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "amelanotic melanophore" 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:10985850" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:10985850" 
 
 - [light melanocyte](http://purl.obolibrary.org/obo/CL_0002567) [label](http://www.w3.org/2000/01/rdf-schema#label) "light melanocyte" 
 
@@ -1716,29 +1776,29 @@
 - [light melanocyte](http://purl.obolibrary.org/obo/CL_0002567) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "light melanocyte" 
 
 - [light melanocyte](http://purl.obolibrary.org/obo/CL_0002567) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "amelanotic melanophore" 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:10985850" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:10985850" 
 
 - [light melanocyte](http://purl.obolibrary.org/obo/CL_0002567) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A melanocyte that lacks visible melanin pigment, containing mainly unmelanized (stage I-II) melanosomes. Amelanotic melanocytes occur alongside pigmented melanocytes in the hair follicle and the interfollicular epidermis." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:9125754" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:1431226" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:1431226" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:25847135" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:15541025" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:9125754" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:13833821" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:15541025" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:25847135" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:13833821" 
 
 - [light melanocyte](http://purl.obolibrary.org/obo/CL_0002567) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The term is used by convention: these cells show no pigment by light microscopy, but some contain partly melanized melanosomes (Zhu et al., 2004). In the literature, amelanotic melanocytes are often taken to include melanocyte stem cells and progenitors (Chen et al., 2016, citing Lin and Fisher, 2007; Glover et al., 2015). In CL, melanocyte stem cell is a separate class, because stem cells are not placed under the cell types they give rise to. Tyrosinase (TYR) expression is not a reliable criterion: melanocyte stem cells and progenitors in the mouse hair follicle outer root sheath have been reported to lack TYR (Chen et al., 2016, citing Lin and Fisher, 2007), whereas amelanotic outer root sheath melanocytes in human white hair express TYR mRNA and protein (Takada et al., 1992). Non-pigmented Dct+ melanocytes are also found in the embryonic mouse inner ear and heart (Kaucka et al., 2021)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:27690000" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:1431226" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:1431226" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:25847135" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:15541025" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:34274976" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:25847135" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:27690000" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:34274976" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:15541025" 
 
 - [light melanocyte](http://purl.obolibrary.org/obo/CL_0002567) [label](http://www.w3.org/2000/01/rdf-schema#label) "amelanotic melanocyte" 
 
@@ -1746,13 +1806,13 @@
 ### limbal epithelial stem cell of cornea `http://purl.obolibrary.org/obo/CL_4033093`
 #### Removed
 - [limbal epithelial stem cell of cornea](http://purl.obolibrary.org/obo/CL_4033093) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A stem cell that is part of the corneo-scleral limbus. This cell type resides at the basal layer of the epithelium and has a small size and high nuclear to cytoplasmatic ratio (Secker and Daniels, 2009). A limbal stem cell is responsible for corneal epithelial renewal and repair (Li et al., 2023), and to help maintain a clear corneal surface by preventing conjunctival epithelial cells from migrating onto the cornea (Wang et al., 2023)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:36983561" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:37768272" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:20614614" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:29105366" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:37768272" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:36983561" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:29105366" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:20614614" 
 
 - [limbal epithelial stem cell of cornea](http://purl.obolibrary.org/obo/CL_4033093) EquivalentTo [stem cell](http://purl.obolibrary.org/obo/CL_0000034) and ([part of](http://purl.obolibrary.org/obo/BFO_0000050) some [corneo-scleral junction](http://purl.obolibrary.org/obo/UBERON_0006761)) 
 
@@ -1760,13 +1820,13 @@
 
 #### Added
 - [limbal epithelial stem cell of cornea](http://purl.obolibrary.org/obo/CL_4033093) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "An epithelial fate stem cell that is part of the corneo-scleral limbus. This cell type resides at the basal layer of the epithelium and has a small size and high nuclear to cytoplasmatic ratio (Secker and Daniels, 2009). A limbal stem cell is responsible for corneal epithelial renewal and repair (Li et al., 2023), and to help maintain a clear corneal surface by preventing conjunctival epithelial cells from migrating onto the cornea (Wang et al., 2023)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:36983561" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:37768272" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:20614614" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:29105366" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:37768272" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:36983561" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:29105366" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:20614614" 
 
 - [limbal epithelial stem cell of cornea](http://purl.obolibrary.org/obo/CL_4033093) EquivalentTo [epithelial fate stem cell](http://purl.obolibrary.org/obo/CL_0000036) and ([part of](http://purl.obolibrary.org/obo/BFO_0000050) some [corneo-scleral junction](http://purl.obolibrary.org/obo/UBERON_0006761)) 
 
@@ -1778,28 +1838,28 @@
 ### lower crypt colonocyte `http://purl.obolibrary.org/obo/CL_4047018`
 #### Removed
 - [lower crypt colonocyte](http://purl.obolibrary.org/obo/CL_4047018) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A colonocyte located in the lower part of the colonic crypt of Lieberkuhn, which has withdrawn from the cell cycle but has not yet acquired the apical microvilli and absorptive transporter expression characteristic of the mature state." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:36060223" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:36060223" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:28049136" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:28049136" 
 
 #### Added
 - [lower crypt colonocyte](http://purl.obolibrary.org/obo/CL_4047018) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) [3845](https://github.com/obophenotype/cell-ontology/issues/3845) 
 
 - [lower crypt colonocyte](http://purl.obolibrary.org/obo/CL_4047018) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A colonocyte located in the lower part of the colonic crypt of Lieberkuhn, which has withdrawn from the cell cycle but has not yet acquired the apical microvilli and absorptive transporter expression characteristic of the mature state. In human, these cells express ADH1C." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:39169060" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:36060223" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:36060223" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:41539438" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:28049136" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:39169060" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:41539438" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:28049136" 
 
 - [lower crypt colonocyte](http://purl.obolibrary.org/obo/CL_4047018) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Single-cell studies of the human colon place ADH1C at the crypt base, with highest expression in transit-amplifying and absorptive progenitor cells (Zeineldin et al. 2026, PMID:41539438), and use ADH1C alongside B3GNT7 and ABR to define early colonocytes (Li et al. 2024, PMID:39169060). LEFTY1 has also been reported as a marker for this population by the Human Gut Cell Atlas authors, with only indirect literature support as a basal-crypt transcript (Skok et al. 2021, PMID:34680872). Neither marker is specific to lower crypt colonocytes versus colonocyte progenitors or mid crypt colonocytes; the population is additionally distinguished by the absence of the mature surface-colonocyte marker AQP8." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:39169060" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:41539438" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:34680872" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:39169060" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:41539438" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:34680872" 
 
 - [lower crypt colonocyte](http://purl.obolibrary.org/obo/CL_4047018) [see also](http://www.w3.org/2000/01/rdf-schema#seeAlso) "https://celltype.info/project/1070/dataset/3546/label/951556" 
   - [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Human Gut Cell Atlas (HGCA) v1 - Epithelial" 
@@ -1823,13 +1883,13 @@
 
 - [lymphoblast](http://purl.obolibrary.org/obo/CL_0017005) [contributor](http://purl.org/dc/terms/contributor) [X](https://orcid.org/0000-0003-2034-601X) 
 
-- [lymphoblast](http://purl.obolibrary.org/obo/CL_0017005) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "NCIT:C34032" 
+- [lymphoblast](http://purl.obolibrary.org/obo/CL_0017005) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "NCIT:C34032" 
 
 - [lymphoblast](http://purl.obolibrary.org/obo/CL_0017005) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "immunoblast" 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "NCIT:C34032" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "NCIT:C34032" 
 
 - [lymphoblast](http://purl.obolibrary.org/obo/CL_0017005) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "stimulated lymphocyte" 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "NCIT:C34032" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "NCIT:C34032" 
 
 
 ### marrow adipogenic lineage precursor `http://purl.obolibrary.org/obo/CL_0020143`
@@ -1850,24 +1910,24 @@
 - [marrow adipogenic lineage precursor](http://purl.obolibrary.org/obo/CL_0020143) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [mouse_subset](http://purl.obolibrary.org/obo/cl#mouse_subset) 
 
 - [marrow adipogenic lineage precursor](http://purl.obolibrary.org/obo/CL_0020143) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A non-proliferative mesenchymal precursor cell of the bone marrow stroma that expresses adipocyte markers (including Adipoq, Pparg, Cebpa, Apoe and Lpl in mice), is Lepr-positive and Cxcl12-positive, but contains no lipid droplets and does not express perilipin, and gives rise to bone marrow adipocytes via lineage tracing. In vivo, this cell type is non-proliferative and exists as stromal cells and pericytes that form a network throughout the marrow cavity. Ablation of this population in mice alters marrow vasculature, increases bone formation, and impairs bone marrow regeneration following radiation-induced injury." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:32286228" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:35393948" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:35393948" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:32286228" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:34378533" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:33027637" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:33027637" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:34378533" 
 
 - [marrow adipogenic lineage precursor](http://purl.obolibrary.org/obo/CL_0020143) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "MALP" 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:32286228" 
-
   - [has_synonym_type](http://www.geneontology.org/formats/oboInOwl#hasSynonymType) [abbreviation](http://purl.obolibrary.org/obo/OMO_0003000) 
 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:32286228" 
+
 - [marrow adipogenic lineage precursor](http://purl.obolibrary.org/obo/CL_0020143) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "marrow adipocyte-like progenitor" 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:37587198" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:37587198" 
 
 - [marrow adipogenic lineage precursor](http://purl.obolibrary.org/obo/CL_0020143) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "Adipo-MSC" 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:38714197" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:38714197" 
 
 - [marrow adipogenic lineage precursor](http://purl.obolibrary.org/obo/CL_0020143) [label](http://www.w3.org/2000/01/rdf-schema#label) "marrow adipogenic lineage precursor" 
 
@@ -1886,7 +1946,7 @@
 ### melanocyte of eyelid `http://purl.obolibrary.org/obo/CL_1000391`
 #### Removed
 - [melanocyte of eyelid](http://purl.obolibrary.org/obo/CL_1000391) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "sebaceous gland of wolff" 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "FMA:59175" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "FMA:59175" 
 
 
 
@@ -1904,7 +1964,7 @@
 - [melanocyte of skin of eyelid](http://purl.obolibrary.org/obo/CL_0019051) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [mouse_subset](http://purl.obolibrary.org/obo/cl#mouse_subset) 
 
 - [melanocyte of skin of eyelid](http://purl.obolibrary.org/obo/CL_0019051) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A melanocyte that is part of the skin of an eyelid." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:36601673" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:36601673" 
 
 - [melanocyte of skin of eyelid](http://purl.obolibrary.org/obo/CL_0019051) [label](http://www.w3.org/2000/01/rdf-schema#label) "melanocyte of skin of eyelid"@en 
 
@@ -1931,19 +1991,19 @@
 - [melanocyte stem cell](http://purl.obolibrary.org/obo/CL_0019052) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [mouse_subset](http://purl.obolibrary.org/obo/cl#mouse_subset) 
 
 - [melanocyte stem cell](http://purl.obolibrary.org/obo/CL_0019052) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "An unpigmented stem cell of the melanocyte lineage that resides in the hair follicle bulge, lower permanent portion and secondary hair germ. It is maintained through telogen and gives rise to differentiated hair follicle melanocytes in each hair cycle." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:27690000" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:11976685" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:31017901" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:27690000" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:11976685" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:31017901" 
 
 - [melanocyte stem cell](http://purl.obolibrary.org/obo/CL_0019052) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "In mouse telogen hair follicles, CD34+ melanocyte stem cells in the bulge/lower permanent portion have a neural crest stem cell-like profile, while CD34- cells in the secondary hair germ express more melanocyte differentiation genes and regenerate pigmentation more efficiently. Much of the literature includes melanocyte stem cells among amelanotic melanocytes. CL keeps them as a separate stem cell class, identified by self-renewal and by their niche: they persist through telogen in the bulge, lower permanent portion and secondary hair germ. In mouse, these cells are small and oval and contain neither melanin granules nor tyrosinase (Nishimura et al., 2002). Unlike proliferating melanoblasts, bulge melanoblasts in neonatal mice survive blockade of Kit signalling with low or undetectable Kit expression (Nishimura et al., 2002), although adult bulge melanocyte stem cells express Kit (Joshi et al., 2019)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:31017901" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:11976685" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:11976685" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:31017901" 
 
 - [melanocyte stem cell](http://purl.obolibrary.org/obo/CL_0019052) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "McSC" 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:31017901" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:31017901" 
 
 - [melanocyte stem cell](http://purl.obolibrary.org/obo/CL_0019052) [label](http://www.w3.org/2000/01/rdf-schema#label) "melanocyte stem cell"@en 
 
@@ -1998,7 +2058,7 @@
 - [ocular melanocyte](http://purl.obolibrary.org/obo/CL_0019053) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [mouse_subset](http://purl.obolibrary.org/obo/cl#mouse_subset) 
 
 - [ocular melanocyte](http://purl.obolibrary.org/obo/CL_0019053) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A melanocyte that is part of the eyeball. Ocular melanocytes derive from the neural crest and are distinct from the pigmented epithelial cells of the retina, iris and ciliary body, which derive from the optic cup." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:18346089" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:18346089" 
 
 - [ocular melanocyte](http://purl.obolibrary.org/obo/CL_0019053) [label](http://www.w3.org/2000/01/rdf-schema#label) "ocular melanocyte"@en 
 
@@ -2023,14 +2083,14 @@
 - [oral mucosal melanocyte](http://purl.obolibrary.org/obo/CL_0019064) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [mouse_subset](http://purl.obolibrary.org/obo/cl#mouse_subset) 
 
 - [oral mucosal melanocyte](http://purl.obolibrary.org/obo/CL_0019064) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A melanocyte located in the basal layer of the oral epithelium." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:38589876" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:9134118" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:24661309" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:38589876" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:9134118" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:24661309" 
 
 - [oral mucosal melanocyte](http://purl.obolibrary.org/obo/CL_0019064) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "In humans, melanocytes are present in the buccal mucosa from 20 weeks of gestation (Coutant et al., 2024)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:38589876" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:38589876" 
 
 - [oral mucosal melanocyte](http://purl.obolibrary.org/obo/CL_0019064) [label](http://www.w3.org/2000/01/rdf-schema#label) "oral mucosal melanocyte"@en 
 
@@ -2039,6 +2099,45 @@
 - [oral mucosal melanocyte](http://purl.obolibrary.org/obo/CL_0019064) SubClassOf [epithelial melanocyte](http://purl.obolibrary.org/obo/CL_0002484) 
 
 - [oral mucosal melanocyte](http://purl.obolibrary.org/obo/CL_0019064) SubClassOf [part of](http://purl.obolibrary.org/obo/BFO_0000050) some [oral epithelium](http://purl.obolibrary.org/obo/UBERON_0002424) 
+
+
+### preputial lamina epithelial cell `http://purl.obolibrary.org/obo/CL_0020159`
+
+#### Added
+- Class: [preputial lamina epithelial cell](http://purl.obolibrary.org/obo/CL_0020159) 
+
+- [preputial lamina epithelial cell](http://purl.obolibrary.org/obo/CL_0020159) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) [3964](https://github.com/obophenotype/cell-ontology/issues/3964) 
+
+- [preputial lamina epithelial cell](http://purl.obolibrary.org/obo/CL_0020159) [contributor](http://purl.org/dc/terms/contributor) [X](https://orcid.org/0000-0003-2034-601X) 
+
+- [preputial lamina epithelial cell](http://purl.obolibrary.org/obo/CL_0020159) [creator](http://purl.org/dc/terms/creator) "Claude" 
+
+- [preputial lamina epithelial cell](http://purl.obolibrary.org/obo/CL_0020159) [date](http://purl.org/dc/terms/date) "2026-12-15T17:00:00Z"^^[dateTime](http://www.w3.org/2001/XMLSchema#dateTime) 
+
+- [preputial lamina epithelial cell](http://purl.obolibrary.org/obo/CL_0020159) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [human_subset](http://purl.obolibrary.org/obo/cl#human_subset) 
+
+- [preputial lamina epithelial cell](http://purl.obolibrary.org/obo/CL_0020159) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [mouse_subset](http://purl.obolibrary.org/obo/cl#mouse_subset) 
+
+- [preputial lamina epithelial cell](http://purl.obolibrary.org/obo/CL_0020159) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "An ecto-epithelial cell that is part of the preputial lamina, the epithelial layer that lies between the prepuce and the glans of the developing penis or clitoris. In the human fetus, the preputial lamina forms from about 10 to 12 weeks of gestation, when the thick epidermis of the glans splits into the outer epidermis and the inner preputial lamina (Liu et al., 2018; Cunha et al., 2019). In humans, this cell expresses KRT14 and WNT3, in both sexes (Lorenzi et al., 2025)." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:31654825" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:30245194" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:41407855" 
+
+- [preputial lamina epithelial cell](http://purl.obolibrary.org/obo/CL_0020159) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Annotated as 'Preputial squamous epithelial' (L3), 'Fetal preputial squamous epithelial' (L4) and 'Epi_PrepuceSquamous_Fetal' (cell type label) in Supplementary Table 2 of the Human Female Reproductive System Cell Atlas v1 (Cohen et al., 2026). The solid preputial lamina is still intact at birth. It later canalises to form the preputial space, leaving the inner surface of the prepuce lined by a stratified epithelium (Liu et al., 2018; PMID:30245194)." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:30245194" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "doi:10.64898/2026.06.10.731198" 
+
+- [preputial lamina epithelial cell](http://purl.obolibrary.org/obo/CL_0020159) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "preputial squamous epithelial cell" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "doi:10.64898/2026.06.10.731198" 
+
+- [preputial lamina epithelial cell](http://purl.obolibrary.org/obo/CL_0020159) [label](http://www.w3.org/2000/01/rdf-schema#label) "preputial lamina epithelial cell" 
+
+- [preputial lamina epithelial cell](http://purl.obolibrary.org/obo/CL_0020159) SubClassOf [ecto-epithelial cell](http://purl.obolibrary.org/obo/CL_0002077) 
+
+- [preputial lamina epithelial cell](http://purl.obolibrary.org/obo/CL_0020159) SubClassOf [part of](http://purl.obolibrary.org/obo/BFO_0000050) some [prepuce](http://purl.obolibrary.org/obo/UBERON_0011374) 
 
 
 ### pulmonary interstitial fibroblast `http://purl.obolibrary.org/obo/CL_0002241`
@@ -2066,14 +2165,16 @@
 
 ### retinal melanocyte `http://purl.obolibrary.org/obo/CL_0002485`
 #### Removed
+- [retinal melanocyte](http://purl.obolibrary.org/obo/CL_0002485) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [eye_upper_slim](http://purl.obolibrary.org/obo/cl#eye_upper_slim) 
+
 - [retinal melanocyte](http://purl.obolibrary.org/obo/CL_0002485) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [human_subset](http://purl.obolibrary.org/obo/cl#human_subset) 
 
 - [retinal melanocyte](http://purl.obolibrary.org/obo/CL_0002485) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [mouse_subset](http://purl.obolibrary.org/obo/cl#mouse_subset) 
 
 - [retinal melanocyte](http://purl.obolibrary.org/obo/CL_0002485) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A melanocyte of the retina. This cell type is distinct from pigmented retinal epithelium." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "MP:0010190" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "MP:0010190" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:tfm" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:tfm" 
 
 - [retinal melanocyte](http://purl.obolibrary.org/obo/CL_0002485) [label](http://www.w3.org/2000/01/rdf-schema#label) "retinal melanocyte" 
 
@@ -2091,12 +2192,12 @@
 - [retinal melanocyte](http://purl.obolibrary.org/obo/CL_0002485) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [uveal melanocyte](http://purl.obolibrary.org/obo/CL_4030000) 
 
 - [retinal melanocyte](http://purl.obolibrary.org/obo/CL_0002485) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE: A melanocyte of the retina. This cell type is distinct from pigmented retinal epithelium." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "MP:0010190" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "MP:0010190" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:tfm" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:tfm" 
 
 - [retinal melanocyte](http://purl.obolibrary.org/obo/CL_0002485) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Obsoleted because no neural crest-derived melanocytes are found in the retina: the pigmented cells of the retina are retinal pigment epithelial cells, which derive from the optic cup and are not melanocytes. The source term, MP:0010190 abnormal retina melanocyte morphology, describes the cells that produce pigment in the retina, i.e. retinal pigment epithelial cells. Ocular melanocytes are found in the uvea." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:18346089" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:18346089" 
 
 - [retinal melanocyte](http://purl.obolibrary.org/obo/CL_0002485) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
 
@@ -2106,20 +2207,25 @@
 ### rod bipolar cell `http://purl.obolibrary.org/obo/CL_0000751`
 #### Removed
 - [rod bipolar cell](http://purl.obolibrary.org/obo/CL_0000751) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set CDHR3, PRKCA-AS1 can identify the Human cell type http://purl.obolibrary.org/obo/CL_0000751 in the retina with a confidence of 0.929575519 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
 
 - [rod bipolar cell](http://purl.obolibrary.org/obo/CL_0000751) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set ENSG00000227681, C16orf74 can identify the Human cell type http://purl.obolibrary.org/obo/CL_0000751 in the retina with a confidence of 0.907779697 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
 
 - [rod bipolar cell](http://purl.obolibrary.org/obo/CL_0000751) [see also](http://www.w3.org/2000/01/rdf-schema#seeAlso) [1157](https://celltype.info/project/544/dataset/1157) 
   - [label](http://www.w3.org/2000/01/rdf-schema#label) "reference transcriptomic data on Cell Annotation Platform" 
 
 #### Added
 - [rod bipolar cell](http://purl.obolibrary.org/obo/CL_0000751) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set CDHR3, PRKCA-AS1 can identify the Human cell type rod bipolar cell in the retina with a confidence of 0.929575519 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
 
 - [rod bipolar cell](http://purl.obolibrary.org/obo/CL_0000751) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set ENSG00000227681, C16orf74 can identify the Human cell type rod bipolar cell in the retina with a confidence of 0.907779697 (NS-Forest FBeta value)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918" 
+
+- [rod bipolar cell](http://purl.obolibrary.org/obo/CL_0000751) [see also](http://www.w3.org/2000/01/rdf-schema#seeAlso) "https://celltype.info/project/544/dataset/1157/label/214553" 
+  - [label](http://www.w3.org/2000/01/rdf-schema#label) "Transcriptomic reference data: rod bipolar cell | HCA dataset on CAP" 
+
+  - [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Single cell atlas of the human retina - Bipolar cell subclass - scRNA-seq" 
 
 
 ### serous demilune cell of salivary gland `http://purl.obolibrary.org/obo/CL_0020059`
@@ -2142,22 +2248,22 @@
 - [small intestine enterocyte progenitor cell](http://purl.obolibrary.org/obo/CL_0019038) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/obophenotype/cell-ontology/issues/3844" 
 
 - [small intestine enterocyte progenitor cell](http://purl.obolibrary.org/obo/CL_0019038) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Marker evidence from the Human Gut Cell Atlas (HGCA) v1 Epithelial dataset and literature review supports OLFM4 and REG1A as the strongest markers for this cell type: both rank in the top two differentially-expressed genes for the HGCA Enterocyte Progenitors label (detected in 99% and 98% of cells respectively). OLFM4 marks earlier-stage enterocytes in human ileum (Zhao et al. 2025, PMID:39837850), and OLFM4+ progenitors have been described in human colonic crypts (Reynolds et al. 2013, PMID:23831735); however, OLFM4 is also highly expressed in intestinal stem and transit-amplifying cells. REG1A is predominantly expressed by human small intestinal enterocytes (Zhou et al. 2025, PMID:40398680), and mouse Reg1 is a villus-base (immature enterocyte) marker (D&iacute;ez-S&aacute;nchez et al. 2024, PMID:38649356); REG1A is also reported in Paneth cells (Koopen et al. 2021, PMID:34697034). In the HGCA dataset, neither marker is specific on its own: OLFM4 is shared with stem and transit-amplifying cells, and REG1A with Paneth cells." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "doi:10.64898/2026.10.09.753994" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:34697034" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:23831735" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:40398680" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:38649356" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:39837850" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:34697034" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:23831735" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:40398680" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:38649356" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:39837850" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "doi:10.64898/2026.10.09.753994" 
 
 - [small intestine enterocyte progenitor cell](http://purl.obolibrary.org/obo/CL_0019038) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "An enterocyte progenitor cell that is part of the epithelium of small intestine. In human, these cells express OLFM4 and REG1A." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:40398680" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:40398680" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:39837850" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:39837850" 
 
 
 ### smooth muscle cell of cervix `http://purl.obolibrary.org/obo/CL_0020157`
@@ -2178,17 +2284,17 @@
 - [smooth muscle cell of cervix](http://purl.obolibrary.org/obo/CL_0020157) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [mouse_subset](http://purl.obolibrary.org/obo/cl#mouse_subset) 
 
 - [smooth muscle cell of cervix](http://purl.obolibrary.org/obo/CL_0020157) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A smooth muscle cell that is part of the uterine cervix. In human, it is scattered through the collagen-rich cervical stroma and is most abundant around the internal os, where it is arranged circumferentially around the endocervical canal (Nott et al., 2016; Vink et al., 2016; Vink et al., 2021)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "doi:10.1016/j.tria.2016.02.001" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:32700284" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:27166013" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:27166013" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:32700284" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "doi:10.1016/j.tria.2016.02.001" 
 
 - [smooth muscle cell of cervix](http://purl.obolibrary.org/obo/CL_0020157) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "cervical smooth muscle cell" 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:32700284" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:32700284" 
 
 - [smooth muscle cell of cervix](http://purl.obolibrary.org/obo/CL_0020157) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Annotated as 'Cervix Smooth muscle cell' in the Human Female Reproductive System Cell Atlas v1 (Cohen et al., 2026)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "doi:10.64898/2026.06.10.731198" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "doi:10.64898/2026.06.10.731198" 
 
 - [smooth muscle cell of cervix](http://purl.obolibrary.org/obo/CL_0020157) [label](http://www.w3.org/2000/01/rdf-schema#label) "smooth muscle cell of cervix" 
 
@@ -2231,15 +2337,15 @@
 - [stromal cell of cervix](http://purl.obolibrary.org/obo/CL_0020146) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [mouse_subset](http://purl.obolibrary.org/obo/cl#mouse_subset) 
 
 - [stromal cell of cervix](http://purl.obolibrary.org/obo/CL_0020146) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A stromal cell that is part of the uterine cervix. It is the main cell of the cervical stroma, a connective tissue rich in collagen that remodels during pregnancy so that the cervix can soften and dilate for birth (Shi et al., 2020; Tantengco and Menon, 2020)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:32549767" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:32549767" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:33049595" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:33049595" 
 
 - [stromal cell of cervix](http://purl.obolibrary.org/obo/CL_0020146) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "cervical fibroblast" 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "doi:10.64898/2026.06.10.731198" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "doi:10.64898/2026.06.10.731198" 
 
 - [stromal cell of cervix](http://purl.obolibrary.org/obo/CL_0020146) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Annotated as 'Cervix stroma' in the Human Female Reproductive System Cell Atlas v1 (Cohen et al., 2026)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "doi:10.64898/2026.06.10.731198" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "doi:10.64898/2026.06.10.731198" 
 
 - [stromal cell of cervix](http://purl.obolibrary.org/obo/CL_0020146) [label](http://www.w3.org/2000/01/rdf-schema#label) "stromal cell of cervix" 
 
@@ -2272,11 +2378,11 @@
 - [stromal cell of endometrial functionalis](http://purl.obolibrary.org/obo/CL_0020142) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [mouse_subset](http://purl.obolibrary.org/obo/cl#mouse_subset) 
 
 - [stromal cell of endometrial functionalis](http://purl.obolibrary.org/obo/CL_0020142) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A stromal cell of the endometrium that is part of the functional layer (stratum functionalis) of the endometrium. This stromal population includes proliferative and decidualized stromal cells of the functionalis, which are shed during menstruation and regenerated each cycle from stromal progenitors residing in the basal layer. In human endometrium, functionalis stromal cells are distinguished from basalis fibroblasts by low expression of C7. Additionally, low MCAM expression further distinguishes them from perivascular cells." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:39198675" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:36304009" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:34857954" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:34857954" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:36304009" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:39198675" 
 
 - [stromal cell of endometrial functionalis](http://purl.obolibrary.org/obo/CL_0020142) [label](http://www.w3.org/2000/01/rdf-schema#label) "stromal cell of endometrial functionalis" 
 
@@ -2305,15 +2411,15 @@
 - [stromal cell of fallopian tube](http://purl.obolibrary.org/obo/CL_0020158) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [mouse_subset](http://purl.obolibrary.org/obo/cl#mouse_subset) 
 
 - [stromal cell of fallopian tube](http://purl.obolibrary.org/obo/CL_0020158) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A stromal cell that is part of the fallopian tube. Cells of this type form a dispersed network of fibroblast-like mesenchymal cells in the lamina propria, the layer of loose connective tissue beneath the epithelium of the tubal mucosa (Wang et al., 2015). Stromal cells are the most abundant cell type of the human postmenopausal fallopian tube (Lengyel et al., 2022)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "doi:10.1186/s13287-015-0094-1" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "doi:10.1186/s13287-015-0094-1" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:36543131" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:36543131" 
 
 - [stromal cell of fallopian tube](http://purl.obolibrary.org/obo/CL_0020158) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "fallopian tube stromal cell" 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:39753552" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:39753552" 
 
 - [stromal cell of fallopian tube](http://purl.obolibrary.org/obo/CL_0020158) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "fallopian tube fibroblast" 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "doi:10.64898/2026.06.10.731198" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "doi:10.64898/2026.06.10.731198" 
 
 - [stromal cell of fallopian tube](http://purl.obolibrary.org/obo/CL_0020158) [label](http://www.w3.org/2000/01/rdf-schema#label) "stromal cell of fallopian tube" 
 
@@ -2344,15 +2450,15 @@
 - [stromal cell of vagina](http://purl.obolibrary.org/obo/CL_0020154) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [mouse_subset](http://purl.obolibrary.org/obo/cl#mouse_subset) 
 
 - [stromal cell of vagina](http://purl.obolibrary.org/obo/CL_0020154) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A stromal cell that is part of the vagina. The vaginal stroma is connective tissue that forms the lamina propria beneath the stratified squamous epithelium and the adventitia outside the smooth muscle layer (Hu et al., 2013). Fibroblasts are the most abundant cell type of the human vaginal wall (Li et al., 2021)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:33397933" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:23915857" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:23915857" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:33397933" 
 
 - [stromal cell of vagina](http://purl.obolibrary.org/obo/CL_0020154) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "vaginal fibroblast" 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "doi:10.64898/2026.06.10.731198" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "doi:10.64898/2026.06.10.731198" 
 
 - [stromal cell of vagina](http://purl.obolibrary.org/obo/CL_0020154) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Annotated as 'Vagina stroma' in the Human Female Reproductive System Cell Atlas v1 (Cohen et al., 2026)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "doi:10.64898/2026.06.10.731198" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "doi:10.64898/2026.06.10.731198" 
 
 - [stromal cell of vagina](http://purl.obolibrary.org/obo/CL_0020154) [label](http://www.w3.org/2000/01/rdf-schema#label) "stromal cell of vagina" 
 
@@ -2388,25 +2494,25 @@
 - [surface epithelial cell of palatine tonsil](http://purl.obolibrary.org/obo/CL_0020144) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [mouse_subset](http://purl.obolibrary.org/obo/cl#mouse_subset) 
 
 - [surface epithelial cell of palatine tonsil](http://purl.obolibrary.org/obo/CL_0020144) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "outer surface epithelial cell of palatine tonsil" 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:16600047" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:16600047" 
 
 - [surface epithelial cell of palatine tonsil](http://purl.obolibrary.org/obo/CL_0020144) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A keratinocyte of the lining (surface) stratified squamous epithelium of the palatine tonsil, continuous with the oral mucosa. It expresses the basal keratins KRT5 and KRT14. It is distinguished from the tonsil crypt (reticulated) epithelium, which instead expresses the simple-epithelial keratins KRT8, KRT18 and KRT19." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:16600047" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:41518352" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "doi:10.1101/2021.05.03.442542" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:33995367" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:38301653" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:16600047" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:35286852" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "doi:10.1101/2021.05.03.442542" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:41518352" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:35286852" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:1708954" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:1708954" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:33995367" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:38301653" 
 
 - [surface epithelial cell of palatine tonsil](http://purl.obolibrary.org/obo/CL_0020144) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "lining epithelial cell of palatine tonsil" 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:33995367" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:33995367" 
 
 - [surface epithelial cell of palatine tonsil](http://purl.obolibrary.org/obo/CL_0020144) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The cited references do not fully agree on how crypt-specific the simple-epithelial keratins K8/K18/K19 are. Okda et al. (doi:10.1101/2021.05.03.442542) explicitly supports a clean surface-vs-crypt dichotomy, using K5/K14 as markers of the surface stratified epithelium and K8/K18 and K19 as markers of the tonsillar crypts. In contrast, Mischke et al. 1991 (PMID:1708954) reports that the tonsil surface epithelium's own keratin profile already includes K8 and K19 (alongside K4/K5/K6/K13/K14/K16), and that crypt epithelium differs from surface mainly by reduced K4/K13 rather than by a clean switch to a distinct K8/K18/K19 program. Users of this term should be aware of this inter-study tension when interpreting the surface-vs-crypt keratin distinction in the definition." 
 
@@ -2424,13 +2530,13 @@
 ### sympathoblast `http://purl.obolibrary.org/obo/CL_0020086`
 #### Removed
 - [sympathoblast](http://purl.obolibrary.org/obo/CL_0020086) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A proliferating, immature cell of the sympathoadrenal lineage, derived from the neural crest. Sympathoblasts are found in both intra-adrenal (within the adrenal medulla) and extra-adrenal (such as sympathetic ganglia) locations during embryonic development, and are a key intermediate in the developmental pathway from neural crest cells to postganglionic sympathetic neurons and chromaffin cells." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:37361539" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:38632395" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:38632395" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:35277192" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:35277192" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:33833454" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:33833454" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:37361539" 
 
 #### Added
 - [sympathoblast](http://purl.obolibrary.org/obo/CL_0020086) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/obophenotype/cell-ontology/issues/3820" 
@@ -2438,33 +2544,33 @@
 - [sympathoblast](http://purl.obolibrary.org/obo/CL_0020086) [contributor](http://purl.org/dc/terms/contributor) [0009-0003-5092-2089](https://orcid.org/0009-0003-5092-2089) 
 
 - [sympathoblast](http://purl.obolibrary.org/obo/CL_0020086) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A proliferating, immature precursor cell of the sympathoadrenal lineage, derived from the neural crest, that is more lineage-restricted than a multipotent neural crest cell and specifically gives rise to cells of the sympathetic nervous system, namely sympathetic neurons and chromaffin cells. Sympathoblasts are found in both intra-adrenal (within the adrenal medulla) and extra-adrenal (such as sympathetic ganglia) locations during embryonic development." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:38222111" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:1941094" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:32946775" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:33767450" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:37361539" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:36396637" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:1941094" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:38632395" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:33767450" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:35277192" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:36396637" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:33833454" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:38632395" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:38222111" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:35277192" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:32946775" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:33833454" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:37361539" 
 
 - [sympathoblast](http://purl.obolibrary.org/obo/CL_0020086) SubClassOf [existence starts during](http://purl.obolibrary.org/obo/RO_0002488) some [organogenesis stage](http://purl.obolibrary.org/obo/UBERON_0000111) 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:36396637" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:36396637" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:35277192" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:35277192" 
 
 - [sympathoblast](http://purl.obolibrary.org/obo/CL_0020086) SubClassOf [existence ends during](http://purl.obolibrary.org/obo/RO_0002492) some [late embryonic stage](http://purl.obolibrary.org/obo/UBERON_0007220) 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:36396637" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:36396637" 
 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:35277192" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:35277192" 
 
 
 ### transit amplifying cell of corneal epithelium `http://purl.obolibrary.org/obo/CL_0020151`
@@ -2489,10 +2595,10 @@
 - [transit amplifying cell of corneal epithelium](http://purl.obolibrary.org/obo/CL_0020151) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [mouse_subset](http://purl.obolibrary.org/obo/cl#mouse_subset) 
 
 - [transit amplifying cell of corneal epithelium](http://purl.obolibrary.org/obo/CL_0020151) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "corneal transient amplifying cell" 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:2424919" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:2424919" 
 
 - [transit amplifying cell of corneal epithelium](http://purl.obolibrary.org/obo/CL_0020151) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A transit amplifying cell that is part of the corneal epithelium, located in its basal layer, mainly in the peripheral cornea, where it is sparsely distributed among the basal cells." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:33388438" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:33388438" 
 
 - [transit amplifying cell of corneal epithelium](http://purl.obolibrary.org/obo/CL_0020151) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "In humans, this cell type is distinguished from the committed basal cells of the corneal epithelium by expression of genes for cell proliferation and division, including MKI67, TOP2A, BIRC5 and UBE2C (PMID:35858321) and TK1 (PMID:33388438). Transit amplifying cells sampled from the corneal limbus share this signature, with RRM2, CENPF, NUSAP1 and CDC20 (PMID:34297801)." 
 
@@ -2519,11 +2625,11 @@
 #### Added
 - Class: [utriculosaccular duct](http://purl.obolibrary.org/obo/UBERON_0011774) 
 
-- [utriculosaccular duct](http://purl.obolibrary.org/obo/UBERON_0011774) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "FMA:61243" 
+- [utriculosaccular duct](http://purl.obolibrary.org/obo/UBERON_0011774) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "FMA:61243" 
 
-- [utriculosaccular duct](http://purl.obolibrary.org/obo/UBERON_0011774) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "NCIT:C33845" 
+- [utriculosaccular duct](http://purl.obolibrary.org/obo/UBERON_0011774) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "NCIT:C33845" 
 
-- [utriculosaccular duct](http://purl.obolibrary.org/obo/UBERON_0011774) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "SCTID:279811007" 
+- [utriculosaccular duct](http://purl.obolibrary.org/obo/UBERON_0011774) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "SCTID:279811007" 
 
 - [utriculosaccular duct](http://purl.obolibrary.org/obo/UBERON_0011774) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "utricosaccular duct" 
 
@@ -2532,18 +2638,18 @@
 - [utriculosaccular duct](http://purl.obolibrary.org/obo/UBERON_0011774) [id](http://www.geneontology.org/formats/oboInOwl#id) "UBERON:0011774" 
 
 - [utriculosaccular duct](http://purl.obolibrary.org/obo/UBERON_0011774) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "ductus utricosaccularis" 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "FMA:61243" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "FMA:61243" 
 
 - [utriculosaccular duct](http://purl.obolibrary.org/obo/UBERON_0011774) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "utricosaccular duct of membranous labyrinth" 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "FMA:61243" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "FMA:61243" 
 
 - [utriculosaccular duct](http://purl.obolibrary.org/obo/UBERON_0011774) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "B&ouml;ttcher's canal" 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "http://en.wikipedia.org" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "http://en.wikipedia.org" 
 
 - [utriculosaccular duct](http://purl.obolibrary.org/obo/UBERON_0011774) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A duct connecting the the utricle to the saccule in the membranous labyrinth of the ear." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "http://www.merriam-webster.com/medical/utriculosaccular%20duct" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "http://www.merriam-webster.com/medical/utriculosaccular%20duct" 
 
-- [utriculosaccular duct](http://purl.obolibrary.org/obo/UBERON_0011774) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "EMAPA:37980" 
+- [utriculosaccular duct](http://purl.obolibrary.org/obo/UBERON_0011774) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "EMAPA:37980" 
   - [source](http://www.geneontology.org/formats/oboInOwl#source) "MA:th" 
 
 - [utriculosaccular duct](http://purl.obolibrary.org/obo/UBERON_0011774) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Alternate: leads from the utricle of the internal ear to the endolymphatic duct. - http://medical-dictionary.thefreedictionary.com/utriculosaccular+duct. We assume a 3-way connection" 
@@ -2598,7 +2704,7 @@
 - [vestibular melanocyte](http://purl.obolibrary.org/obo/CL_0019059) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [mouse_subset](http://purl.obolibrary.org/obo/cl#mouse_subset) 
 
 - [vestibular melanocyte](http://purl.obolibrary.org/obo/CL_0019059) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A melanocyte that is part of the vestibular labyrinth. These cells lie beneath the dark cell epithelia and transitional zones of the utricle and the ampullae of the semicircular canals." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:33075185" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:33075185" 
 
 - [vestibular melanocyte](http://purl.obolibrary.org/obo/CL_0019059) [label](http://www.w3.org/2000/01/rdf-schema#label) "vestibular melanocyte"@en 
 

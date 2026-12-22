@@ -1,234 +1,203 @@
-# Release Notes 2026-12-21
+# Release Notes 2026-12-22
 ## Ontology content summary
 | Metric                                          |   Value |
 |:------------------------------------------------|--------:|
-| Number of subclasses of root                    |    3713 |
-| Number of annotations on CL terms               |   20698 |
-| Number of synonyms                              |    8306 |
+| Number of subclasses of root                    |    3714 |
+| Number of annotations on CL terms               |   20703 |
+| Number of synonyms                              |    8308 |
 | Number of unique references                     |    1960 |
-| Number of unique references in definitions      |    2280 |
-| Number of relationships with CL term as subject |    6452 |
+| Number of unique references in definitions      |    2282 |
+| Number of relationships with CL term as subject |    6454 |
 | Number of cellxgene classes                     |    1026 |
 | Number of HRA classes                           |     664 |
 <details>
-<summary>Classes added: 35</summary>
+<summary>Classes added: 36</summary>
 
 | Term |
 ----|
-| interfollicular epidermal melanocyte (CL:0019048) |
 | glandular epithelial cell of endometrial basalis (CL:0020153) |
-| endolymphatic sac melanocyte (CL:0019060) |
-| amelanotic hair follicle melanocyte (CL:0019050) |
-| connective tissue melanocyte (CL:0019065) |
-| hair bulb melanocyte (CL:0019049) |
-| marrow adipogenic lineage precursor (CL:0020143) |
-| corneal limbus epithelial cell (CL:0020149) |
-| iris stromal melanocyte (CL:0019055) |
-| surface epithelial cell of palatine tonsil (CL:0020144) |
-| crypt epithelial cell of palatine tonsil (CL:0020145) |
-| corneal basal epithelial cell (CL:0020152) |
-| oral mucosal melanocyte (CL:0019064) |
-| stromal cell of fallopian tube (CL:0020158) |
+| glandular epithelial cell of endometrial functionalis (CL:0020148) |
 | stromal cell of cervix (CL:0020146) |
+| melanocyte of skin of eyelid (CL:0019051) |
+| leptomeningeal melanocyte (CL:0019061) |
+| Mullerian duct mesenchymal cell (CL:0020155) |
+| crypt epithelial cell of palatine tonsil (CL:0020145) |
+| melanocyte stem cell (CL:0019052) |
+| choroidal melanocyte (CL:0019054) |
+| amelanotic hair follicle melanocyte (CL:0019050) |
+| conjunctival melanocyte (CL:0019057) |
+| interfollicular epidermal melanocyte (CL:0019048) |
+| stromal cell of fallopian tube (CL:0020158) |
+| endolymphatic sac melanocyte (CL:0019060) |
+| iris stromal melanocyte (CL:0019055) |
 | stromal cell of endometrial functionalis (CL:0020142) |
-| inner ear melanocyte (CL:0019058) |
-| cardiac valve melanocyte (CL:0019063) |
-| stromal cell of vagina (CL:0020154) |
-| ocular melanocyte (CL:0019053) |
+| smooth muscle cell of cervix (CL:0020157) |
+| oral mucosal melanocyte (CL:0019064) |
 | transit amplifying cell of corneal epithelium (CL:0020151) |
+| connective tissue melanocyte (CL:0019065) |
+| surface epithelial cell of palatine tonsil (CL:0020144) |
+| corneal limbus epithelial cell (CL:0020149) |
+| inner ear melanocyte (CL:0019058) |
+| marrow adipogenic lineage precursor (CL:0020143) |
+| stromal cell of vagina (CL:0020154) |
+| preputial lamina epithelial cell (CL:0020159) |
+| cardiac melanocyte (CL:0019062) |
 | ciliary body stromal melanocyte (CL:0019056) |
 | corneal superficial epithelial cell (CL:0020147) |
-| cardiac melanocyte (CL:0019062) |
+| corneal basal epithelial cell (CL:0020152) |
+| hair bulb melanocyte (CL:0019049) |
 | corneal limbal wing epithelial cell (CL:0020150) |
-| vestibular melanocyte (CL:0019059) |
+| cardiac valve melanocyte (CL:0019063) |
 | keratoblast (CL:0020156) |
-| melanocyte of skin of eyelid (CL:0019051) |
-| choroidal melanocyte (CL:0019054) |
-| leptomeningeal melanocyte (CL:0019061) |
-| conjunctival melanocyte (CL:0019057) |
-| smooth muscle cell of cervix (CL:0020157) |
-| melanocyte stem cell (CL:0019052) |
-| glandular epithelial cell of endometrial functionalis (CL:0020148) |
-| Mullerian duct mesenchymal cell (CL:0020155) |
+| ocular melanocyte (CL:0019053) |
+| vestibular melanocyte (CL:0019059) |
 
 </details>
 
 <details>
-<summary>Relationships added: 93</summary>
+<summary>Text definitions added: 36</summary>
+
+| Term | New Text Definition |
+----|----|
+| transit amplifying cell of corneal epithelium (CL:0020151) | A transit amplifying cell that is part of the corneal epithelium, located in its basal layer, mainly in the peripheral cornea, where it is sparsely distributed among the basal cells. |
+| surface epithelial cell of palatine tonsil (CL:0020144) | A keratinocyte of the lining (surface) stratified squamous epithelium of the palatine tonsil, continuous with the oral mucosa. It expresses the basal keratins KRT5 and KRT14. It is distinguished from the tonsil crypt (reticulated) epithelium, which instead expresses the simple-epithelial keratins KRT8, KRT18 and KRT19. |
+| preputial lamina epithelial cell (CL:0020159) | An ecto-epithelial cell that is part of the preputial lamina, the epithelial layer that lies between the prepuce and the glans of the developing penis or clitoris. In the human fetus, the preputial lamina forms from about 10 to 12 weeks of gestation, when the thick epidermis of the glans splits into the outer epidermis and the inner preputial lamina (Liu et al., 2018; Cunha et al., 2019). In humans, this cell expresses KRT14 and WNT3, in both sexes (Lorenzi et al., 2025). |
+| stromal cell of vagina (CL:0020154) | A stromal cell that is part of the vagina. The vaginal stroma is connective tissue that forms the lamina propria beneath the stratified squamous epithelium and the adventitia outside the smooth muscle layer (Hu et al., 2013). Fibroblasts are the most abundant cell type of the human vaginal wall (Li et al., 2021). |
+| stromal cell of fallopian tube (CL:0020158) | A stromal cell that is part of the fallopian tube. Cells of this type form a dispersed network of fibroblast-like mesenchymal cells in the lamina propria, the layer of loose connective tissue beneath the epithelium of the tubal mucosa (Wang et al., 2015). Stromal cells are the most abundant cell type of the human postmenopausal fallopian tube (Lengyel et al., 2022). |
+| cardiac melanocyte (CL:0019062) | A melanocyte that is part of the heart. Cardiac melanocytes are found in the cardiac valves, the septum and the major arteries and veins of the heart. |
+| corneal limbal wing epithelial cell (CL:0020150) | A corneal limbus epithelial cell that is located in the suprabasal (wing) layers of the epithelium of the corneal limbus, above the limbal basal layer that holds the limbal epithelial stem cells and below the limbal superficial cells. In humans, this cell type is characterised by co-expression of KRT15 with the corneal keratin KRT12 and with GJB6, which distinguishes it from limbal basal cells (KRT12-negative, GJB6-negative) and from conjunctival wing cells (KRT13-positive) (van Zyl et al., 2022). Expression of corneal-type keratin in suprabasal but not basal limbal cells marks this layer as more differentiated than the limbal basal layer (Schermer et al., 1986). |
+| inner ear melanocyte (CL:0019058) | A melanocyte that is part of the inner ear. Inner ear melanocytes are found in the stria vascularis of the cochlea, beneath the dark cell epithelia of the vestibular organs, and in the connective tissue around the endolymphatic sac, and contribute to endolymph homeostasis. |
+| stromal cell of cervix (CL:0020146) | A stromal cell that is part of the uterine cervix. It is the main cell of the cervical stroma, a connective tissue rich in collagen that remodels during pregnancy so that the cervix can soften and dilate for birth (Shi et al., 2020; Tantengco and Menon, 2020). |
+| smooth muscle cell of cervix (CL:0020157) | A smooth muscle cell that is part of the uterine cervix. In human, it is scattered through the collagen-rich cervical stroma and is most abundant around the internal os, where it is arranged circumferentially around the endocervical canal (Nott et al., 2016; Vink et al., 2016; Vink et al., 2021). |
+| amelanotic hair follicle melanocyte (CL:0019050) | A hair follicle melanocyte that lacks visible melanin pigment. These cells are found in the outer root sheath of the middle and lower hair follicle and in the peripheral-proximal hair bulb, and are less differentiated than pigmented hair follicle melanocytes. |
+| corneal basal epithelial cell (CL:0020152) | A corneal epithelial cell that forms the single innermost layer of the corneal epithelium, resting on the epithelial basement membrane to which it is attached by hemidesmosomes. In humans, it is distinguished from wing and superficial corneal epithelial cells by expression of LAMA3 and NTRK2 (van Zyl et al., 2022). |
+| corneal limbus epithelial cell (CL:0020149) | A stratified squamous epithelial cell that is part of the epithelium of the corneal limbus, the border zone between the cornea and the sclera where the corneal and conjunctival epithelia meet (van Zyl et al., 2022). The limbal epithelium is nonkeratinized and 7-10 cell layers thick, with basal, wing and superficial layers; its basal layer holds the limbal epithelial stem cells (Dziasko and Daniels, 2016; Schermer et al., 1986). |
+| crypt epithelial cell of palatine tonsil (CL:0020145) | A specialized reticulated epithelial cell forming the lymphoepithelium that lines the crypts of the palatine tonsil. It is interspersed with infiltrating lymphocytes, has a discontinuous or absent basement membrane, and expresses the simple-epithelial keratins KRT8, KRT18 and KRT19 (in contrast to the KRT5/KRT14 surface epithelium). It forms the structural epithelial barrier of the crypt reticulated epithelium and, together with co-resident microfold (M) cells, supports luminal antigen sampling and delivery to the underlying mucosa-associated lymphoid tissue. Microfold cells are a distinct antigen-transporting cell type co-resident in the same reticulated epithelium (defined by SPIB/SOX8/GP2); they are NOT a subtype of this crypt epithelial cell. |
+| Mullerian duct mesenchymal cell (CL:0020155) | A mesenchymal cell that is part of the Mullerian duct, where it surrounds the Mullerian duct epithelium during development. This cell type is the target of anti-Mullerian hormone: in males, anti-Mullerian hormone signalling through its receptor on this cell drives regression of the adjacent duct epithelium (Kobayashi et al., 2011; Saatcioglu et al., 2019). In females, the cell persists and, in mouse, gives rise to most of the mesenchyme of the oviduct and to stromal and smooth muscle cells on the anti-mesometrial side of the uterus (Zhao et al., 2022). In human, this cell type is characterised by expression of AMHR2 and CNTN1 (Lorenzi et al., 2025). |
+| interfollicular epidermal melanocyte (CL:0019048) | A melanocyte that is part of the interfollicular epidermis, where it transfers melanosomes to neighbouring keratinocytes. |
+| leptomeningeal melanocyte (CL:0019061) | A melanocyte that is part of the leptomeninges. |
+| melanocyte of skin of eyelid (CL:0019051) | A melanocyte that is part of the skin of an eyelid. |
+| melanocyte stem cell (CL:0019052) | An unpigmented stem cell of the melanocyte lineage that resides in the hair follicle bulge, lower permanent portion and secondary hair germ. It is maintained through telogen and gives rise to differentiated hair follicle melanocytes in each hair cycle. |
+| vestibular melanocyte (CL:0019059) | A melanocyte that is part of the vestibular labyrinth. These cells lie beneath the dark cell epithelia and transitional zones of the utricle and the ampullae of the semicircular canals. |
+| glandular epithelial cell of endometrial basalis (CL:0020153) | A glandular epithelial cell of endometrium that is part of a gland in the basal layer of the endometrium. These glands form a horizontally branching network next to the myometrium, are retained at menstruation, and contain the progenitor cells from which the functional-layer glands regrow (Tempest et al., 2020; Cousins et al., 2022; Marečková et al., 2024). In humans, the non-ciliated cells express nuclear SOX9 and SSEA-1 (CD15), and those at the gland bases also express CDH2 (Valentijn et al., 2013; Nguyen et al., 2017; Marečková et al., 2024). |
+| hair bulb melanocyte (CL:0019049) | A hair follicle melanocyte that is part of the hair bulb, close to the dermal papilla. Most of these cells are melanogenically active during anagen and transfer melanin to the surrounding follicular epithelial cells. |
+| keratoblast (CL:0020156) | A neural crest derived fibroblast that is located in the developing corneal stroma. It arises from neural crest cells of the periocular mesenchyme that migrate into the cornea between the corneal epithelium and the corneal endothelium. It proliferates, synthesizes the extracellular matrix of the embryonic stroma and differentiates into a keratocyte (PMID:25819456). Unlike the mature keratocyte, it is not terminally differentiated and retains neural crest progenitor potential (PMID:16263107; PMID:36768414; PMID:23461574). In mouse, keratocan (Kera) is expressed in periocular mesenchyme migrating toward the cornea from E13.5 (PMID:9712886), whereas the corneal crystallin ALDH3A1, a marker of mature keratocytes, is undetectable in the embryonic cornea and appears only after birth (PMID:23159885). |
+| endolymphatic sac melanocyte (CL:0019060) | An inner ear melanocyte located in the perisaccular connective tissue surrounding the intraosseous part (pars rugosa) of the endolymphatic sac. These cells lie outside the epithelium of the sac. |
+| iris stromal melanocyte (CL:0019055) | A uveal melanocyte that is part of the iris stroma. The amount and type of melanin in these cells determines eye colour. |
+| choroidal melanocyte (CL:0019054) | A uveal melanocyte that is part of the choroid. |
+| conjunctival melanocyte (CL:0019057) | A melanocyte located in the basal layer of the conjunctival epithelium. |
+| corneal superficial epithelial cell (CL:0020147) | A corneal epithelial cell located in the outermost (superficial) layers of the corneal epithelium, above the corneal wing cells. In humans, it expresses the keratin KRT24, BCAS1 and the membrane-associated mucin MUC16 (PMID:35858321; PMID:34381080). |
+| stromal cell of endometrial functionalis (CL:0020142) | A stromal cell of the endometrium that is part of the functional layer (stratum functionalis) of the endometrium. This stromal population includes proliferative and decidualized stromal cells of the functionalis, which are shed during menstruation and regenerated each cycle from stromal progenitors residing in the basal layer. In human endometrium, functionalis stromal cells are distinguished from basalis fibroblasts by low expression of C7. Additionally, low MCAM expression further distinguishes them from perivascular cells. |
+| ciliary body stromal melanocyte (CL:0019056) | A uveal melanocyte that is part of the stroma of the ciliary body. |
+| glandular epithelial cell of endometrial functionalis (CL:0020148) | A glandular epithelial cell of endometrium that is part of a gland in the functional layer of the endometrium. These glands extend from the glands of the basal layer towards the uterine cavity, are shed at menstruation, and regrow from the basal-layer glands in the next cycle (Tempest et al., 2020; Marečková et al., 2024). In humans, the non-ciliated cells express SOX9 in the proliferative phase and SCGB2A2 in the secretory phase (Garcia-Alonso et al., 2021; Marečková et al., 2024). |
+| connective tissue melanocyte (CL:0019065) | A melanocyte located in connective tissue rather than in an epithelium. Connective tissue melanocytes are found in the dermis, the stroma of the uvea, the subepithelial connective tissue of the inner ear, the leptomeninges and the heart. |
+| cardiac valve melanocyte (CL:0019063) | A melanocyte that is part of a cardiac valve. |
+| marrow adipogenic lineage precursor (CL:0020143) | A non-proliferative mesenchymal precursor cell of the bone marrow stroma that expresses adipocyte markers (including Adipoq, Pparg, Cebpa, Apoe and Lpl in mice), is Lepr-positive and Cxcl12-positive, but contains no lipid droplets and does not express perilipin, and gives rise to bone marrow adipocytes via lineage tracing. In vivo, this cell type is non-proliferative and exists as stromal cells and pericytes that form a network throughout the marrow cavity. Ablation of this population in mice alters marrow vasculature, increases bone formation, and impairs bone marrow regeneration following radiation-induced injury. |
+| ocular melanocyte (CL:0019053) | A melanocyte that is part of the eyeball. Ocular melanocytes derive from the neural crest and are distinct from the pigmented epithelial cells of the retina, iris and ciliary body, which derive from the optic cup. |
+| oral mucosal melanocyte (CL:0019064) | A melanocyte located in the basal layer of the oral epithelium. |
+
+</details>
+
+<details>
+<summary>Relationships added: 95</summary>
 
 | Subject | Predicate | Object|
 ----|----|----|
 | endolymphatic sac melanocyte (CL:0019060) | subClassOf (rdfs:subClassOf) |                inner ear melanocyte (CL:0019058) |
-| strial intermediate cell (CL:0002486) | subClassOf (rdfs:subClassOf) |                inner ear melanocyte (CL:0019058) |
-| endolymphatic sac melanocyte (CL:0019060) | RO:0002220 |                UBERON:0002223 |
-| melanocyte stem cell (CL:0019052) | subClassOf (rdfs:subClassOf) |                stem cell (CL:0000034) |
-| sympathoblast (CL:0020086) | RO:0002488 |                UBERON:0000111 |
-| marrow adipogenic lineage precursor (CL:0020143) | subClassOf (rdfs:subClassOf) |                stromal cell of bone marrow (CL:0010001) |
-| keratoblast (CL:0020156) | RO:0002203 |                keratocyte (CL:0002363) |
+| surface epithelial cell of palatine tonsil (CL:0020144) | subClassOf (rdfs:subClassOf) |                keratinocyte (CL:0000312) |
+| conjunctival melanocyte (CL:0019057) | BFO:0000050 |                UBERON:0006763 |
+| crypt epithelial cell of palatine tonsil (CL:0020145) | BFO:0000050 |                UBERON:0013696 |
+| hair bulb melanocyte (CL:0019049) | BFO:0000050 |                UBERON:0005932 |
+| cardiac valve melanocyte (CL:0019063) | subClassOf (rdfs:subClassOf) |                cardiac melanocyte (CL:0019062) |
+| corneal basal epithelial cell (CL:0020152) | subClassOf (rdfs:subClassOf) |                corneal epithelial cell (CL:0000575) |
+| stromal cell of endometrial functionalis (CL:0020142) | subClassOf (rdfs:subClassOf) |                stromal cell of endometrium (CL:0002255) |
+| choroidal melanocyte (CL:0019054) | subClassOf (rdfs:subClassOf) |                uveal melanocyte (CL:4030000) |
+| leptomeningeal melanocyte (CL:0019061) | subClassOf (rdfs:subClassOf) |                connective tissue melanocyte (CL:0019065) |
 | keratoblast (CL:0020156) | BFO:0000050 |                UBERON:0000964 |
-| smooth muscle cell of cervix (CL:0020157) | subClassOf (rdfs:subClassOf) |                uterine smooth muscle cell (CL:0002601) |
-| stromal cell of fallopian tube (CL:0020158) | BFO:0000050 |                UBERON:0003889 |
-| ocular melanocyte (CL:0019053) | subClassOf (rdfs:subClassOf) |                melanocyte (CL:0000148) |
-| corneal limbus epithelial cell (CL:0020149) | subClassOf (rdfs:subClassOf) |                stratified squamous epithelial cell (CL:0000240) |
-| Mullerian duct mesenchymal cell (CL:0020155) | subClassOf (rdfs:subClassOf) |                eukaryotic cell (CL:0000255) |
-| glandular epithelial cell of endometrial basalis (CL:0020153) | BFO:0000050 |                UBERON:0022355 |
-| glandular epithelial cell of endometrial functionalis (CL:0020148) | subClassOf (rdfs:subClassOf) |                glandular epithelial cell of endometrium (CL:0009084) |
+| cardiac melanocyte (CL:0019062) | subClassOf (rdfs:subClassOf) |                connective tissue melanocyte (CL:0019065) |
+| stromal cell of cervix (CL:0020146) | BFO:0000050 |                UBERON:0000002 |
+| cardiac melanocyte (CL:0019062) | subClassOf (rdfs:subClassOf) |                cardiocyte (CL:0002494) |
+| Mullerian duct mesenchymal cell (CL:0020155) | subClassOf (rdfs:subClassOf) |                mesenchymal cell (CL:0008019) |
 | stromal cell of cervix (CL:0020146) | subClassOf (rdfs:subClassOf) |                stromal cell (CL:0000499) |
+| vestibular melanocyte (CL:0019059) | subClassOf (rdfs:subClassOf) |                connective tissue melanocyte (CL:0019065) |
+| interfollicular epidermal melanocyte (CL:0019048) | subClassOf (rdfs:subClassOf) |                melanocyte (CL:0000148) |
+| sympathoblast (CL:0020086) | RO:0002492 |                UBERON:0007220 |
+| smooth muscle cell of cervix (CL:0020157) | BFO:0000050 |                UBERON:0000002 |
+| vestibular melanocyte (CL:0019059) | subClassOf (rdfs:subClassOf) |                inner ear melanocyte (CL:0019058) |
+| ocular melanocyte (CL:0019053) | BFO:0000050 |                UBERON:0010230 |
+| glandular epithelial cell of endometrial functionalis (CL:0020148) | subClassOf (rdfs:subClassOf) |                glandular epithelial cell of endometrium (CL:0009084) |
+| dermal melanocyte (CL:0002482) | subClassOf (rdfs:subClassOf) |                connective tissue melanocyte (CL:0019065) |
+| endolymphatic sac melanocyte (CL:0019060) | subClassOf (rdfs:subClassOf) |                connective tissue melanocyte (CL:0019065) |
+| melanocyte of skin of eyelid (CL:0019051) | subClassOf (rdfs:subClassOf) |                melanocyte of skin of face (CL:2000081) |
+| pulmonary interstitial fibroblast (CL:0002241) | subClassOf (rdfs:subClassOf) |                fibroblast of lung (CL:0002553) |
+| corneal limbal wing epithelial cell (CL:0020150) | subClassOf (rdfs:subClassOf) |                corneal limbus epithelial cell (CL:0020149) |
+| limbal epithelial stem cell of cornea (CL:4033093) | subClassOf (rdfs:subClassOf) |                progenitor cell (CL:0011026) |
+| keratoblast (CL:0020156) | RO:0002203 |                keratocyte (CL:0002363) |
+| Mullerian duct mesenchymal cell (CL:0020155) | subClassOf (rdfs:subClassOf) |                eukaryotic cell (CL:0000255) |
+| surface epithelial cell of palatine tonsil (CL:0020144) | BFO:0000050 |                UBERON:0013696 |
+| uveal melanocyte (CL:4030000) | subClassOf (rdfs:subClassOf) |                connective tissue melanocyte (CL:0019065) |
+| melanocyte stem cell (CL:0019052) | subClassOf (rdfs:subClassOf) |                hair follicle cell (CL:0002559) |
+| conjunctival melanocyte (CL:0019057) | subClassOf (rdfs:subClassOf) |                epithelial melanocyte (CL:0002484) |
+| choroidal melanocyte (CL:0019054) | subClassOf (rdfs:subClassOf) |                ocular melanocyte (CL:0019053) |
+| ciliary body stromal melanocyte (CL:0019056) | BFO:0000050 |                UBERON:0009016 |
+| cardiac valve melanocyte (CL:0019063) | subClassOf (rdfs:subClassOf) |                cardiac valve cell (CL:1000147) |
+| endolymphatic sac melanocyte (CL:0019060) | RO:0002220 |                UBERON:0002223 |
+| leptomeningeal melanocyte (CL:0019061) | subClassOf (rdfs:subClassOf) |                neural cell (CL:0002319) |
+| ocular melanocyte (CL:0019053) | subClassOf (rdfs:subClassOf) |                melanocyte (CL:0000148) |
+| surface epithelial cell of palatine tonsil (CL:0020144) | subClassOf (rdfs:subClassOf) |                epithelial cell of alimentary canal (CL:0002251) |
+| connective tissue melanocyte (CL:0019065) | subClassOf (rdfs:subClassOf) |                melanocyte (CL:0000148) |
+| hair bulb melanocyte (CL:0019049) | subClassOf (rdfs:subClassOf) |                hair follicle melanocyte (CL:0002483) |
+| stromal cell of endometrial functionalis (CL:0020142) | BFO:0000050 |                UBERON:0022356 |
+| MM Foxb1 Glut glutamatergic neuron (Mmus) (CL:4300184) | subClassOf (rdfs:subClassOf) |                glutamatergic projection neuron (CL:0020141) |
+| keratoblast (CL:0020156) | subClassOf (rdfs:subClassOf) |                neural crest derived fibroblast (CL:0000005) |
+| stromal cell of fallopian tube (CL:0020158) | subClassOf (rdfs:subClassOf) |                stromal cell (CL:0000499) |
+| corneal superficial epithelial cell (CL:0020147) | subClassOf (rdfs:subClassOf) |                corneal epithelial cell (CL:0000575) |
+| melanocyte stem cell (CL:0019052) | RO:0002203 |                hair follicle melanocyte (CL:0002483) |
+| glandular epithelial cell of endometrial basalis (CL:0020153) | subClassOf (rdfs:subClassOf) |                glandular epithelial cell of endometrium (CL:0009084) |
+| cardiac melanocyte (CL:0019062) | BFO:0000050 |                UBERON:0000948 |
+| marrow adipogenic lineage precursor (CL:0020143) | subClassOf (rdfs:subClassOf) |                stromal cell of bone marrow (CL:0010001) |
+| strial intermediate cell (CL:0002486) | subClassOf (rdfs:subClassOf) |                inner ear melanocyte (CL:0019058) |
+| melanocyte stem cell (CL:0019052) | RO:0002202 |                melanoblast (CL:0000541) |
+| preputial lamina epithelial cell (CL:0020159) | subClassOf (rdfs:subClassOf) |                ecto-epithelial cell (CL:0002077) |
+| oral mucosal melanocyte (CL:0019064) | BFO:0000050 |                UBERON:0002424 |
+| limbal epithelial stem cell of cornea (CL:4033093) | subClassOf (rdfs:subClassOf) |                corneal limbus epithelial cell (CL:0020149) |
+| iris stromal melanocyte (CL:0019055) | subClassOf (rdfs:subClassOf) |                uveal melanocyte (CL:4030000) |
+| vestibular melanocyte (CL:0019059) | BFO:0000050 |                UBERON:0001862 |
+| glandular epithelial cell of endometrial basalis (CL:0020153) | BFO:0000050 |                UBERON:0022355 |
+| amelanotic hair follicle melanocyte (CL:0019050) | subClassOf (rdfs:subClassOf) |                hair follicle melanocyte (CL:0002483) |
+| ciliary body stromal melanocyte (CL:0019056) | subClassOf (rdfs:subClassOf) |                uveal melanocyte (CL:4030000) |
+| melanocyte of skin of eyelid (CL:0019051) | subClassOf (rdfs:subClassOf) |                melanocyte of eyelid (CL:1000391) |
+| crypt epithelial cell of palatine tonsil (CL:0020145) | RO:0002216 |                GO:0002385 |
+| corneal limbus epithelial cell (CL:0020149) | subClassOf (rdfs:subClassOf) |                stratified squamous epithelial cell (CL:0000240) |
+| choroidal melanocyte (CL:0019054) | subClassOf (rdfs:subClassOf) |                choroidal cell of the eye (CL:0000348) |
+| crypt epithelial cell of palatine tonsil (CL:0020145) | subClassOf (rdfs:subClassOf) |                epithelial cell of alimentary canal (CL:0002251) |
+| melanocyte of skin of eyelid (CL:0019051) | BFO:0000050 |                UBERON:0001457 |
+| sympathoblast (CL:0020086) | RO:0002488 |                UBERON:0000111 |
+| stromal cell of vagina (CL:0020154) | BFO:0000050 |                UBERON:0000996 |
+| ciliary body stromal melanocyte (CL:0019056) | subClassOf (rdfs:subClassOf) |                ocular melanocyte (CL:0019053) |
+| inner ear melanocyte (CL:0019058) | BFO:0000050 |                UBERON:0001846 |
+| glandular epithelial cell of endometrial functionalis (CL:0020148) | BFO:0000050 |                UBERON:0022356 |
+| corneal limbus epithelial cell (CL:0020149) | BFO:0000050 |                UBERON:0006761 |
+| Sst Chodl Gaba_4 sst chodl GABAergic interneuron (Mmus) (CL:4300671) | subClassOf (rdfs:subClassOf) |                sst GABAergic interneuron (CL:4023017) |
+| melanocyte stem cell (CL:0019052) | subClassOf (rdfs:subClassOf) |                progenitor cell (CL:0011026) |
+| melanocyte stem cell (CL:0019052) | subClassOf (rdfs:subClassOf) |                stem cell (CL:0000034) |
+| corneal superficial epithelial cell (CL:0020147) | subClassOf (rdfs:subClassOf) |                squamous epithelial cell (CL:0000076) |
+| amelanotic hair follicle melanocyte (CL:0019050) | subClassOf (rdfs:subClassOf) |                amelanotic melanocyte (CL:0002567) |
 | inner ear melanocyte (CL:0019058) | subClassOf (rdfs:subClassOf) |                melanocyte (CL:0000148) |
 | leptomeningeal melanocyte (CL:0019061) | BFO:0000050 |                UBERON:0000391 |
-| crypt epithelial cell of palatine tonsil (CL:0020145) | subClassOf (rdfs:subClassOf) |                epithelial cell of alimentary canal (CL:0002251) |
-| pulmonary interstitial fibroblast (CL:0002241) | subClassOf (rdfs:subClassOf) |                fibroblast of lung (CL:0002553) |
-| cardiac melanocyte (CL:0019062) | BFO:0000050 |                UBERON:0000948 |
-| endolymphatic sac melanocyte (CL:0019060) | subClassOf (rdfs:subClassOf) |                connective tissue melanocyte (CL:0019065) |
-| glandular epithelial cell of endometrial basalis (CL:0020153) | subClassOf (rdfs:subClassOf) |                glandular epithelial cell of endometrium (CL:0009084) |
-| cardiac valve melanocyte (CL:0019063) | subClassOf (rdfs:subClassOf) |                cardiac melanocyte (CL:0019062) |
-| vestibular melanocyte (CL:0019059) | subClassOf (rdfs:subClassOf) |                connective tissue melanocyte (CL:0019065) |
-| stromal cell of vagina (CL:0020154) | BFO:0000050 |                UBERON:0000996 |
-| corneal superficial epithelial cell (CL:0020147) | subClassOf (rdfs:subClassOf) |                corneal epithelial cell (CL:0000575) |
-| glandular epithelial cell of endometrial functionalis (CL:0020148) | BFO:0000050 |                UBERON:0022356 |
-| sympathoblast (CL:0020086) | RO:0002492 |                UBERON:0007220 |
-| melanocyte stem cell (CL:0019052) | RO:0002203 |                hair follicle melanocyte (CL:0002483) |
-| inner ear melanocyte (CL:0019058) | BFO:0000050 |                UBERON:0001846 |
-| melanocyte stem cell (CL:0019052) | subClassOf (rdfs:subClassOf) |                hair follicle cell (CL:0002559) |
-| keratoblast (CL:0020156) | subClassOf (rdfs:subClassOf) |                neural crest derived fibroblast (CL:0000005) |
-| ciliary body stromal melanocyte (CL:0019056) | BFO:0000050 |                UBERON:0009016 |
-| ciliary body stromal melanocyte (CL:0019056) | subClassOf (rdfs:subClassOf) |                uveal melanocyte (CL:4030000) |
-| stromal cell of fallopian tube (CL:0020158) | subClassOf (rdfs:subClassOf) |                stromal cell (CL:0000499) |
-| melanocyte of skin of eyelid (CL:0019051) | subClassOf (rdfs:subClassOf) |                melanocyte of eyelid (CL:1000391) |
-| interfollicular epidermal melanocyte (CL:0019048) | subClassOf (rdfs:subClassOf) |                melanocyte (CL:0000148) |
-| Mullerian duct mesenchymal cell (CL:0020155) | BFO:0000050 |                UBERON:0003890 |
-| MM Foxb1 Glut glutamatergic neuron (Mmus) (CL:4300184) | subClassOf (rdfs:subClassOf) |                glutamatergic projection neuron (CL:0020141) |
-| vestibular melanocyte (CL:0019059) | BFO:0000050 |                UBERON:0001862 |
-| crypt epithelial cell of palatine tonsil (CL:0020145) | RO:0002216 |                GO:0002385 |
-| serous demilune cell of salivary gland (CL:0020059) | subClassOf (rdfs:subClassOf) |                serous acinar cell of salivary gland (CL:4052065) |
-| melanocyte stem cell (CL:0019052) | RO:0002202 |                melanoblast (CL:0000541) |
-| corneal limbus epithelial cell (CL:0020149) | BFO:0000050 |                UBERON:0006761 |
-| cardiac valve melanocyte (CL:0019063) | subClassOf (rdfs:subClassOf) |                cardiac valve cell (CL:1000147) |
-| transit amplifying cell of corneal epithelium (CL:0020151) | subClassOf (rdfs:subClassOf) |                corneal epithelial cell (CL:0000575) |
-| cardiac melanocyte (CL:0019062) | subClassOf (rdfs:subClassOf) |                connective tissue melanocyte (CL:0019065) |
-| melanocyte stem cell (CL:0019052) | subClassOf (rdfs:subClassOf) |                progenitor cell (CL:0011026) |
-| smooth muscle cell of cervix (CL:0020157) | BFO:0000050 |                UBERON:0000002 |
-| connective tissue melanocyte (CL:0019065) | subClassOf (rdfs:subClassOf) |                melanocyte (CL:0000148) |
-| corneal limbal wing epithelial cell (CL:0020150) | subClassOf (rdfs:subClassOf) |                corneal limbus epithelial cell (CL:0020149) |
-| surface epithelial cell of palatine tonsil (CL:0020144) | subClassOf (rdfs:subClassOf) |                epithelial cell of alimentary canal (CL:0002251) |
-| oral mucosal melanocyte (CL:0019064) | BFO:0000050 |                UBERON:0002424 |
-| ciliary body stromal melanocyte (CL:0019056) | subClassOf (rdfs:subClassOf) |                ocular melanocyte (CL:0019053) |
-| vestibular melanocyte (CL:0019059) | subClassOf (rdfs:subClassOf) |                inner ear melanocyte (CL:0019058) |
-| hair bulb melanocyte (CL:0019049) | subClassOf (rdfs:subClassOf) |                hair follicle melanocyte (CL:0002483) |
-| melanocyte of skin of eyelid (CL:0019051) | subClassOf (rdfs:subClassOf) |                melanocyte of skin of face (CL:2000081) |
-| choroidal melanocyte (CL:0019054) | subClassOf (rdfs:subClassOf) |                uveal melanocyte (CL:4030000) |
-| hair bulb melanocyte (CL:0019049) | BFO:0000050 |                UBERON:0005932 |
-| limbal epithelial stem cell of cornea (CL:4033093) | subClassOf (rdfs:subClassOf) |                progenitor cell (CL:0011026) |
-| bone marrow adipocyte (CL:0020083) | RO:0002202 |                marrow adipogenic lineage precursor (CL:0020143) |
-| ocular melanocyte (CL:0019053) | BFO:0000050 |                UBERON:0010230 |
-| conjunctival melanocyte (CL:0019057) | subClassOf (rdfs:subClassOf) |                epithelial melanocyte (CL:0002484) |
-| iris stromal melanocyte (CL:0019055) | BFO:0000050 |                UBERON:0001779 |
-| choroidal melanocyte (CL:0019054) | subClassOf (rdfs:subClassOf) |                choroidal cell of the eye (CL:0000348) |
-| uveal melanocyte (CL:4030000) | subClassOf (rdfs:subClassOf) |                connective tissue melanocyte (CL:0019065) |
-| leptomeningeal melanocyte (CL:0019061) | subClassOf (rdfs:subClassOf) |                neural cell (CL:0002319) |
-| crypt epithelial cell of palatine tonsil (CL:0020145) | BFO:0000050 |                UBERON:0013696 |
-| conjunctival melanocyte (CL:0019057) | BFO:0000050 |                UBERON:0006763 |
-| stromal cell of vagina (CL:0020154) | subClassOf (rdfs:subClassOf) |                stromal cell (CL:0000499) |
-| transit amplifying cell of corneal epithelium (CL:0020151) | subClassOf (rdfs:subClassOf) |                transit amplifying cell (CL:0009010) |
-| surface epithelial cell of palatine tonsil (CL:0020144) | BFO:0000050 |                UBERON:0013696 |
-| limbal epithelial stem cell of cornea (CL:4033093) | subClassOf (rdfs:subClassOf) |                corneal limbus epithelial cell (CL:0020149) |
-| corneal basal epithelial cell (CL:0020152) | subClassOf (rdfs:subClassOf) |                corneal epithelial cell (CL:0000575) |
-| iris stromal melanocyte (CL:0019055) | subClassOf (rdfs:subClassOf) |                uveal melanocyte (CL:4030000) |
-| stromal cell of endometrial functionalis (CL:0020142) | subClassOf (rdfs:subClassOf) |                stromal cell of endometrium (CL:0002255) |
-| cardiac melanocyte (CL:0019062) | subClassOf (rdfs:subClassOf) |                cardiocyte (CL:0002494) |
-| melanocyte of skin of eyelid (CL:0019051) | BFO:0000050 |                UBERON:0001457 |
-| corneal superficial epithelial cell (CL:0020147) | subClassOf (rdfs:subClassOf) |                squamous epithelial cell (CL:0000076) |
-| Sst Chodl Gaba_4 sst chodl GABAergic interneuron (Mmus) (CL:4300671) | subClassOf (rdfs:subClassOf) |                sst GABAergic interneuron (CL:4023017) |
-| interfollicular epidermal melanocyte (CL:0019048) | BFO:0000050 |                UBERON:8400025 |
-| surface epithelial cell of palatine tonsil (CL:0020144) | subClassOf (rdfs:subClassOf) |                keratinocyte (CL:0000312) |
-| stromal cell of endometrial functionalis (CL:0020142) | BFO:0000050 |                UBERON:0022356 |
-| leptomeningeal melanocyte (CL:0019061) | subClassOf (rdfs:subClassOf) |                connective tissue melanocyte (CL:0019065) |
-| amelanotic hair follicle melanocyte (CL:0019050) | subClassOf (rdfs:subClassOf) |                hair follicle melanocyte (CL:0002483) |
-| choroidal melanocyte (CL:0019054) | subClassOf (rdfs:subClassOf) |                ocular melanocyte (CL:0019053) |
-| dermal melanocyte (CL:0002482) | subClassOf (rdfs:subClassOf) |                connective tissue melanocyte (CL:0019065) |
-| oral mucosal melanocyte (CL:0019064) | subClassOf (rdfs:subClassOf) |                epithelial melanocyte (CL:0002484) |
 | iris stromal melanocyte (CL:0019055) | subClassOf (rdfs:subClassOf) |                ocular melanocyte (CL:0019053) |
-| stromal cell of cervix (CL:0020146) | BFO:0000050 |                UBERON:0000002 |
-| Mullerian duct mesenchymal cell (CL:0020155) | subClassOf (rdfs:subClassOf) |                mesenchymal cell (CL:0008019) |
-| amelanotic hair follicle melanocyte (CL:0019050) | subClassOf (rdfs:subClassOf) |                amelanotic melanocyte (CL:0002567) |
-
-</details>
-
-<details>
-<summary>Text definitions added: 35</summary>
-
-| Term | New Text Definition |
-----|----|
-| stromal cell of cervix (CL:0020146) | A stromal cell that is part of the uterine cervix. It is the main cell of the cervical stroma, a connective tissue rich in collagen that remodels during pregnancy so that the cervix can soften and dilate for birth (Shi et al., 2020; Tantengco and Menon, 2020). |
-| cardiac melanocyte (CL:0019062) | A melanocyte that is part of the heart. Cardiac melanocytes are found in the cardiac valves, the septum and the major arteries and veins of the heart. |
-| endolymphatic sac melanocyte (CL:0019060) | An inner ear melanocyte located in the perisaccular connective tissue surrounding the intraosseous part (pars rugosa) of the endolymphatic sac. These cells lie outside the epithelium of the sac. |
-| corneal superficial epithelial cell (CL:0020147) | A corneal epithelial cell located in the outermost (superficial) layers of the corneal epithelium, above the corneal wing cells. In humans, it expresses the keratin KRT24, BCAS1 and the membrane-associated mucin MUC16 (PMID:35858321; PMID:34381080). |
-| choroidal melanocyte (CL:0019054) | A uveal melanocyte that is part of the choroid. |
-| leptomeningeal melanocyte (CL:0019061) | A melanocyte that is part of the leptomeninges. |
-| amelanotic hair follicle melanocyte (CL:0019050) | A hair follicle melanocyte that lacks visible melanin pigment. These cells are found in the outer root sheath of the middle and lower hair follicle and in the peripheral-proximal hair bulb, and are less differentiated than pigmented hair follicle melanocytes. |
-| melanocyte of skin of eyelid (CL:0019051) | A melanocyte that is part of the skin of an eyelid. |
-| crypt epithelial cell of palatine tonsil (CL:0020145) | A specialized reticulated epithelial cell forming the lymphoepithelium that lines the crypts of the palatine tonsil. It is interspersed with infiltrating lymphocytes, has a discontinuous or absent basement membrane, and expresses the simple-epithelial keratins KRT8, KRT18 and KRT19 (in contrast to the KRT5/KRT14 surface epithelium). It forms the structural epithelial barrier of the crypt reticulated epithelium and, together with co-resident microfold (M) cells, supports luminal antigen sampling and delivery to the underlying mucosa-associated lymphoid tissue. Microfold cells are a distinct antigen-transporting cell type co-resident in the same reticulated epithelium (defined by SPIB/SOX8/GP2); they are NOT a subtype of this crypt epithelial cell. |
-| vestibular melanocyte (CL:0019059) | A melanocyte that is part of the vestibular labyrinth. These cells lie beneath the dark cell epithelia and transitional zones of the utricle and the ampullae of the semicircular canals. |
-| conjunctival melanocyte (CL:0019057) | A melanocyte located in the basal layer of the conjunctival epithelium. |
-| Mullerian duct mesenchymal cell (CL:0020155) | A mesenchymal cell that is part of the Mullerian duct, where it surrounds the Mullerian duct epithelium during development. This cell type is the target of anti-Mullerian hormone: in males, anti-Mullerian hormone signalling through its receptor on this cell drives regression of the adjacent duct epithelium (Kobayashi et al., 2011; Saatcioglu et al., 2019). In females, the cell persists and, in mouse, gives rise to most of the mesenchyme of the oviduct and to stromal and smooth muscle cells on the anti-mesometrial side of the uterus (Zhao et al., 2022). In human, this cell type is characterised by expression of AMHR2 and CNTN1 (Lorenzi et al., 2025). |
-| surface epithelial cell of palatine tonsil (CL:0020144) | A keratinocyte of the lining (surface) stratified squamous epithelium of the palatine tonsil, continuous with the oral mucosa. It expresses the basal keratins KRT5 and KRT14. It is distinguished from the tonsil crypt (reticulated) epithelium, which instead expresses the simple-epithelial keratins KRT8, KRT18 and KRT19. |
-| marrow adipogenic lineage precursor (CL:0020143) | A non-proliferative mesenchymal precursor cell of the bone marrow stroma that expresses adipocyte markers (including Adipoq, Pparg, Cebpa, Apoe and Lpl in mice), is Lepr-positive and Cxcl12-positive, but contains no lipid droplets and does not express perilipin, and gives rise to bone marrow adipocytes via lineage tracing. In vivo, this cell type is non-proliferative and exists as stromal cells and pericytes that form a network throughout the marrow cavity. Ablation of this population in mice alters marrow vasculature, increases bone formation, and impairs bone marrow regeneration following radiation-induced injury. |
-| iris stromal melanocyte (CL:0019055) | A uveal melanocyte that is part of the iris stroma. The amount and type of melanin in these cells determines eye colour. |
-| cardiac valve melanocyte (CL:0019063) | A melanocyte that is part of a cardiac valve. |
-| glandular epithelial cell of endometrial basalis (CL:0020153) | A glandular epithelial cell of endometrium that is part of a gland in the basal layer of the endometrium. These glands form a horizontally branching network next to the myometrium, are retained at menstruation, and contain the progenitor cells from which the functional-layer glands regrow (Tempest et al., 2020; Cousins et al., 2022; Marečková et al., 2024). In humans, the non-ciliated cells express nuclear SOX9 and SSEA-1 (CD15), and those at the gland bases also express CDH2 (Valentijn et al., 2013; Nguyen et al., 2017; Marečková et al., 2024). |
-| connective tissue melanocyte (CL:0019065) | A melanocyte located in connective tissue rather than in an epithelium. Connective tissue melanocytes are found in the dermis, the stroma of the uvea, the subepithelial connective tissue of the inner ear, the leptomeninges and the heart. |
-| ciliary body stromal melanocyte (CL:0019056) | A uveal melanocyte that is part of the stroma of the ciliary body. |
-| corneal limbus epithelial cell (CL:0020149) | A stratified squamous epithelial cell that is part of the epithelium of the corneal limbus, the border zone between the cornea and the sclera where the corneal and conjunctival epithelia meet (van Zyl et al., 2022). The limbal epithelium is nonkeratinized and 7-10 cell layers thick, with basal, wing and superficial layers; its basal layer holds the limbal epithelial stem cells (Dziasko and Daniels, 2016; Schermer et al., 1986). |
-| transit amplifying cell of corneal epithelium (CL:0020151) | A transit amplifying cell that is part of the corneal epithelium, located in its basal layer, mainly in the peripheral cornea, where it is sparsely distributed among the basal cells. |
-| smooth muscle cell of cervix (CL:0020157) | A smooth muscle cell that is part of the uterine cervix. In human, it is scattered through the collagen-rich cervical stroma and is most abundant around the internal os, where it is arranged circumferentially around the endocervical canal (Nott et al., 2016; Vink et al., 2016; Vink et al., 2021). |
-| stromal cell of vagina (CL:0020154) | A stromal cell that is part of the vagina. The vaginal stroma is connective tissue that forms the lamina propria beneath the stratified squamous epithelium and the adventitia outside the smooth muscle layer (Hu et al., 2013). Fibroblasts are the most abundant cell type of the human vaginal wall (Li et al., 2021). |
-| stromal cell of fallopian tube (CL:0020158) | A stromal cell that is part of the fallopian tube. Cells of this type form a dispersed network of fibroblast-like mesenchymal cells in the lamina propria, the layer of loose connective tissue beneath the epithelium of the tubal mucosa (Wang et al., 2015). Stromal cells are the most abundant cell type of the human postmenopausal fallopian tube (Lengyel et al., 2022). |
-| keratoblast (CL:0020156) | A neural crest derived fibroblast that is located in the developing corneal stroma. It arises from neural crest cells of the periocular mesenchyme that migrate into the cornea between the corneal epithelium and the corneal endothelium. It proliferates, synthesizes the extracellular matrix of the embryonic stroma and differentiates into a keratocyte (PMID:25819456). Unlike the mature keratocyte, it is not terminally differentiated and retains neural crest progenitor potential (PMID:16263107; PMID:36768414; PMID:23461574). In mouse, keratocan (Kera) is expressed in periocular mesenchyme migrating toward the cornea from E13.5 (PMID:9712886), whereas the corneal crystallin ALDH3A1, a marker of mature keratocytes, is undetectable in the embryonic cornea and appears only after birth (PMID:23159885). |
-| corneal limbal wing epithelial cell (CL:0020150) | A corneal limbus epithelial cell that is located in the suprabasal (wing) layers of the epithelium of the corneal limbus, above the limbal basal layer that holds the limbal epithelial stem cells and below the limbal superficial cells. In humans, this cell type is characterised by co-expression of KRT15 with the corneal keratin KRT12 and with GJB6, which distinguishes it from limbal basal cells (KRT12-negative, GJB6-negative) and from conjunctival wing cells (KRT13-positive) (van Zyl et al., 2022). Expression of corneal-type keratin in suprabasal but not basal limbal cells marks this layer as more differentiated than the limbal basal layer (Schermer et al., 1986). |
-| inner ear melanocyte (CL:0019058) | A melanocyte that is part of the inner ear. Inner ear melanocytes are found in the stria vascularis of the cochlea, beneath the dark cell epithelia of the vestibular organs, and in the connective tissue around the endolymphatic sac, and contribute to endolymph homeostasis. |
-| glandular epithelial cell of endometrial functionalis (CL:0020148) | A glandular epithelial cell of endometrium that is part of a gland in the functional layer of the endometrium. These glands extend from the glands of the basal layer towards the uterine cavity, are shed at menstruation, and regrow from the basal-layer glands in the next cycle (Tempest et al., 2020; Marečková et al., 2024). In humans, the non-ciliated cells express SOX9 in the proliferative phase and SCGB2A2 in the secretory phase (Garcia-Alonso et al., 2021; Marečková et al., 2024). |
-| interfollicular epidermal melanocyte (CL:0019048) | A melanocyte that is part of the interfollicular epidermis, where it transfers melanosomes to neighbouring keratinocytes. |
-| oral mucosal melanocyte (CL:0019064) | A melanocyte located in the basal layer of the oral epithelium. |
-| melanocyte stem cell (CL:0019052) | An unpigmented stem cell of the melanocyte lineage that resides in the hair follicle bulge, lower permanent portion and secondary hair germ. It is maintained through telogen and gives rise to differentiated hair follicle melanocytes in each hair cycle. |
-| stromal cell of endometrial functionalis (CL:0020142) | A stromal cell of the endometrium that is part of the functional layer (stratum functionalis) of the endometrium. This stromal population includes proliferative and decidualized stromal cells of the functionalis, which are shed during menstruation and regenerated each cycle from stromal progenitors residing in the basal layer. In human endometrium, functionalis stromal cells are distinguished from basalis fibroblasts by low expression of C7. Additionally, low MCAM expression further distinguishes them from perivascular cells. |
-| hair bulb melanocyte (CL:0019049) | A hair follicle melanocyte that is part of the hair bulb, close to the dermal papilla. Most of these cells are melanogenically active during anagen and transfer melanin to the surrounding follicular epithelial cells. |
-| corneal basal epithelial cell (CL:0020152) | A corneal epithelial cell that forms the single innermost layer of the corneal epithelium, resting on the epithelial basement membrane to which it is attached by hemidesmosomes. In humans, it is distinguished from wing and superficial corneal epithelial cells by expression of LAMA3 and NTRK2 (van Zyl et al., 2022). |
-| ocular melanocyte (CL:0019053) | A melanocyte that is part of the eyeball. Ocular melanocytes derive from the neural crest and are distinct from the pigmented epithelial cells of the retina, iris and ciliary body, which derive from the optic cup. |
-
-</details>
-
-<details>
-<summary>Relationships removed: 27</summary>
-
-| Subject| Predicate| Object|
-----|----|----|
-| alveolar adventitial fibroblast (CL:4028006) | subClassOf (rdfs:subClassOf) |                fibroblast of lung (CL:0002553) |
-| MM Foxb1 Glut glutamatergic neuron (Mmus) (CL:4300184) | subClassOf (rdfs:subClassOf) |                thalamic excitatory neuron (CL:4023068) |
-| obsolete retinal melanocyte (CL:0002485) | subClassOf (rdfs:subClassOf) |                retinal cell (CL:0009004) |
-| obsolete retinal melanocyte (CL:0002485) | subClassOf (rdfs:subClassOf) |                melanocyte (CL:0000148) |
-| limbal epithelial stem cell of cornea (CL:4033093) | BFO:0000050 |                UBERON:0006761 |
-| LHA Pmch Glut_1 glutamatergic neuron (Mmus) (CL:4301002) | subClassOf (rdfs:subClassOf) |                thalamic excitatory neuron (CL:4023068) |
-| STN-PSTN Pitx2 Glut_7 glutamatergic neuron (Mmus) (CL:4304279) | subClassOf (rdfs:subClassOf) |                thalamic excitatory neuron (CL:4023068) |
-| pulmonary interstitial fibroblast (CL:0002241) | subClassOf (rdfs:subClassOf) |                fibroblast (CL:0000057) |
-| PVH-SO-PVa Otp Glut glutamatergic neuron (Mmus) (CL:4300173) | subClassOf (rdfs:subClassOf) |                thalamic excitatory neuron (CL:4023068) |
-| STN-PSTN Pitx2 Glut_2 glutamatergic neuron (Mmus) (CL:4301029) | subClassOf (rdfs:subClassOf) |                thalamic excitatory neuron (CL:4023068) |
-| LHA-AHN-PVH Otp Trh Glut_4 glutamatergic neuron (Mmus) (CL:4301007) | subClassOf (rdfs:subClassOf) |                thalamic excitatory neuron (CL:4023068) |
-| corneal epithelial cell (CL:0000575) | subClassOf (rdfs:subClassOf) |                squamous epithelial cell (CL:0000076) |
-| MM-ant Foxb1 Glut glutamatergic neuron (Mmus) (CL:4301059) | subClassOf (rdfs:subClassOf) |                thalamic excitatory neuron (CL:4023068) |
-| serous demilune cell of salivary gland (CL:0020059) | RO:0002215 |                GO:0046541 |
-| alveolar type 1 fibroblast cell (CL:4028004) | subClassOf (rdfs:subClassOf) |                fibroblast of lung (CL:0002553) |
-| Purkinje cell (Mmus) (CL:4300353) | subClassOf (rdfs:subClassOf) |                Purkinje layer interneuron (CL:4072102) |
-| obsolete retinal melanocyte (CL:0002485) | BFO:0000050 |                UBERON:0000966 |
-| uveal melanocyte (CL:4030000) | subClassOf (rdfs:subClassOf) |                melanocyte (CL:0000148) |
-| serous demilune cell of salivary gland (CL:0020059) | subClassOf (rdfs:subClassOf) |                serous secreting cell (CL:0000313) |
-| serous demilune cell of salivary gland (CL:0020059) | subClassOf (rdfs:subClassOf) |                salivary gland glandular cell (CL:1001596) |
-| Sst Chodl Gaba_4 sst chodl GABAergic interneuron (Mmus) (CL:4300671) | subClassOf (rdfs:subClassOf) |                cerebral cortex GABAergic neuron (CL:0020106) |
-| LHA-AHN-PVH Otp Trh Glut_2 glutamatergic neuron (Mmus) (CL:4301005) | subClassOf (rdfs:subClassOf) |                thalamic excitatory neuron (CL:4023068) |
-| strial intermediate cell (CL:0002486) | subClassOf (rdfs:subClassOf) |                neurecto-epithelial cell (CL:0000710) |
-| strial intermediate cell (CL:0002486) | subClassOf (rdfs:subClassOf) |                auditory epithelial cell (CL:0002491) |
-| strial intermediate cell (CL:0002486) | subClassOf (rdfs:subClassOf) |                epithelial melanocyte (CL:0002484) |
-| PMv-TMv Pitx2 Glut glutamatergic neuron (Mmus) (CL:4300176) | subClassOf (rdfs:subClassOf) |                thalamic excitatory neuron (CL:4023068) |
-| pulmonary interstitial fibroblast (CL:0002241) | BFO:0000050 |                UBERON:0001004 |
+| preputial lamina epithelial cell (CL:0020159) | BFO:0000050 |                UBERON:0011374 |
+| Mullerian duct mesenchymal cell (CL:0020155) | BFO:0000050 |                UBERON:0003890 |
+| serous demilune cell of salivary gland (CL:0020059) | subClassOf (rdfs:subClassOf) |                serous acinar cell of salivary gland (CL:4052065) |
+| bone marrow adipocyte (CL:0020083) | RO:0002202 |                marrow adipogenic lineage precursor (CL:0020143) |
+| stromal cell of fallopian tube (CL:0020158) | BFO:0000050 |                UBERON:0003889 |
+| smooth muscle cell of cervix (CL:0020157) | subClassOf (rdfs:subClassOf) |                uterine smooth muscle cell (CL:0002601) |
+| transit amplifying cell of corneal epithelium (CL:0020151) | subClassOf (rdfs:subClassOf) |                transit amplifying cell (CL:0009010) |
+| transit amplifying cell of corneal epithelium (CL:0020151) | subClassOf (rdfs:subClassOf) |                corneal epithelial cell (CL:0000575) |
+| stromal cell of vagina (CL:0020154) | subClassOf (rdfs:subClassOf) |                stromal cell (CL:0000499) |
+| oral mucosal melanocyte (CL:0019064) | subClassOf (rdfs:subClassOf) |                epithelial melanocyte (CL:0002484) |
+| iris stromal melanocyte (CL:0019055) | BFO:0000050 |                UBERON:0001779 |
+| interfollicular epidermal melanocyte (CL:0019048) | BFO:0000050 |                UBERON:8400025 |
 
 </details>
 
@@ -237,26 +206,125 @@
 
 | Term | Old Text Definition | New Text Definition |
 ----|----|----|
-| amelanotic melanocyte (CL:0002567) | A melanocyte that appears lighter in color. |                  A melanocyte that lacks visible melanin pigment, containing mainly unmelanized (stage I-II) melanosomes. Amelanotic melanocytes occur alongside pigmented melanocytes in the hair follicle and the interfollicular epidermis. |
-| melanotic melanocyte (CL:0002566) | A melanocyte that appears darker due to content or amount of melanin granules. |                  A melanocyte that produces melanin and contains pigmented melanosomes. |
-| small intestine enterocyte progenitor cell (CL:0019038) | An enterocyte progenitor cell that is part of the epithelium of small intestine. |                  An enterocyte progenitor cell that is part of the epithelium of small intestine. In human, these cells express OLFM4 and REG1A. |
-| obsolete retinal melanocyte (CL:0002485) | A melanocyte of the retina. This cell type is distinct from pigmented retinal epithelium. |                  OBSOLETE: A melanocyte of the retina. This cell type is distinct from pigmented retinal epithelium. |
-| lower crypt colonocyte (CL:4047018) | A colonocyte located in the lower part of the colonic crypt of Lieberkuhn, which has withdrawn from the cell cycle but has not yet acquired the apical microvilli and absorptive transporter expression characteristic of the mature state. |                  A colonocyte located in the lower part of the colonic crypt of Lieberkuhn, which has withdrawn from the cell cycle but has not yet acquired the apical microvilli and absorptive transporter expression characteristic of the mature state. In human, these cells express ADH1C. |
-| crypt top colonocyte (CL:1000347) | A mature, surface colonocyte at the top of the crypt of Lieberkuhn. This cell is responsible for the absorption, transport, and metabolization of short-chain fatty acids (SCFAs) produced by gut bacteria, as well as the transport and absorption of water and electrolytes. |                  A mature, surface colonocyte at the top of the crypt of Lieberkuhn. This cell is responsible for the absorption, transport, and metabolization of short-chain fatty acids (SCFAs) produced by gut bacteria, as well as the transport and absorption of water and electrolytes. In human, this cell type is marked by high expression of AQP8, CEACAM7, and SLC26A3. |
-| limbal epithelial stem cell of cornea (CL:4033093) | A stem cell that is part of the corneo-scleral limbus. This cell type resides at the basal layer of the epithelium and has a small size and high nuclear to cytoplasmatic ratio (Secker and Daniels, 2009). A limbal stem cell is responsible for corneal epithelial renewal and repair (Li et al., 2023), and to help maintain a clear corneal surface by preventing conjunctival epithelial cells from migrating onto the cornea (Wang et al., 2023). |                  An epithelial fate stem cell that is part of the corneo-scleral limbus. This cell type resides at the basal layer of the epithelium and has a small size and high nuclear to cytoplasmatic ratio (Secker and Daniels, 2009). A limbal stem cell is responsible for corneal epithelial renewal and repair (Li et al., 2023), and to help maintain a clear corneal surface by preventing conjunctival epithelial cells from migrating onto the cornea (Wang et al., 2023). |
 | sympathoblast (CL:0020086) | A proliferating, immature cell of the sympathoadrenal lineage, derived from the neural crest. Sympathoblasts are found in both intra-adrenal (within the adrenal medulla) and extra-adrenal (such as sympathetic ganglia) locations during embryonic development, and are a key intermediate in the developmental pathway from neural crest cells to postganglionic sympathetic neurons and chromaffin cells. |                  A proliferating, immature precursor cell of the sympathoadrenal lineage, derived from the neural crest, that is more lineage-restricted than a multipotent neural crest cell and specifically gives rise to cells of the sympathetic nervous system, namely sympathetic neurons and chromaffin cells. Sympathoblasts are found in both intra-adrenal (within the adrenal medulla) and extra-adrenal (such as sympathetic ganglia) locations during embryonic development. |
 | colonocyte progenitor cell (CL:0019039) | An enterocyte progenitor cell that is part of the epithelium of the colon. |                  An enterocyte progenitor cell that is part of the epithelium of the colon. In human, these cells are proliferating cells of the colonocyte lineage, in contrast to the post-mitotic lower crypt colonocytes. |
+| melanotic melanocyte (CL:0002566) | A melanocyte that appears darker due to content or amount of melanin granules. |                  A melanocyte that produces melanin and contains pigmented melanosomes. |
+| obsolete retinal melanocyte (CL:0002485) | A melanocyte of the retina. This cell type is distinct from pigmented retinal epithelium. |                  OBSOLETE: A melanocyte of the retina. This cell type is distinct from pigmented retinal epithelium. |
+| limbal epithelial stem cell of cornea (CL:4033093) | A stem cell that is part of the corneo-scleral limbus. This cell type resides at the basal layer of the epithelium and has a small size and high nuclear to cytoplasmatic ratio (Secker and Daniels, 2009). A limbal stem cell is responsible for corneal epithelial renewal and repair (Li et al., 2023), and to help maintain a clear corneal surface by preventing conjunctival epithelial cells from migrating onto the cornea (Wang et al., 2023). |                  An epithelial fate stem cell that is part of the corneo-scleral limbus. This cell type resides at the basal layer of the epithelium and has a small size and high nuclear to cytoplasmatic ratio (Secker and Daniels, 2009). A limbal stem cell is responsible for corneal epithelial renewal and repair (Li et al., 2023), and to help maintain a clear corneal surface by preventing conjunctival epithelial cells from migrating onto the cornea (Wang et al., 2023). |
+| lower crypt colonocyte (CL:4047018) | A colonocyte located in the lower part of the colonic crypt of Lieberkuhn, which has withdrawn from the cell cycle but has not yet acquired the apical microvilli and absorptive transporter expression characteristic of the mature state. |                  A colonocyte located in the lower part of the colonic crypt of Lieberkuhn, which has withdrawn from the cell cycle but has not yet acquired the apical microvilli and absorptive transporter expression characteristic of the mature state. In human, these cells express ADH1C. |
+| amelanotic melanocyte (CL:0002567) | A melanocyte that appears lighter in color. |                  A melanocyte that lacks visible melanin pigment, containing mainly unmelanized (stage I-II) melanosomes. Amelanotic melanocytes occur alongside pigmented melanocytes in the hair follicle and the interfollicular epidermis. |
+| small intestine enterocyte progenitor cell (CL:0019038) | An enterocyte progenitor cell that is part of the epithelium of small intestine. |                  An enterocyte progenitor cell that is part of the epithelium of small intestine. In human, these cells express OLFM4 and REG1A. |
+| crypt top colonocyte (CL:1000347) | A mature, surface colonocyte at the top of the crypt of Lieberkuhn. This cell is responsible for the absorption, transport, and metabolization of short-chain fatty acids (SCFAs) produced by gut bacteria, as well as the transport and absorption of water and electrolytes. |                  A mature, surface colonocyte at the top of the crypt of Lieberkuhn. This cell is responsible for the absorption, transport, and metabolization of short-chain fatty acids (SCFAs) produced by gut bacteria, as well as the transport and absorption of water and electrolytes. In human, this cell type is marked by high expression of AQP8, CEACAM7, and SLC26A3. |
 
 </details>
+
+<details>
+<summary>Synonyms added: 46</summary>
+
+| Term | New Synonym | Predicate |
+----|----|----|
+| stromal cell of cervix (CL:0020146) | cervical fibroblast | oio:hasRelatedSynonym |
+| glandular epithelial cell of endometrial basalis (CL:0020153) | glandular epithelial cell of basal layer of endometrium | oio:hasExactSynonym |
+| corneal limbal wing epithelial cell (CL:0020150) | limbal wing cell | oio:hasExactSynonym |
+| stromal cell of vagina (CL:0020154) | vaginal stromal cell | oio:hasExactSynonym |
+| transit amplifying cell of corneal epithelium (CL:0020151) | corneal transient amplifying cell | oio:hasExactSynonym |
+| crypt epithelial cell of palatine tonsil (CL:0020145) | reticulated crypt epithelial cell of palatine tonsil | oio:hasExactSynonym |
+| connective tissue melanocyte (CL:0019065) | non-epithelial melanocyte | oio:hasExactSynonym |
+| corneal superficial epithelial cell (CL:0020147) | corneal superficial cell | oio:hasExactSynonym |
+| stromal cell of vagina (CL:0020154) | vaginal fibroblast | oio:hasRelatedSynonym |
+| glandular epithelial cell of endometrial functionalis (CL:0020148) | endometrial functionalis glandular epithelial cell | oio:hasExactSynonym |
+| transit amplifying cell of corneal epithelium (CL:0020151) | corneal epithelial transit amplifying cell | oio:hasExactSynonym |
+| crypt epithelial cell of palatine tonsil (CL:0020145) | tonsil lymphoepithelial cell | oio:hasRelatedSynonym |
+| crypt epithelial cell of palatine tonsil (CL:0020145) | tonsil crypt reticulated epithelial cell | oio:hasExactSynonym |
+| surface epithelial cell of palatine tonsil (CL:0020144) | outer surface epithelial cell of palatine tonsil | oio:hasExactSynonym |
+| amelanotic melanocyte (CL:0002567) | amelanotic melanophore | oio:hasRelatedSynonym |
+| preputial lamina epithelial cell (CL:0020159) | preputial squamous epithelial cell | oio:hasRelatedSynonym |
+| marrow adipogenic lineage precursor (CL:0020143) | marrow adipocyte-like progenitor | oio:hasRelatedSynonym |
+| corneal superficial epithelial cell (CL:0020147) | superficial corneal epithelial cell | oio:hasExactSynonym |
+| glandular epithelial cell of endometrial basalis (CL:0020153) | endometrial basalis glandular epithelial cell | oio:hasExactSynonym |
+| stromal cell of endometrial functionalis (CL:0020142) | stromal cell of stratum functionalis of endometrium | oio:hasExactSynonym |
+| corneal limbal wing epithelial cell (CL:0020150) | limbal wing epithelial cell | oio:hasExactSynonym |
+| stromal cell of fallopian tube (CL:0020158) | fallopian tube fibroblast | oio:hasRelatedSynonym |
+| smooth muscle cell of cervix (CL:0020157) | cervical smooth muscle cell | oio:hasExactSynonym |
+| glandular epithelial cell of endometrial functionalis (CL:0020148) | glandular epithelial cell of functional layer of endometrium | oio:hasExactSynonym |
+| melanotic melanocyte (CL:0002566) | dark melanocyte | oio:hasRelatedSynonym |
+| connective tissue melanocyte (CL:0019065) | stromal melanocyte | oio:hasRelatedSynonym |
+| stromal cell of endometrial functionalis (CL:0020142) | endometrial functionalis stromal cell | oio:hasExactSynonym |
+| corneal basal epithelial cell (CL:0020152) | basal cell of corneal epithelium | oio:hasExactSynonym |
+| lymphoblast (CL:0017005) | stimulated lymphocyte | oio:hasRelatedSynonym |
+| surface epithelial cell of palatine tonsil (CL:0020144) | lining epithelial cell of palatine tonsil | oio:hasRelatedSynonym |
+| corneal basal epithelial cell (CL:0020152) | corneal basal cell | oio:hasExactSynonym |
+| transit amplifying cell of corneal epithelium (CL:0020151) | transit amplifying cell of cornea | oio:hasExactSynonym |
+| corneal limbus epithelial cell (CL:0020149) | corneal limbal epithelial cell | oio:hasExactSynonym |
+| melanotic melanocyte (CL:0002566) | melanotic melanophore | oio:hasRelatedSynonym |
+| corneal limbus epithelial cell (CL:0020149) | limbal epithelial cell | oio:hasRelatedSynonym |
+| lymphoblast (CL:0017005) | immunoblast | oio:hasExactSynonym |
+| melanocyte stem cell (CL:0019052) | McSC | oio:hasExactSynonym |
+| Mullerian duct mesenchymal cell (CL:0020155) | Mullerian duct mesenchyme cell | oio:hasExactSynonym |
+| marrow adipogenic lineage precursor (CL:0020143) | MALP | oio:hasRelatedSynonym |
+| keratoblast (CL:0020156) | embryonic keratocyte | oio:hasRelatedSynonym |
+| corneal limbal wing epithelial cell (CL:0020150) | suprabasal limbal epithelial cell | oio:hasExactSynonym |
+| stromal cell of fallopian tube (CL:0020158) | fallopian tube stromal cell | oio:hasExactSynonym |
+| amelanotic melanocyte (CL:0002567) | light melanocyte | oio:hasRelatedSynonym |
+| marrow adipogenic lineage precursor (CL:0020143) | Adipo-MSC | oio:hasRelatedSynonym |
+| Mullerian duct mesenchymal cell (CL:0020155) | paramesonephric duct mesenchymal cell | oio:hasExactSynonym |
+| stromal cell of cervix (CL:0020146) | cervical stromal cell | oio:hasExactSynonym |
+
+</details>
+
+<details>
+<summary>Relationships removed: 27</summary>
+
+| Subject| Predicate| Object|
+----|----|----|
+| STN-PSTN Pitx2 Glut_2 glutamatergic neuron (Mmus) (CL:4301029) | subClassOf (rdfs:subClassOf) |                thalamic excitatory neuron (CL:4023068) |
+| serous demilune cell of salivary gland (CL:0020059) | subClassOf (rdfs:subClassOf) |                serous secreting cell (CL:0000313) |
+| STN-PSTN Pitx2 Glut_7 glutamatergic neuron (Mmus) (CL:4304279) | subClassOf (rdfs:subClassOf) |                thalamic excitatory neuron (CL:4023068) |
+| strial intermediate cell (CL:0002486) | subClassOf (rdfs:subClassOf) |                neurecto-epithelial cell (CL:0000710) |
+| MM-ant Foxb1 Glut glutamatergic neuron (Mmus) (CL:4301059) | subClassOf (rdfs:subClassOf) |                thalamic excitatory neuron (CL:4023068) |
+| PMv-TMv Pitx2 Glut glutamatergic neuron (Mmus) (CL:4300176) | subClassOf (rdfs:subClassOf) |                thalamic excitatory neuron (CL:4023068) |
+| alveolar adventitial fibroblast (CL:4028006) | subClassOf (rdfs:subClassOf) |                fibroblast of lung (CL:0002553) |
+| Sst Chodl Gaba_4 sst chodl GABAergic interneuron (Mmus) (CL:4300671) | subClassOf (rdfs:subClassOf) |                cerebral cortex GABAergic neuron (CL:0020106) |
+| serous demilune cell of salivary gland (CL:0020059) | RO:0002215 |                GO:0046541 |
+| LHA-AHN-PVH Otp Trh Glut_2 glutamatergic neuron (Mmus) (CL:4301005) | subClassOf (rdfs:subClassOf) |                thalamic excitatory neuron (CL:4023068) |
+| alveolar type 1 fibroblast cell (CL:4028004) | subClassOf (rdfs:subClassOf) |                fibroblast of lung (CL:0002553) |
+| serous demilune cell of salivary gland (CL:0020059) | subClassOf (rdfs:subClassOf) |                salivary gland glandular cell (CL:1001596) |
+| obsolete retinal melanocyte (CL:0002485) | subClassOf (rdfs:subClassOf) |                retinal cell (CL:0009004) |
+| limbal epithelial stem cell of cornea (CL:4033093) | BFO:0000050 |                UBERON:0006761 |
+| corneal epithelial cell (CL:0000575) | subClassOf (rdfs:subClassOf) |                squamous epithelial cell (CL:0000076) |
+| obsolete retinal melanocyte (CL:0002485) | subClassOf (rdfs:subClassOf) |                melanocyte (CL:0000148) |
+| Purkinje cell (Mmus) (CL:4300353) | subClassOf (rdfs:subClassOf) |                Purkinje layer interneuron (CL:4072102) |
+| MM Foxb1 Glut glutamatergic neuron (Mmus) (CL:4300184) | subClassOf (rdfs:subClassOf) |                thalamic excitatory neuron (CL:4023068) |
+| uveal melanocyte (CL:4030000) | subClassOf (rdfs:subClassOf) |                melanocyte (CL:0000148) |
+| pulmonary interstitial fibroblast (CL:0002241) | subClassOf (rdfs:subClassOf) |                fibroblast (CL:0000057) |
+| strial intermediate cell (CL:0002486) | subClassOf (rdfs:subClassOf) |                epithelial melanocyte (CL:0002484) |
+| strial intermediate cell (CL:0002486) | subClassOf (rdfs:subClassOf) |                auditory epithelial cell (CL:0002491) |
+| pulmonary interstitial fibroblast (CL:0002241) | BFO:0000050 |                UBERON:0001004 |
+| PVH-SO-PVa Otp Glut glutamatergic neuron (Mmus) (CL:4300173) | subClassOf (rdfs:subClassOf) |                thalamic excitatory neuron (CL:4023068) |
+| LHA Pmch Glut_1 glutamatergic neuron (Mmus) (CL:4301002) | subClassOf (rdfs:subClassOf) |                thalamic excitatory neuron (CL:4023068) |
+| obsolete retinal melanocyte (CL:0002485) | BFO:0000050 |                UBERON:0000966 |
+| LHA-AHN-PVH Otp Trh Glut_4 glutamatergic neuron (Mmus) (CL:4301007) | subClassOf (rdfs:subClassOf) |                thalamic excitatory neuron (CL:4023068) |
+
+</details>
+
+<details>
+<summary>Nodes removed from subset: 1</summary>
+
+| Term | Subset |
+----|----|
+| obsolete retinal melanocyte (CL:0002485) | eye_upper_slim |
+
+</details>
+
 
 <details>
 <summary>Nodes renamed: 3</summary>
 
 | ID | Old Label | New Label |
 ----|----|----|
+| CL:0002485 | retinal melanocyte | obsolete retinal melanocyte |
 | CL:0002567 | light melanocyte | amelanotic melanocyte |
 | CL:0002566 | dark melanocyte | melanotic melanocyte |
-| CL:0002485 | retinal melanocyte | obsolete retinal melanocyte |
 
 </details>
 
@@ -265,68 +333,14 @@
 
 | Term | Removed Synonym |
 ----|----|
-| amelanotic melanocyte (CL:0002567) | amelanotic melanocyte |
-| melanotic melanocyte (CL:0002566) | melanotic melanocyte |
-| melanocyte of eyelid (CL:1000391) | sebaceous gland of wolff |
 | uveal melanocyte (CL:4030000) | choroidal melanocyte |
 | melanotic melanocyte (CL:0002566) | melanotic melanophore |
 | amelanotic melanocyte (CL:0002567) | amelanotic melanophore |
+| melanocyte of eyelid (CL:1000391) | sebaceous gland of wolff |
+| amelanotic melanocyte (CL:0002567) | amelanotic melanocyte |
+| melanotic melanocyte (CL:0002566) | melanotic melanocyte |
 
 </details>
-
-<details>
-<summary>Synonyms added: 45</summary>
-
-| Term | New Synonym | Predicate |
-----|----|----|
-| corneal limbal wing epithelial cell (CL:0020150) | limbal wing epithelial cell | oio:hasExactSynonym |
-| surface epithelial cell of palatine tonsil (CL:0020144) | lining epithelial cell of palatine tonsil | oio:hasRelatedSynonym |
-| stromal cell of vagina (CL:0020154) | vaginal stromal cell | oio:hasExactSynonym |
-| transit amplifying cell of corneal epithelium (CL:0020151) | transit amplifying cell of cornea | oio:hasExactSynonym |
-| stromal cell of endometrial functionalis (CL:0020142) | endometrial functionalis stromal cell | oio:hasExactSynonym |
-| Mullerian duct mesenchymal cell (CL:0020155) | Mullerian duct mesenchyme cell | oio:hasExactSynonym |
-| Mullerian duct mesenchymal cell (CL:0020155) | paramesonephric duct mesenchymal cell | oio:hasExactSynonym |
-| transit amplifying cell of corneal epithelium (CL:0020151) | corneal epithelial transit amplifying cell | oio:hasExactSynonym |
-| connective tissue melanocyte (CL:0019065) | stromal melanocyte | oio:hasRelatedSynonym |
-| stromal cell of endometrial functionalis (CL:0020142) | stromal cell of stratum functionalis of endometrium | oio:hasExactSynonym |
-| stromal cell of cervix (CL:0020146) | cervical stromal cell | oio:hasExactSynonym |
-| keratoblast (CL:0020156) | embryonic keratocyte | oio:hasRelatedSynonym |
-| stromal cell of fallopian tube (CL:0020158) | fallopian tube stromal cell | oio:hasExactSynonym |
-| corneal limbal wing epithelial cell (CL:0020150) | limbal wing cell | oio:hasExactSynonym |
-| corneal basal epithelial cell (CL:0020152) | corneal basal cell | oio:hasExactSynonym |
-| smooth muscle cell of cervix (CL:0020157) | cervical smooth muscle cell | oio:hasExactSynonym |
-| glandular epithelial cell of endometrial basalis (CL:0020153) | endometrial basalis glandular epithelial cell | oio:hasExactSynonym |
-| crypt epithelial cell of palatine tonsil (CL:0020145) | reticulated crypt epithelial cell of palatine tonsil | oio:hasExactSynonym |
-| marrow adipogenic lineage precursor (CL:0020143) | Adipo-MSC | oio:hasRelatedSynonym |
-| lymphoblast (CL:0017005) | immunoblast | oio:hasExactSynonym |
-| melanotic melanocyte (CL:0002566) | melanotic melanophore | oio:hasRelatedSynonym |
-| corneal superficial epithelial cell (CL:0020147) | corneal superficial cell | oio:hasExactSynonym |
-| transit amplifying cell of corneal epithelium (CL:0020151) | corneal transient amplifying cell | oio:hasExactSynonym |
-| corneal limbal wing epithelial cell (CL:0020150) | suprabasal limbal epithelial cell | oio:hasExactSynonym |
-| amelanotic melanocyte (CL:0002567) | amelanotic melanophore | oio:hasRelatedSynonym |
-| crypt epithelial cell of palatine tonsil (CL:0020145) | tonsil lymphoepithelial cell | oio:hasRelatedSynonym |
-| crypt epithelial cell of palatine tonsil (CL:0020145) | tonsil crypt reticulated epithelial cell | oio:hasExactSynonym |
-| melanocyte stem cell (CL:0019052) | McSC | oio:hasExactSynonym |
-| melanotic melanocyte (CL:0002566) | dark melanocyte | oio:hasRelatedSynonym |
-| corneal limbus epithelial cell (CL:0020149) | limbal epithelial cell | oio:hasRelatedSynonym |
-| lymphoblast (CL:0017005) | stimulated lymphocyte | oio:hasRelatedSynonym |
-| glandular epithelial cell of endometrial functionalis (CL:0020148) | glandular epithelial cell of functional layer of endometrium | oio:hasExactSynonym |
-| amelanotic melanocyte (CL:0002567) | light melanocyte | oio:hasRelatedSynonym |
-| surface epithelial cell of palatine tonsil (CL:0020144) | outer surface epithelial cell of palatine tonsil | oio:hasExactSynonym |
-| glandular epithelial cell of endometrial basalis (CL:0020153) | glandular epithelial cell of basal layer of endometrium | oio:hasExactSynonym |
-| stromal cell of vagina (CL:0020154) | vaginal fibroblast | oio:hasRelatedSynonym |
-| connective tissue melanocyte (CL:0019065) | non-epithelial melanocyte | oio:hasExactSynonym |
-| corneal limbus epithelial cell (CL:0020149) | corneal limbal epithelial cell | oio:hasExactSynonym |
-| corneal basal epithelial cell (CL:0020152) | basal cell of corneal epithelium | oio:hasExactSynonym |
-| marrow adipogenic lineage precursor (CL:0020143) | marrow adipocyte-like progenitor | oio:hasRelatedSynonym |
-| stromal cell of cervix (CL:0020146) | cervical fibroblast | oio:hasRelatedSynonym |
-| corneal superficial epithelial cell (CL:0020147) | superficial corneal epithelial cell | oio:hasExactSynonym |
-| stromal cell of fallopian tube (CL:0020158) | fallopian tube fibroblast | oio:hasRelatedSynonym |
-| glandular epithelial cell of endometrial functionalis (CL:0020148) | endometrial functionalis glandular epithelial cell | oio:hasExactSynonym |
-| marrow adipogenic lineage precursor (CL:0020143) | MALP | oio:hasRelatedSynonym |
-
-</details>
-
 
 <details>
 <summary>Mappings added: 1</summary>

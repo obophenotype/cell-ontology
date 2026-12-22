@@ -7,7 +7,7 @@
 
 ## Right
 - Ontology IRI: `http://purl.obolibrary.org/obo/cl/cl-base.owl`
-- Version IRI: `http://purl.obolibrary.org/obo/cl/cl-base/cl/releases/2026-12-21/cl-base.owl/cl/cl-base.owl`
+- Version IRI: `http://purl.obolibrary.org/obo/cl/cl-base/cl/releases/2026-12-22/cl-base.owl/cl/cl-base.owl`
 - Loaded from: `file:/work/src/ontology/../../cl-base.obo`
 
 ### Ontology imports 
@@ -19,7 +19,7 @@
 - [versionInfo](http://www.w3.org/2002/07/owl#versionInfo) "2026-11-13"^^[string](http://www.w3.org/2001/XMLSchema#string) 
 
 #### Added
-- [versionInfo](http://www.w3.org/2002/07/owl#versionInfo) "2026-12-21"^^[string](http://www.w3.org/2001/XMLSchema#string) 
+- [versionInfo](http://www.w3.org/2002/07/owl#versionInfo) "2026-12-22"^^[string](http://www.w3.org/2001/XMLSchema#string) 
 
 
 ### LHA Pmch Glut_1 glutamatergic neuron (Mmus) `http://purl.obolibrary.org/obo/CL_4301002`
@@ -145,6 +145,11 @@
 - [OFFx cell](http://purl.obolibrary.org/obo/CL_4033036) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set ARHGAP6, ENSG00000278254 can identify the Human cell type OFFx cell in the retina with a confidence of 0.785018957 (NS-Forest FBeta value). The marker set ENSG00000278254, ERBB4 can identify the Human cell type OFFx cell in the retina with a confidence of 0.722779636 (NS-Forest FBeta value)."^^[string](http://www.w3.org/2001/XMLSchema#string) 
   - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918"^^[string](http://www.w3.org/2001/XMLSchema#string) 
 
+- [OFFx cell](http://purl.obolibrary.org/obo/CL_4033036) [seeAlso](http://purl.obolibrary.org/obo/cl/cl-base#seeAlso) "https://celltype.info/project/544/dataset/1157/label/214554"^^[string](http://www.w3.org/2001/XMLSchema#string) 
+  - [label](http://www.w3.org/2000/01/rdf-schema#label) "Transcriptomic reference data: OFFx cell | HCA dataset on CAP"^^[string](http://www.w3.org/2001/XMLSchema#string) 
+
+  - [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Single cell atlas of the human retina - Bipolar cell subclass - scRNA-seq"^^[string](http://www.w3.org/2001/XMLSchema#string) 
+
 
 ### ON midget ganglion cell `http://purl.obolibrary.org/obo/CL_4033046`
 
@@ -179,6 +184,11 @@
   - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:32032773"^^[string](http://www.w3.org/2001/XMLSchema#string) 
 
   - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918"^^[string](http://www.w3.org/2001/XMLSchema#string) 
+
+- [ON-blue cone bipolar cell](http://purl.obolibrary.org/obo/CL_4033019) [seeAlso](http://purl.obolibrary.org/obo/cl/cl-base#seeAlso) "https://celltype.info/project/544/dataset/1157/label/214557"^^[string](http://www.w3.org/2001/XMLSchema#string) 
+  - [label](http://www.w3.org/2000/01/rdf-schema#label) "Transcriptomic reference data: ON-blue cone bipolar cell | HCA dataset on CAP"^^[string](http://www.w3.org/2001/XMLSchema#string) 
+
+  - [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Single cell atlas of the human retina - Bipolar cell subclass - scRNA-seq"^^[string](http://www.w3.org/2001/XMLSchema#string) 
 
 
 ### PMv-TMv Pitx2 Glut glutamatergic neuron (Mmus) `http://purl.obolibrary.org/obo/CL_4300176`
@@ -295,6 +305,12 @@
 
 #### Added
 - Class: [UBERON_0010230](http://purl.obolibrary.org/obo/UBERON_0010230) 
+
+
+### UBERON_0011374 `http://purl.obolibrary.org/obo/UBERON_0011374`
+
+#### Added
+- Class: [UBERON_0011374](http://purl.obolibrary.org/obo/UBERON_0011374) 
 
 
 ### UBERON_0022355 `http://purl.obolibrary.org/obo/UBERON_0022355`
@@ -881,6 +897,11 @@
 
   - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918"^^[string](http://www.w3.org/2001/XMLSchema#string) 
 
+- [diffuse bipolar 1 cell](http://purl.obolibrary.org/obo/CL_4033027) [seeAlso](http://purl.obolibrary.org/obo/cl/cl-base#seeAlso) "https://celltype.info/project/544/dataset/1157/label/214556"^^[string](http://www.w3.org/2001/XMLSchema#string) 
+  - [label](http://www.w3.org/2000/01/rdf-schema#label) "Transcriptomic reference data: diffuse bipolar 1 cell | HCA dataset on CAP"^^[string](http://www.w3.org/2001/XMLSchema#string) 
+
+  - [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Single cell atlas of the human retina - Bipolar cell subclass - scRNA-seq"^^[string](http://www.w3.org/2001/XMLSchema#string) 
+
 
 ### diffuse bipolar 2 cell `http://purl.obolibrary.org/obo/CL_4033028`
 #### Removed
@@ -897,6 +918,11 @@
   - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:32032773"^^[string](http://www.w3.org/2001/XMLSchema#string) 
 
   - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918"^^[string](http://www.w3.org/2001/XMLSchema#string) 
+
+- [diffuse bipolar 2 cell](http://purl.obolibrary.org/obo/CL_4033028) [seeAlso](http://purl.obolibrary.org/obo/cl/cl-base#seeAlso) "https://celltype.info/project/544/dataset/1157/label/214555"^^[string](http://www.w3.org/2001/XMLSchema#string) 
+  - [label](http://www.w3.org/2000/01/rdf-schema#label) "Transcriptomic reference data: diffuse bipolar 2 cell | HCA dataset on CAP"^^[string](http://www.w3.org/2001/XMLSchema#string) 
+
+  - [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Single cell atlas of the human retina - Bipolar cell subclass - scRNA-seq"^^[string](http://www.w3.org/2001/XMLSchema#string) 
 
 
 ### diffuse bipolar 3a cell `http://purl.obolibrary.org/obo/CL_4033029`
@@ -918,6 +944,11 @@
   - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918"^^[string](http://www.w3.org/2001/XMLSchema#string) 
 
   - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "DOI:10.3389/fnana.2015.00122"^^[string](http://www.w3.org/2001/XMLSchema#string) 
+
+- [diffuse bipolar 3a cell](http://purl.obolibrary.org/obo/CL_4033029) [seeAlso](http://purl.obolibrary.org/obo/cl/cl-base#seeAlso) "https://celltype.info/project/544/dataset/1157/label/214559"^^[string](http://www.w3.org/2001/XMLSchema#string) 
+  - [label](http://www.w3.org/2000/01/rdf-schema#label) "Transcriptomic reference data: diffuse bipolar 3a cell | HCA dataset on CAP"^^[string](http://www.w3.org/2001/XMLSchema#string) 
+
+  - [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Single cell atlas of the human retina - Bipolar cell subclass - scRNA-seq"^^[string](http://www.w3.org/2001/XMLSchema#string) 
 
 
 ### diffuse bipolar 3b cell `http://purl.obolibrary.org/obo/CL_4033030`
@@ -944,12 +975,22 @@
 
   - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:33009001"^^[string](http://www.w3.org/2001/XMLSchema#string) 
 
+- [diffuse bipolar 3b cell](http://purl.obolibrary.org/obo/CL_4033030) [seeAlso](http://purl.obolibrary.org/obo/cl/cl-base#seeAlso) "https://celltype.info/project/544/dataset/1157/label/214561"^^[string](http://www.w3.org/2001/XMLSchema#string) 
+  - [label](http://www.w3.org/2000/01/rdf-schema#label) "Transcriptomic reference data: diffuse bipolar 3b cell | HCA dataset on CAP"^^[string](http://www.w3.org/2001/XMLSchema#string) 
+
+  - [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Single cell atlas of the human retina - Bipolar cell subclass - scRNA-seq"^^[string](http://www.w3.org/2001/XMLSchema#string) 
+
 
 ### diffuse bipolar 4 cell `http://purl.obolibrary.org/obo/CL_4033031`
 #### Removed
 - [diffuse bipolar 4 cell](http://purl.obolibrary.org/obo/CL_4033031) [seeAlso](http://purl.obolibrary.org/obo/cl/cl-base#seeAlso) [1157](https://celltype.info/project/544/dataset/1157) 
   - [label](http://www.w3.org/2000/01/rdf-schema#label) "reference transcriptomic data on Cell Annotation Platform"^^[string](http://www.w3.org/2001/XMLSchema#string) 
 
+#### Added
+- [diffuse bipolar 4 cell](http://purl.obolibrary.org/obo/CL_4033031) [seeAlso](http://purl.obolibrary.org/obo/cl/cl-base#seeAlso) "https://celltype.info/project/544/dataset/1157/label/214560"^^[string](http://www.w3.org/2001/XMLSchema#string) 
+  - [label](http://www.w3.org/2000/01/rdf-schema#label) "Transcriptomic reference data: diffuse bipolar 4 cell | HCA dataset on CAP"^^[string](http://www.w3.org/2001/XMLSchema#string) 
+
+  - [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Single cell atlas of the human retina - Bipolar cell subclass - scRNA-seq"^^[string](http://www.w3.org/2001/XMLSchema#string) 
 
 
 ### diffuse bipolar 4a cell `http://purl.obolibrary.org/obo/CL_4033095`
@@ -995,6 +1036,11 @@
 ### diffuse bipolar 5 cell `http://purl.obolibrary.org/obo/CL_4033085`
 
 #### Added
+- [diffuse bipolar 5 cell](http://purl.obolibrary.org/obo/CL_4033085) [seeAlso](http://purl.obolibrary.org/obo/cl/cl-base#seeAlso) "https://celltype.info/project/544/dataset/1157/label/214558"^^[string](http://www.w3.org/2001/XMLSchema#string) 
+  - [label](http://www.w3.org/2000/01/rdf-schema#label) "Transcriptomic reference data: diffuse bipolar 5 | HCA dataset on CAP"^^[string](http://www.w3.org/2001/XMLSchema#string) 
+
+  - [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Single cell atlas of the human retina - Bipolar cell subclass - scRNA-seq"^^[string](http://www.w3.org/2001/XMLSchema#string) 
+
 - [diffuse bipolar 5 cell](http://purl.obolibrary.org/obo/CL_4033085) [seeAlso](http://purl.obolibrary.org/obo/cl/cl-base#seeAlso) "https://celltype.info/project/1080/dataset/3591/label/990206"^^[string](http://www.w3.org/2001/XMLSchema#string) 
   - [comment](http://www.w3.org/2000/01/rdf-schema#comment) "snRNA-seq of human optic nerve and optic nerve head - all cells"^^[string](http://www.w3.org/2001/XMLSchema#string) 
 
@@ -1017,6 +1063,11 @@
 #### Added
 - [diffuse bipolar 6 cell](http://purl.obolibrary.org/obo/CL_4033032) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set ENSG00000275443 can identify the Human cell type diffuse bipolar 6 cell in the retina with a confidence of 0.817444508 (NS-Forest FBeta value). The marker set ENSG00000275443 can identify the Human cell type diffuse bipolar 6 cell in the retina with a confidence of 0.877512571 (NS-Forest FBeta value)."^^[string](http://www.w3.org/2001/XMLSchema#string) 
   - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918"^^[string](http://www.w3.org/2001/XMLSchema#string) 
+
+- [diffuse bipolar 6 cell](http://purl.obolibrary.org/obo/CL_4033032) [seeAlso](http://purl.obolibrary.org/obo/cl/cl-base#seeAlso) "https://celltype.info/project/544/dataset/1157/label/214563"^^[string](http://www.w3.org/2001/XMLSchema#string) 
+  - [label](http://www.w3.org/2000/01/rdf-schema#label) "Transcriptomic reference data: diffuse bipolar 6 cell | HCA dataset on CAP"^^[string](http://www.w3.org/2001/XMLSchema#string) 
+
+  - [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Single cell atlas of the human retina - Bipolar cell subclass - scRNA-seq"^^[string](http://www.w3.org/2001/XMLSchema#string) 
 
 
 ### endolymphatic sac melanocyte `http://purl.obolibrary.org/obo/CL_0019060`
@@ -1089,6 +1140,11 @@
 - [flat midget bipolar cell](http://purl.obolibrary.org/obo/CL_4033033) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set NKAIN3, TAFA4 can identify the Human cell type flat midget bipolar cell in the retina with a confidence of 0.915774104 (NS-Forest FBeta value). The marker set SCG2, TAFA4 can identify the Human cell type flat midget bipolar cell in the retina with a confidence of 0.891115106 (NS-Forest FBeta value)."^^[string](http://www.w3.org/2001/XMLSchema#string) 
   - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918"^^[string](http://www.w3.org/2001/XMLSchema#string) 
 
+- [flat midget bipolar cell](http://purl.obolibrary.org/obo/CL_4033033) [seeAlso](http://purl.obolibrary.org/obo/cl/cl-base#seeAlso) "https://celltype.info/project/544/dataset/1157/label/214552"^^[string](http://www.w3.org/2001/XMLSchema#string) 
+  - [label](http://www.w3.org/2000/01/rdf-schema#label) "Transcriptomic reference data: flat midget bipolar cell | HCA dataset on CAP"^^[string](http://www.w3.org/2001/XMLSchema#string) 
+
+  - [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Single cell atlas of the human retina - Bipolar cell subclass - scRNA-seq"^^[string](http://www.w3.org/2001/XMLSchema#string) 
+
 
 ### giant bipolar cell `http://purl.obolibrary.org/obo/CL_4033035`
 #### Removed
@@ -1105,6 +1161,11 @@
   - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:32032773"^^[string](http://www.w3.org/2001/XMLSchema#string) 
 
   - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918"^^[string](http://www.w3.org/2001/XMLSchema#string) 
+
+- [giant bipolar cell](http://purl.obolibrary.org/obo/CL_4033035) [seeAlso](http://purl.obolibrary.org/obo/cl/cl-base#seeAlso) "https://celltype.info/project/544/dataset/1157/label/214562"^^[string](http://www.w3.org/2001/XMLSchema#string) 
+  - [label](http://www.w3.org/2000/01/rdf-schema#label) "Transcriptomic reference data: giant bipolar cell | HCA dataset on CAP"^^[string](http://www.w3.org/2001/XMLSchema#string) 
+
+  - [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Single cell atlas of the human retina - Bipolar cell subclass - scRNA-seq"^^[string](http://www.w3.org/2001/XMLSchema#string) 
 
 
 ### glandular endometrial unciliated epithelial cell `http://purl.obolibrary.org/obo/CL_0002656`
@@ -1331,6 +1392,11 @@
 #### Added
 - [invaginating midget bipolar cell](http://purl.obolibrary.org/obo/CL_4033034) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set PTPRT, CARMIL1 can identify the Human cell type invaginating midget bipolar cell in the retina with a confidence of 0.80078521 (NS-Forest FBeta value). The marker set RELN, ENSG00000271860 can identify the Human cell type invaginating midget bipolar cell in the retina with a confidence of 0.884807812 (NS-Forest FBeta value)."^^[string](http://www.w3.org/2001/XMLSchema#string) 
   - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918"^^[string](http://www.w3.org/2001/XMLSchema#string) 
+
+- [invaginating midget bipolar cell](http://purl.obolibrary.org/obo/CL_4033034) [seeAlso](http://purl.obolibrary.org/obo/cl/cl-base#seeAlso) "https://celltype.info/project/544/dataset/1157/label/214551"^^[string](http://www.w3.org/2001/XMLSchema#string) 
+  - [label](http://www.w3.org/2000/01/rdf-schema#label) "Transcriptomic reference data: invaginating midget bipolar cell | HCA dataset on CAP"^^[string](http://www.w3.org/2001/XMLSchema#string) 
+
+  - [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Single cell atlas of the human retina - Bipolar cell subclass - scRNA-seq"^^[string](http://www.w3.org/2001/XMLSchema#string) 
 
 
 ### iris stromal melanocyte `http://purl.obolibrary.org/obo/CL_0019055`
@@ -1721,6 +1787,8 @@
 
 ### obsolete retinal melanocyte `http://purl.obolibrary.org/obo/CL_0002485`
 #### Removed
+- [obsolete retinal melanocyte](http://purl.obolibrary.org/obo/CL_0002485) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [eye_upper_slim](http://purl.obolibrary.org/obo/cl/cl-base#eye_upper_slim) 
+
 - [obsolete retinal melanocyte](http://purl.obolibrary.org/obo/CL_0002485) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A melanocyte of the retina. This cell type is distinct from pigmented retinal epithelium."^^[string](http://www.w3.org/2001/XMLSchema#string) 
   - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "MP:0010190"^^[string](http://www.w3.org/2001/XMLSchema#string) 
 
@@ -1807,6 +1875,43 @@
 - [oral mucosal melanocyte](http://purl.obolibrary.org/obo/CL_0019064) SubClassOf [BFO_0000050](http://purl.obolibrary.org/obo/BFO_0000050) some [UBERON_0002424](http://purl.obolibrary.org/obo/UBERON_0002424) 
 
 
+### preputial lamina epithelial cell `http://purl.obolibrary.org/obo/CL_0020159`
+
+#### Added
+- Class: [preputial lamina epithelial cell](http://purl.obolibrary.org/obo/CL_0020159) 
+
+- [preputial lamina epithelial cell](http://purl.obolibrary.org/obo/CL_0020159) [IAO_0000233](http://purl.obolibrary.org/obo/IAO_0000233) [3964](https://github.com/obophenotype/cell-ontology/issues/3964) 
+
+- [preputial lamina epithelial cell](http://purl.obolibrary.org/obo/CL_0020159) [contributor](http://purl.org/dc/terms/contributor) [X](https://orcid.org/0000-0003-2034-601X) 
+
+- [preputial lamina epithelial cell](http://purl.obolibrary.org/obo/CL_0020159) [creator](http://purl.org/dc/terms/creator) "Claude"^^[string](http://www.w3.org/2001/XMLSchema#string) 
+
+- [preputial lamina epithelial cell](http://purl.obolibrary.org/obo/CL_0020159) [date](http://purl.org/dc/terms/date) "2026-12-15T17:00:00Z"^^[dateTime](http://www.w3.org/2001/XMLSchema#dateTime) 
+
+- [preputial lamina epithelial cell](http://purl.obolibrary.org/obo/CL_0020159) [id](http://www.geneontology.org/formats/oboInOwl#id) "CL:0020159"^^[string](http://www.w3.org/2001/XMLSchema#string) 
+
+- [preputial lamina epithelial cell](http://purl.obolibrary.org/obo/CL_0020159) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "An ecto-epithelial cell that is part of the preputial lamina, the epithelial layer that lies between the prepuce and the glans of the developing penis or clitoris. In the human fetus, the preputial lamina forms from about 10 to 12 weeks of gestation, when the thick epidermis of the glans splits into the outer epidermis and the inner preputial lamina (Liu et al., 2018; Cunha et al., 2019). In humans, this cell expresses KRT14 and WNT3, in both sexes (Lorenzi et al., 2025)."^^[string](http://www.w3.org/2001/XMLSchema#string) 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:41407855"^^[string](http://www.w3.org/2001/XMLSchema#string) 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:31654825"^^[string](http://www.w3.org/2001/XMLSchema#string) 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:30245194"^^[string](http://www.w3.org/2001/XMLSchema#string) 
+
+- [preputial lamina epithelial cell](http://purl.obolibrary.org/obo/CL_0020159) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Annotated as 'Preputial squamous epithelial' (L3), 'Fetal preputial squamous epithelial' (L4) and 'Epi_PrepuceSquamous_Fetal' (cell type label) in Supplementary Table 2 of the Human Female Reproductive System Cell Atlas v1 (Cohen et al., 2026). The solid preputial lamina is still intact at birth. It later canalises to form the preputial space, leaving the inner surface of the prepuce lined by a stratified epithelium (Liu et al., 2018; PMID:30245194)."^^[string](http://www.w3.org/2001/XMLSchema#string) 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:30245194"^^[string](http://www.w3.org/2001/XMLSchema#string) 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "doi:10.64898/2026.06.10.731198"^^[string](http://www.w3.org/2001/XMLSchema#string) 
+
+- [preputial lamina epithelial cell](http://purl.obolibrary.org/obo/CL_0020159) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "preputial squamous epithelial cell"^^[string](http://www.w3.org/2001/XMLSchema#string) 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "doi:10.64898/2026.06.10.731198"^^[string](http://www.w3.org/2001/XMLSchema#string) 
+
+- [preputial lamina epithelial cell](http://purl.obolibrary.org/obo/CL_0020159) [label](http://www.w3.org/2000/01/rdf-schema#label) "preputial lamina epithelial cell"^^[string](http://www.w3.org/2001/XMLSchema#string) 
+
+- [preputial lamina epithelial cell](http://purl.obolibrary.org/obo/CL_0020159) SubClassOf [ecto-epithelial cell](http://purl.obolibrary.org/obo/CL_0002077) 
+
+- [preputial lamina epithelial cell](http://purl.obolibrary.org/obo/CL_0020159) SubClassOf [BFO_0000050](http://purl.obolibrary.org/obo/BFO_0000050) some [UBERON_0011374](http://purl.obolibrary.org/obo/UBERON_0011374) 
+
+
 ### pulmonary interstitial fibroblast `http://purl.obolibrary.org/obo/CL_0002241`
 #### Removed
 - [pulmonary interstitial fibroblast](http://purl.obolibrary.org/obo/CL_0002241) EquivalentTo [fibroblast](http://purl.obolibrary.org/obo/CL_0000057) and ([BFO_0000050](http://purl.obolibrary.org/obo/BFO_0000050) some [UBERON_0001004](http://purl.obolibrary.org/obo/UBERON_0001004)) and ([BFO_0000050](http://purl.obolibrary.org/obo/BFO_0000050) some [UBERON_0005169](http://purl.obolibrary.org/obo/UBERON_0005169)) 
@@ -1841,6 +1946,11 @@
 #### Added
 - [rod bipolar cell](http://purl.obolibrary.org/obo/CL_0000751) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The marker set CDHR3, PRKCA-AS1 can identify the Human cell type rod bipolar cell in the retina with a confidence of 0.929575519 (NS-Forest FBeta value). The marker set ENSG00000227681, C16orf74 can identify the Human cell type rod bipolar cell in the retina with a confidence of 0.907779697 (NS-Forest FBeta value)."^^[string](http://www.w3.org/2001/XMLSchema#string) 
   - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "https://doi.org/10.5281/zenodo.11165918"^^[string](http://www.w3.org/2001/XMLSchema#string) 
+
+- [rod bipolar cell](http://purl.obolibrary.org/obo/CL_0000751) [seeAlso](http://purl.obolibrary.org/obo/cl/cl-base#seeAlso) "https://celltype.info/project/544/dataset/1157/label/214553"^^[string](http://www.w3.org/2001/XMLSchema#string) 
+  - [label](http://www.w3.org/2000/01/rdf-schema#label) "Transcriptomic reference data: rod bipolar cell | HCA dataset on CAP"^^[string](http://www.w3.org/2001/XMLSchema#string) 
+
+  - [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Single cell atlas of the human retina - Bipolar cell subclass - scRNA-seq"^^[string](http://www.w3.org/2001/XMLSchema#string) 
 
 
 ### serous demilune cell of salivary gland `http://purl.obolibrary.org/obo/CL_0020059`
