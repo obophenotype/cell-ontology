@@ -299,7 +299,7 @@ jobs:
       issues: write
       pull-requests: write
     runs-on: ubuntu-latest
-    container: ${{ fromJSON(needs.check-mention.outputs.result).useOdkContainer && 'obolibrary/odkfull:v1.6' || null }}
+    container: ${{ fromJSON(needs.check-mention.outputs.result).useOdkContainer && 'obolibrary/odkfull:v1.7' || null }}
     steps:
       # Must precede checkout: the token is persisted as the git credential and
       # is what later `git push` calls authenticate with. Valid for 1h, which
