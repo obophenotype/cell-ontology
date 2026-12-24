@@ -12,7 +12,7 @@
 
 
 # Fingerprint of the configuration file when this Makefile was last generated
-CONFIG_HASH               = a382ee33fecd8072fa4eb8a5f8bd1adb5544ff1d029e22cdcc03a7a0f323d1bc
+CONFIG_HASH               = c96d347268bc4d3d407bdf11e9f1ad6496f37d0a9a86e16bfd6720335583286c
 
 # ----------------------------------------
 # Common variables
