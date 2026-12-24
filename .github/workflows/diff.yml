@@ -78,7 +78,7 @@ jobs:
     needs: check
     if: needs.check.outputs.merged != 'true'
     runs-on: ubuntu-latest
-    container: obolibrary/odkfull:v1.6
+    container: obolibrary/odkfull:v1.7
     steps:
       - uses: actions/checkout@v5
         with:
@@ -108,7 +108,7 @@ jobs:
     needs: check
     if: needs.check.outputs.merged != 'true'
     runs-on: ubuntu-latest
-    container: obolibrary/odkfull:v1.6
+    container: obolibrary/odkfull:v1.7
     steps:
       - uses: actions/checkout@v5
         with:
@@ -125,7 +125,7 @@ jobs:
   diff_classification:
     needs: [classify_branch, classify_main]
     runs-on: ubuntu-latest
-    container: obolibrary/odkfull:v1.6
+    container: obolibrary/odkfull:v1.7
     steps:
       - uses: actions/checkout@v5
         with:

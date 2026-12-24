@@ -4,19 +4,18 @@ github_org: obophenotype
 git_main_branch: master
 repo: cell-ontology
 #report_fail_on: ERROR
-report_fail_on: None
 use_dosdps: TRUE
 use_mappings: True
 use_edit_file_imports: FALSE
 release_diff: TRUE
+public_release: github
 workflows:
   - docs
 export_formats:
   - owl
   - obo
   - json
-obo_format_options: --clean-obo 'simple merge-comments'
-namespaces: 
+namespaces:
   - http://purl.obolibrary.org/obo/CP_
   - http://purl.obolibrary.org/obo/CL_
   - "http://purl.obolibrary.org/obo/cl#"
@@ -30,12 +29,6 @@ release_artefacts:
   - custom-cl-plus
 documentation:
   documentation_system: mkdocs
-robot_plugins:
-  plugins:
-    - name: flybase
-      mirror_from: https://github.com/FlyBase/flybase-robot-plugin/releases/download/flybase-robot-plugin-0.2.2/flybase.jar
-    - name: uberon
-      mirror_from: https://github.com/obophenotype/uberon-robot-plugin/releases/download/uberon-robot-plugin-0.4.0/uberon.jar
 subset_group:
   products:
     - id: BDS_subset
@@ -83,17 +76,17 @@ import_group:
       mirror_from: https://raw.githubusercontent.com/obophenotype/pro_obo_slim/master/pr_slim.owl
       is_large: TRUE
     - id: go
-      use_base: TRUE
+      use_variant: base
       base_iris:
         - http://purl.obolibrary.org/obo/GO_
         - http://purl.obolibrary.org/obo/GOREL_
         - http://purl.obolibrary.org/obo/GOCHE_
     - id: uberon 
-      use_base: TRUE
+      use_variant: base
     - id: ro
-      use_base: TRUE
+      use_variant: base
     - id: pato
-      use_base: TRUE
+      use_variant: base
     - id: ncbitaxon
       mirror_from: http://purl.obolibrary.org/obo/ncbitaxon/subsets/taxslim.owl
     - id: ncbitaxondisjoints
@@ -118,41 +111,48 @@ pattern_pipelines_group:
   matches:
     - id: matches
 robot_java_args: '-Xmx16G'
-reasoner: WHELK
 allow_equivalents: asserted-only
-robot_report:
-  release_reports: False
-  fail_on : ERROR
-  use_labels : False
-  custom_profile : False
-  use_base_iris: True
-  report_on :
-    - edit
-    - cl-full.owl
-  sparql_test_on:
-    - edit
-    - cl-full.owl
-  custom_sparql_checks :
-    - equivalent-classes
-    - owldef-self-reference
-    - nolabels
-    - pmid-not-dbxref
-    - obsolete-replaced_by
-    - obsolete-alt-id
-    - orcid-contributor
-    - illegal-annotation-property
-    - label-synonym-polysemy
-    - illegal-date
-    - def-not-only-xref
-    - id-format
-    - boolean-annotation-value
-    - cap-link
-  custom_sparql_exports:
-    - cl_terms
-    - cl-edges
-    - cl-synonyms
-    - cl-xrefs
-    - cl-def-xrefs
+robot:
+  obo_format_options: --clean-obo 'simple merge-comments'
+  reasoner: WHELK
+  plugins:
+    - name: flybase
+      mirror_from: https://github.com/FlyBase/flybase-robot-plugin/releases/download/flybase-robot-plugin-0.2.2/flybase.jar
+    - name: uberon
+      mirror_from: https://github.com/obophenotype/uberon-robot-plugin/releases/download/uberon-robot-plugin-0.4.0/uberon.jar
+  report:
+    release_reports: False
+    fail_on : ERROR
+    use_labels : False
+    custom_profile : False
+    use_base_iris: True
+    report_on :
+      - edit
+      - cl-full.owl
+    sparql_test_on:
+      - edit
+      - cl-full.owl
+    custom_sparql_checks :
+      - equivalent-classes
+      - owldef-self-reference
+      - nolabels
+      - pmid-not-dbxref
+      - obsolete-replaced_by
+      - obsolete-alt-id
+      - orcid-contributor
+      - illegal-annotation-property
+      - label-synonym-polysemy
+      - cl-illegal-date
+      - def-not-only-xref
+      - id-format
+      - boolean-annotation-value
+      - cap-link
+    custom_sparql_exports:
+      - cl_terms
+      - cl-edges
+      - cl-synonyms
+      - cl-xrefs
+      - cl-def-xrefs
 components:
   products:
     - filename: hra_subset.owl
