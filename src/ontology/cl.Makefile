@@ -109,6 +109,12 @@ $(MAPPINGDIR)/cl.sssom.tsv: $(MAPPINGDIR)/cl-local.sssom.tsv \
 		  --rule 'subject==CL:* -> include()' \
 		  --output $@
 
+# validate_mappings (part of make test since ODK 1.7) checks the sets
+# without building them. These two are generated and git-ignored, so
+# they have to be built first.
+validate-sssom-cl-local: $(MAPPINGDIR)/cl-local.sssom.tsv
+validate-sssom-cl: $(MAPPINGDIR)/cl.sssom.tsv
+
 # Remote mapping sets
 # -------------------
 
